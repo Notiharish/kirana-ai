@@ -1,0 +1,178 @@
+﻿product_id,canonical_name,alias,sale_unit
+LEX-0001,Rice,ಅಕ್ಕಿ,kg
+LEX-0002,Sona masoori rice,ಸೋನಾ ಮಸೂರಿ ಅಕ್ಕಿ,kg
+LEX-0003,Basmati rice,ಬಾಸ್ಮತಿ ಅಕ್ಕಿ,kg
+LEX-0004,Brown rice,ಬ್ರೌನ್ ರೈಸ್,kg
+LEX-0005,Idli rice,ಇಡ್ಲಿ ಅಕ್ಕಿ,kg
+LEX-0006,Wheat,ಗೋಧಿ,kg
+LEX-0007,Wheat flour,ಗೋಧಿ ಹಿಟ್ಟು,kg
+LEX-0008,Maida,ಮೈದಾ ಹಿಟ್ಟು,kg
+LEX-0008,Maida,ಮೈದಾ,kg
+LEX-0009,Semolina,ಉಪ್ಪಿಟ್ಟು ರವೆ,kg
+LEX-0009,Semolina,ಸೂಜಿ,kg
+LEX-0010,Idli rava,ಇಡ್ಲಿ ರವೆ,kg
+LEX-0011,Rice flour,ಅಕ್ಕಿ ಹಿಟ್ಟು,kg
+LEX-0012,Gram flour,ಕಡಲೆ ಹಿಟ್ಟು,kg
+LEX-0013,Ragi flour,ರಾಗಿ ಹಿಟ್ಟು,kg
+LEX-0014,Ragi,ರಾಗಿ,kg
+LEX-0015,Jowar,ಜೋಳ,kg
+LEX-0016,Bajra,ಸಜ್ಜೆ,kg
+LEX-0017,Flattened rice,ಅವಲಕ್ಕಿ,kg
+LEX-0018,Puffed rice,ಮಂಡಕ್ಕಿ,kg
+LEX-0018,Puffed rice,ಪುರಿ,kg
+LEX-0019,Vermicelli,ಶಾವಿಗೆ,kg
+LEX-0020,Oats,ಓಟ್ಸ್,kg
+LEX-0021,Toor dal,ತೊಗರಿ ಬೇಳೆ,kg
+LEX-0022,Moong dal,ಹೆಸರು ಬೇಳೆ,kg
+LEX-0023,Whole green gram,ಹೆಸರು ಕಾಳು,kg
+LEX-0024,Urad dal,ಉದ್ದಿನ ಬೇಳೆ,kg
+LEX-0025,Whole black gram,ಉದ್ದಿನ ಕಾಳು,kg
+LEX-0026,Chana dal,ಕಡಲೆ ಬೇಳೆ,kg
+LEX-0026,Chana dal,ಹಸಿ ಕಡಲೆ ಬೇಳೆ,kg
+LEX-0027,Roasted chana dal,ಹುರಿಗಡಲೆ,kg
+LEX-0027,Roasted chana dal,ಹುರಿದ ಕಡಲೆ ಬೇಳೆ,kg
+LEX-0028,Roasted whole chana,ಹುರಿದ ಕಡಲೆ,kg
+LEX-0029,Masoor dal,ಮಸೂರ್ ಬೇಳೆ,kg
+LEX-0030,Kabuli chana,ಕಾಬೂಲಿ ಕಡಲೆ,kg
+LEX-0030,Kabuli chana,ಬಿಳಿ ಕಡಲೆ,kg
+LEX-0031,Black chickpeas,ಕಪ್ಪು ಕಡಲೆ,kg
+LEX-0032,Rajma,ರಾಜ್ಮಾ,kg
+LEX-0033,Horse gram,ಹುರಳಿ ಕಾಳು,kg
+LEX-0034,Cowpeas,ಅಲಸಂದೆ ಕಾಳು,kg
+LEX-0035,Dried green peas,ಒಣ ಹಸಿ ಬಟಾಣಿ,kg
+LEX-0036,Soya chunks,ಸೋಯಾ ಚಂಕ್ಸ್,kg
+LEX-0037,Sunflower oil,ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ,L
+LEX-0037,Sunflower oil,ಸನ್‌ಫ್ಲವರ್ ಆಯಿಲ್,L
+LEX-0038,Groundnut oil,ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ,L
+LEX-0039,Sesame oil,ಎಳ್ಳೆಣ್ಣೆ,L
+LEX-0039,Sesame oil,ಎಳ್ಳಿನ ಎಣ್ಣೆ,L
+LEX-0040,Mustard oil,ಸಾಸಿವೆ ಎಣ್ಣೆ,L
+LEX-0041,Coconut cooking oil,ಅಡುಗೆ ಕೊಬ್ಬರಿ ಎಣ್ಣೆ,L
+LEX-0042,Rice bran oil,ರೈಸ್ ಬ್ರಾನ್ ಎಣ್ಣೆ,L
+LEX-0043,Ghee,ತುಪ್ಪ,kg
+LEX-0044,Vanaspati,ವನಸ್ಪತಿ,kg
+LEX-0045,Sugar,ಸಕ್ಕರೆ,kg
+LEX-0046,Jaggery,ಬೆಲ್ಲ,kg
+LEX-0047,Salt,ಉಪ್ಪು,kg
+LEX-0048,Rock salt,ಕಲ್ಲುಪ್ಪು,kg
+LEX-0049,Tamarind,ಹುಣಸೆಹಣ್ಣು,kg
+LEX-0050,Groundnuts,ಕಡಲೆಕಾಯಿ,kg
+LEX-0051,Dried coconut,ಒಣ ಕೊಬ್ಬರಿ,kg
+LEX-0052,Sago,ಸಬ್ಬಕ್ಕಿ,kg
+LEX-0053,Corn flour,ಕಾರ್ನ್ ಫ್ಲೋರ್,kg
+LEX-0054,Cumin seeds,ಜೀರಿಗೆ,kg
+LEX-0055,Mustard seeds,ಸಾಸಿವೆ,kg
+LEX-0056,Coriander seeds,ಕೊತ್ತಂಬರಿ ಬೀಜ,kg
+LEX-0057,Fenugreek seeds,ಮೆಂತ್ಯ,kg
+LEX-0058,Fennel seeds,ಸೋಂಪು,kg
+LEX-0059,Carom seeds,ಓಮ ಕಾಳು,kg
+LEX-0060,Black pepper,ಮೆಣಸು,kg
+LEX-0061,Dried red chillies,ಒಣ ಮೆಣಸಿನಕಾಯಿ,kg
+LEX-0062,Cloves,ಲವಂಗ,kg
+LEX-0063,Cinnamon,ಚಕ್ಕೆ,kg
+LEX-0064,Green cardamom,ಏಲಕ್ಕಿ,kg
+LEX-0065,Black cardamom,ಕಪ್ಪು ಏಲಕ್ಕಿ,kg
+LEX-0066,Bay leaf,ಪಲಾವ್ ಎಲೆ,kg
+LEX-0067,Sesame seeds,ಎಳ್ಳು,kg
+LEX-0068,Poppy seeds,ಗಸಗಸೆ,kg
+LEX-0069,Turmeric powder 100g,ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0069,Turmeric powder 100g,ಅರಿಶಿನ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0070,Chilli powder 100g,ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0071,Coriander powder packet,ಕೊತ್ತಂಬರಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0072,Garam masala packet,ಗರಂ ಮಸಾಲಾ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0073,Sambar powder packet,ಸಾಂಬಾರ್ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0074,Rasam powder packet,ಸಾರಿನ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0075,Asafoetida packet,ಇಂಗು ಪ್ಯಾಕೆಟ್,pcs
+LEX-0076,Biryani masala packet,ಬಿರಿಯಾನಿ ಮಸಾಲಾ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0077,Chaat masala packet,ಚಾಟ್ ಮಸಾಲಾ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0078,Cashews,ಗೋಡಂಬಿ,kg
+LEX-0079,Almonds,ಬಾದಾಮಿ,kg
+LEX-0080,Raisins,ಒಣ ದ್ರಾಕ್ಷಿ,kg
+LEX-0081,Dates,ಖರ್ಜೂರ,kg
+LEX-0082,Pistachios,ಪಿಸ್ತಾ,kg
+LEX-0083,Walnuts,ಅಕ್ರೋಟ್,kg
+LEX-0084,Milk,ಹಾಲು,L
+LEX-0085,Curd,ಮೊಸರು,kg
+LEX-0086,Buttermilk,ಮಜ್ಜಿಗೆ,L
+LEX-0087,Paneer,ಪನೀರ್,kg
+LEX-0088,Butter packet,ಬೆಣ್ಣೆ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0089,Cheese packet,ಚೀಸ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0090,Egg,ಮೊಟ್ಟೆ,pcs
+LEX-0090,Egg,ಮೊಟ್ಟೆಗಳು,pcs
+LEX-0091,Bread loaf,ಬ್ರೆಡ್,pcs
+LEX-0091,Bread loaf,ಬ್ರೆಡ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0092,Rusk packet,ರಸ್ಕ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0093,Bun,ಬನ್,pcs
+LEX-0094,Parle-G,ಪಾರ್ಲೆ ಜಿ,pcs
+LEX-0094,Parle-G,ಪಾರ್ಲೆ-ಜಿ,pcs
+LEX-0095,Maggi 70g,ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0096,Marie biscuits 100g,ಮೇರಿ ಬಿಸ್ಕತ್ತು,pcs
+LEX-0097,Good Day biscuit packet,ಗುಡ್ ಡೇ ಬಿಸ್ಕತ್ತು,pcs
+LEX-0098,Oreo biscuit packet,ಓರಿಯೋ ಬಿಸ್ಕತ್ತು,pcs
+LEX-0099,Potato chips packet,ಆಲೂಗಡ್ಡೆ ಚಿಪ್ಸ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0100,Mixture packet,ಮಿಕ್ಸ್ಚರ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0101,Kurkure packet,ಕುರ್ಕುರೆ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0102,Papad packet,ಹಪ್ಪಳ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0103,Chocolate bar,ಚಾಕೊಲೇಟ್ ಬಾರ್,pcs
+LEX-0104,Instant pasta packet,ಪಾಸ್ತಾ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0105,Tea powder 250g,ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0106,Coffee powder 100g,ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0107,Water bottle,ನೀರಿನ ಬಾಟಲಿ,pcs
+LEX-0107,Water bottle,ವಾಟರ್ ಬಾಟಲ್,pcs
+LEX-0108,Soft drink bottle,ಕೋಲ್ಡ್ ಡ್ರಿಂಕ್ ಬಾಟಲ್,pcs
+LEX-0109,Mango drink bottle,ಮಾವಿನ ಜ್ಯೂಸ್ ಬಾಟಲ್,pcs
+LEX-0110,Glucose powder packet,ಗ್ಲೂಕೋಸ್ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0111,Tomato ketchup bottle,ಟೊಮ್ಯಾಟೊ ಕೆಚಪ್ ಬಾಟಲ್,pcs
+LEX-0112,Mixed pickle jar,ಮಿಶ್ರ ಉಪ್ಪಿನಕಾಯಿ ಡಬ್ಬಿ,pcs
+LEX-0113,Mango pickle jar,ಮಾವಿನಕಾಯಿ ಉಪ್ಪಿನಕಾಯಿ ಡಬ್ಬಿ,pcs
+LEX-0114,Honey bottle,ಜೇನುತುಪ್ಪದ ಬಾಟಲಿ,pcs
+LEX-0115,Jam jar,ಜಾಮ್ ಬಾಟಲಿ,pcs
+LEX-0116,Baking soda packet,ಅಡುಗೆ ಸೋಡಾ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0117,Baking powder packet,ಬೇಕಿಂಗ್ ಪೌಡರ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0118,Bath soap 100g,ಸ್ನಾನದ ಸಾಬೂನು,pcs
+LEX-0118,Bath soap 100g,ಸಾಬೂನು,pcs
+LEX-0119,Shampoo sachet,ಶಾಂಪೂ ಸ್ಯಾಶೆ,pcs
+LEX-0119,Shampoo sachet,ಶಾಂಪೂ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0120,Shampoo bottle,ಶಾಂಪೂ ಬಾಟಲಿ,pcs
+LEX-0121,Toothpaste 100g,ಟೂತ್‌ಪೇಸ್ಟ್,pcs
+LEX-0121,Toothpaste 100g,ಟೂತ್ ಪೇಸ್ಟ್,pcs
+LEX-0122,Toothbrush,ಟೂತ್ ಬ್ರಷ್,pcs
+LEX-0123,Hair oil bottle,ತಲೆ ಎಣ್ಣೆ ಬಾಟಲಿ,pcs
+LEX-0124,Coconut hair oil bottle,ಕೊಬ್ಬರಿ ಕೂದಲು ಎಣ್ಣೆ ಬಾಟಲಿ,pcs
+LEX-0125,Face wash tube,ಫೇಸ್ ವಾಶ್ ಟ್ಯೂಬ್,pcs
+LEX-0126,Talcum powder,ಟಾಲ್ಕಂ ಪೌಡರ್,pcs
+LEX-0127,Sanitary pads packet,ಸ್ಯಾನಿಟರಿ ಪ್ಯಾಡ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0128,Diaper packet,ಡೈಪರ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0129,Shaving cream tube,ಶೇವಿಂಗ್ ಕ್ರೀಮ್ ಟ್ಯೂಬ್,pcs
+LEX-0130,Razor,ರೇಜರ್,pcs
+LEX-0131,Handwash bottle,ಹ್ಯಾಂಡ್ ವಾಶ್ ಬಾಟಲ್,pcs
+LEX-0132,Detergent 1kg packet,ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0132,Detergent 1kg packet,ಡಿಟರ್ಜೆಂಟ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0133,Laundry soap bar,ಬಟ್ಟೆ ಒಗೆಯುವ ಸಾಬೂನು,pcs
+LEX-0134,Dishwash bar,ಪಾತ್ರೆ ತೊಳೆಯುವ ಸಾಬೂನು,pcs
+LEX-0135,Dishwash liquid bottle,ಪಾತ್ರೆ ತೊಳೆಯುವ ಲಿಕ್ವಿಡ್,pcs
+LEX-0136,Floor cleaner bottle,ನೆಲ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಲಿಕ್ವಿಡ್,pcs
+LEX-0137,Toilet cleaner bottle,ಟಾಯ್ಲೆಟ್ ಕ್ಲೀನರ್ ಬಾಟಲಿ,pcs
+LEX-0138,Scrub pad,ಸ್ಕ್ರಬ್ಬರ್,pcs
+LEX-0139,Broom,ಪೊರಕೆ,pcs
+LEX-0140,Garbage bag roll,ಕಸದ ಚೀಲದ ರೋಲ್,pcs
+LEX-0141,Matchbox,ಬೆಂಕಿಪೊಟ್ಟಣ,pcs
+LEX-0142,Candles packet,ಮೇಣದಬತ್ತಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0143,Incense sticks packet,ಅಗರಬತ್ತಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0144,Camphor packet,ಕರ್ಪೂರ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0145,Cotton wicks packet,ಹತ್ತಿ ಬತ್ತಿ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0146,Mosquito coil packet,ಸೊಳ್ಳೆ ಕಾಯಿಲ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0147,Mosquito repellent refill,ಸೊಳ್ಳೆ ಲಿಕ್ವಿಡ್ ರೀಫಿಲ್,pcs
+LEX-0148,Tissue paper packet,ಟಿಶ್ಯೂ ಪೇಪರ್ ಪ್ಯಾಕೆಟ್,pcs
+LEX-0149,Aluminium foil roll,ಅಲ್ಯೂಮಿನಿಯಂ ಫಾಯಿಲ್ ರೋಲ್,pcs
+LEX-0150,Battery,ಬ್ಯಾಟರಿ,pcs
+LEX-0150,Battery,ಎಎ ಬ್ಯಾಟರಿ,pcs
+LEX-0151,Onions,ಈರುಳ್ಳಿ,kg
+LEX-0152,Potatoes,ಆಲೂಗಡ್ಡೆ,kg
+LEX-0153,Tomatoes,ಟೊಮ್ಯಾಟೊ,kg
+LEX-0154,Garlic,ಬೆಳ್ಳುಳ್ಳಿ,kg
+LEX-0155,Ginger,ಶುಂಠಿ,kg
+LEX-0156,Green chillies,ಹಸಿ ಮೆಣಸಿನಕಾಯಿ,kg
+LEX-0157,Lemons,ನಿಂಬೆಹಣ್ಣು,kg
+LEX-0158,Fresh coconut,ತೆಂಗಿನಕಾಯಿ,pcs
+LEX-0159,Banana,ಬಾಳೆಹಣ್ಣು,pcs

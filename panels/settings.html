@@ -1,0 +1,79 @@
+<section id="page-settings" class="page" hidden>
+  <div class="page-head"><h1>Settings</h1></div>
+  <div class="settings-grid">
+    <div class="card">
+      <div class="card-head"><h2>Store profile</h2></div>
+      <form id="settings-form" class="form-grid">
+        <label class="field"><span>Store name</span><input id="store-name" maxlength="80" required></label>
+        <label class="field"><span>Owner name</span><input id="store-owner-name" maxlength="80"></label>
+        <label class="field span2"><span>Store address</span><textarea id="store-address" maxlength="300" rows="2"></textarea></label>
+        <label class="field"><span>Store phone</span><input id="store-phone" type="tel" maxlength="32"></label>
+        <label class="field"><span>UPI ID</span><input id="store-upi" maxlength="132"></label>
+        <label class="field"><span>GST registration</span><select id="store-registration">
+          <option value="unregistered">Unregistered</option><option value="composition">Composition</option><option value="regular">Regular</option>
+        </select></label>
+        <label class="field"><span>GSTIN</span><input id="store-gstin" maxlength="15" spellcheck="false"></label>
+        <label class="field span2"><span>Receipt header</span><textarea id="store-receipt-header" maxlength="300" rows="2"></textarea></label>
+        <label class="field span2"><span>Receipt footer</span><textarea id="store-receipt-footer" maxlength="300" rows="2"></textarea></label>
+        <div class="field span2">
+          <label for="store-logo-file">Store logo</label>
+          <input id="store-logo-file" type="file" accept="image/png,image/jpeg,image/webp">
+          <small>PNG, JPEG, or WebP up to 256 KB.</small>
+          <div class="actions"><img id="store-logo-preview" alt="Store logo preview" hidden><button class="btn compact" id="remove-store-logo" type="button" hidden>Remove logo</button></div>
+        </div>
+        <p class="notice error span2" id="store-profile-error" role="alert" hidden></p>
+        <div class="actions span2"><button class="btn primary" type="submit">Save profile</button></div>
+      </form>
+    </div>
+    <div class="settings-side">
+      <section class="card" aria-labelledby="settings-account">
+        <div class="card-head"><h2 id="settings-account">Account and security</h2></div>
+        <p id="account-status" role="status"></p>
+        <div class="actions settings-actions">
+          <button class="btn" id="open-account-change" type="button">Change phone or PIN</button>
+          <button class="btn" id="sign-out" type="button">Sign out</button>
+          <button class="btn" id="sign-out-all" type="button">Sign out of all devices</button>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="settings-staff">
+        <div class="card-head"><h2 id="settings-staff">Staff accounts</h2></div>
+        <p>Staff can confirm new bills. Sessions lock after 15 minutes of inactivity.</p>
+        <label class="field"><span>Current owner PIN to save or remove staff</span>
+          <input id="staff-owner-pin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></label>
+        <form id="staff-form" class="form-grid">
+          <label class="field"><span>Staff name</span><input name="name" maxlength="80" required></label>
+          <label class="field"><span>Phone with country code</span><input name="phone" type="tel" maxlength="32" required></label>
+          <label class="field"><span>New staff PIN</span><input name="newPin" type="password" pattern="[0-9]{4,6}" maxlength="6" inputmode="numeric" autocomplete="new-password" required></label>
+          <button class="btn" type="submit">Save staff account</button>
+        </form>
+        <p id="staff-error" class="notice error" role="alert" hidden></p>
+        <div id="staff-accounts"></div>
+      </section>
+      <section class="card" aria-labelledby="settings-backup">
+        <div class="card-head"><h2 id="settings-backup">Backup and data</h2></div>
+        <p id="settings-backup-date"></p>
+        <p id="automatic-backup-status"></p>
+        <div class="actions settings-actions">
+          <button class="btn primary" id="backup" type="button">Export JSON backup</button>
+          <button class="btn" type="button" data-action="settings-csv">Import products CSV</button>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="settings-about">
+        <div class="card-head"><h2 id="settings-about">About Kirana AI</h2></div>
+        <dl class="settings-facts" id="settings-facts"></dl>
+        <a class="link-btn" href="/help" target="_blank" rel="noopener noreferrer">Open help guide</a>
+      </section>
+      <details class="card settings-danger">
+        <summary>Danger zone</summary>
+        <p>Restoring a JSON backup replaces the current products, sales, stock history, cash records, and profile.</p>
+        <div class="actions settings-actions">
+          <button class="btn" id="restore" type="button">Restore JSON backup</button>
+          <input type="file" id="restore-file" accept=".json,application/json" hidden>
+          <button class="btn danger" id="reset-demo" type="button">Reset demo catalog</button>
+          <button class="btn danger" id="start-fresh" type="button">Start fresh with my own catalog</button>
+        </div>
+        <p id="demo-reset-status" class="muted"></p>
+      </details>
+    </div>
+  </div>
+</section>

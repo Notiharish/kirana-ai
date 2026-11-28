@@ -1,0 +1,63 @@
+<section id="page-reports" class="page" hidden>
+  <div class="page-head report-page-head"><h1>Reports</h1><button class="btn profit-toggle" id="toggle-report-private" type="button" aria-pressed="false">Show owner totals</button></div>
+  <div class="card report-filters">
+    <label class="field"><span>Period</span><select id="report-period">
+      <option value="today">Today</option><option value="yesterday">Yesterday</option><option value="week">Last 7 days</option>
+      <option value="last30">Last 30 days</option><option value="month">This month</option><option value="last-month">Last month</option>
+      <option value="all">All time</option><option value="custom">Custom range</option>
+    </select></label>
+    <div id="report-custom" class="report-custom" hidden>
+      <label class="field"><span>From</span><input type="date" id="report-from"></label>
+      <label class="field"><span>To</span><input type="date" id="report-to"></label>
+    </div>
+    <label class="report-compare"><input id="report-compare" type="checkbox"> Compare with previous period</label>
+    <p id="report-range-label" role="status"></p>
+    <p id="report-range-error" class="notice warn" hidden role="status"></p>
+  </div>
+  <div class="cards report-metrics" id="report-metrics"></div>
+  <div class="card report-trend-card">
+    <div class="card-head"><h2>Sales trend</h2><div class="report-controls">
+      <label class="field"><span>Group by</span><select id="report-trend-group"><option value="auto">Auto</option><option value="hour" id="report-trend-hour">Hour</option><option value="day">Day</option><option value="week">Week</option></select></label>
+      <label class="field" id="report-trend-measure-field" hidden><span>Measure</span><select id="report-trend-measure"><option value="revenue">Revenue</option><option value="profit">Gross profit</option></select></label>
+    </div></div>
+    <div id="report-trend"></div>
+  </div>
+  <div class="card report-section report-data-card">
+    <div class="card-head"><h2>Report breakdown</h2>
+      <div class="report-controls">
+      <label class="field"><span>View</span><select id="report-breakdown">
+        <option value="product">By product</option><option value="category">By category</option><option value="customer">By customer</option>
+        <option value="payment">By payment mode</option><option value="stock">Current stock</option><option value="hours">Hourly sales</option>
+      </select></label>
+      <label class="field" id="report-breakdown-sort-field"><span>Product order</span><select id="report-breakdown-sort">
+        <option value="top">Top sellers by revenue</option><option value="low">Slow movers by revenue</option>
+      </select></label>
+      </div>
+    </div>
+    <div id="report-breakdown-body"></div>
+    <div class="inventory-pager" id="report-breakdown-pager"></div>
+  </div>
+  <div class="card report-section report-data-card">
+    <div class="card-head"><div><h2>Sales history</h2><p id="report-caption"></p></div>
+      <div class="report-controls">
+        <label class="field"><span>Search bills</span><input id="report-search" type="search" placeholder="Bill, customer or product"></label>
+        <label class="field"><span>Sort by</span><select id="report-sort"></select></label>
+      </div>
+    </div>
+    <div id="sales-table"></div>
+    <nav id="report-history-pager" class="inventory-pager" aria-label="Sales history pagination"></nav>
+  </div>
+  <div class="card report-section">
+    <div class="card-head"><div><h2>Export reports</h2><p>Exports use the selected period.</p></div></div>
+    <div class="report-controls">
+      <label class="field"><span>Format of the report</span><select id="report-export-kind">
+        <option value="lines">Sale line items</option><option value="day">Totals by day</option><option value="product">Totals by product</option>
+        <option value="category">Totals by category</option><option value="customer">Totals by customer</option><option value="payment">Totals by payment mode</option>
+      </select></label>
+      <button class="btn" id="export-sales" type="button">Export CSV</button>
+      <button class="btn" id="export-excel" type="button">Export Excel</button>
+      <button class="btn" id="print-report" type="button">Print / Save PDF</button>
+    </div>
+  </div>
+  <p id="report-footer" class="footer-note"></p>
+</section>

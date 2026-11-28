@@ -1,0 +1,86 @@
+<section id="page-billing" class="page" hidden>
+  <div class="page-head billing-head">
+    <h1>Billing</h1>
+    <div class="actions">
+      <button class="btn" id="hold-bill" type="button">Hold bill</button>
+      <button class="btn" id="clear-bill" type="button">Clear draft</button>
+    </div>
+  </div>
+  <div class="card billing-customer-strip">
+    <div><strong id="selected-billing-customer">Walk-in</strong><p id="billing-credit-context" class="muted"></p></div>
+    <div class="actions"><button class="btn" type="button" data-action="customers">Choose customer</button>
+      <button class="btn" id="billing-walk-in" type="button" hidden>Use walk-in</button></div>
+  </div>
+  <div id="billing-drafts" class="billing-drafts" role="group" aria-label="Open bills"></div>
+  <details class="draft-transfer">
+    <summary>Transfer draft bills</summary>
+    <div class="actions">
+      <button class="btn compact" id="export-drafts" type="button">Export drafts</button>
+      <label class="field"><span>Import drafts</span><input id="import-drafts" type="file" accept=".json,application/json"></label>
+    </div>
+  </details>
+  <p id="draft-status" class="notice warn" role="status" hidden></p>
+  <div class="billing-grid">
+    <div class="stack">
+      <div class="card">
+        <div class="card-head"><h2>Customer order</h2></div>
+        <div class="billing-dictation">
+          <label class="field"><span>Dictation language</span>
+            <select id="billing-voice-language">
+              <option value="en-IN">English</option><option value="hi-IN">Hindi</option><option value="te-IN">Telugu</option><option value="kn-IN">Kannada</option>
+            </select>
+          </label>
+          <button class="btn" id="billing-mic" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span id="billing-mic-label">Start listening</span></button>
+        </div>
+        <p id="billing-voice-status" class="muted billing-voice-status" role="status" hidden></p>
+        <label class="field"><span>Order transcript</span><textarea id="order-input" placeholder="Type or dictate products and quantities" spellcheck="false"></textarea></label>
+        <div class="actions billing-order-actions">
+          <button class="btn primary" id="parse-order" type="button">Build bill <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button class="link-btn" id="focus-order" type="button">Use Wispr Flow</button>
+        </div>
+        <details class="billing-examples"><summary>Try an example</summary><div class="examples"><button class="example" data-example="Two kg rice, one litre sunflower oil and three Parle-G packets">English · 3 items</button><button class="example" data-example="दो किलो चावल और एक लीटर सूरजमुखी का तेल" lang="hi">हिन्दी</button><button class="example" data-example="రెండు కిలోల బియ్యం, ఒక లీటరు పొద్దుతిరుగుడు నూనె మరియు మూడు పార్లే జీ ప్యాకెట్లు" lang="te">తెలుగు</button><button class="example" data-example="ಎರಡು ಕೆಜಿ ಅಕ್ಕಿ">Kannada</button><button class="example" data-example="Do kilo chawal aur ek litre sunflower oil">Hinglish</button><button class="example" data-example="500 grams sugar">500 g sugar</button></div></details>
+        <div id="parse-feedback" class="billing-parse" hidden></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>Add item</h2><button class="btn compact" data-action="scan-barcode" type="button">Scan barcode</button></div>
+        <form id="manual-form" class="form-grid" autocomplete="off">
+          <label class="field span2"><span>Find a product</span><input type="search" id="manual-search" placeholder="Search name, alias, or SKU" aria-describedby="manual-selection"></label>
+          <div id="manual-results" class="span2 manual-results" aria-label="Matching products" hidden></div>
+          <p id="manual-selection" class="span2 muted">Choose a product from the search results.</p>
+          <label class="field"><span id="manual-qty-label">Quantity</span><input id="manual-qty" type="number" min="0.001" step="0.001" value="1" required disabled></label>
+          <button class="btn manual-add" id="manual-add" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Add to bill</button>
+        </form>
+        <div id="manual-error" class="notice error" role="alert" hidden></div>
+      </div>
+    </div>
+    <div class="card billing-preview">
+      <div class="card-head"><div><h2>Bill preview</h2><p id="cart-caption">No items yet</p></div><button class="btn compact" id="read-bill" type="button" disabled>Read bill aloud</button></div>
+      <p id="read-bill-status" class="muted" role="status" hidden></p>
+      <div id="cart-items"></div>
+      <button class="link-btn" type="button" id="open-custom-item">+ Add one-off item</button>
+      <div class="form-grid bill-adjustments">
+        <label class="field"><span>Discount (₹)</span><input id="bill-discount" type="number" min="0" step="0.01" placeholder="0"></label>
+        <label class="field"><span>Round-off (₹)</span><input id="bill-round" type="number" step="0.01" placeholder="e.g. -3"></label>
+      </div>
+      <div class="total-box billing-totals">
+        <div><span>Customer total</span><strong id="customer-total" class="grand mono">₹0</strong></div><div id="bill-adjustment-summary" hidden></div>
+        <button class="link-btn profit-toggle" id="toggle-billing-profit" type="button" aria-pressed="false"></button>
+        <section id="billing-private-totals" hidden></section>
+      </div>
+      <div class="checkout-fields">
+  <label class="field"><span>Payment mode</span>
+    <select id="payment-mode" required>
+      <option value="">Choose payment mode</option><option value="cash">Cash</option>
+      <option value="upi">UPI / QR</option><option value="udhaar">Udhaar</option>
+    </select>
+  </label>
+  <div id="checkout-upi" class="checkout-upi" hidden></div>
+  <label id="gst-invoice-field" class="field" hidden><span>Receipt type</span><select id="gst-invoice-mode">
+    <option value="">Sales receipt</option><option value="local">GST invoice · local retail (CGST + SGST)</option>
+  </select></label>
+  <input type="hidden" id="customer-name"><input type="hidden" id="billing-customer-id">
+  <div class="credit-fields" id="credit-fields" hidden>
+    <input type="hidden" id="customer-phone">
+    <label class="field"><span>Udhaar due date</span><input id="udhaar-due-day" type="date"><small>Defaults to 7 days after the sale.</small></label>
+  </div>
+</div><div id="cart-error" class="notice error" hidden style="margin-bottom:10px"></div><button class="btn primary full" id="confirm-sale" disabled>Confirm sale &amp; generate receipt</button><p class="footer-note" id="bill-confirm-preview"></p></div></div></section>

@@ -1,0 +1,33 @@
+{
+  "products": 159,
+  "categories": 14,
+  "aliases": 781,
+  "romanized_aliases": 56,
+  "utterances": 22535,
+  "splits": {
+    "train": 9053,
+    "validation": 6662,
+    "test": 6820
+  },
+  "languages": {
+    "en": 4970,
+    "te": 5434,
+    "hi": 5432,
+    "kn": 5201,
+    "mixed": 1498
+  },
+  "intents": {
+    "add_items": 22377,
+    "clarify_product": 8,
+    "clarify_quantity": 6,
+    "budget": 4,
+    "remove_item": 4,
+    "correct_quantity": 4,
+    "ask_total": 4,
+    "payment_preference": 4,
+    "availability_question": 4,
+    "resolve_catalog_variant": 120
+  },
+  "regression_cases": 707,
+  "source": "synthetic text; not previously trained weights or recordings"
+}

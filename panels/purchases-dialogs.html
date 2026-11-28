@@ -1,0 +1,49 @@
+<dialog id="purchase-dialog" class="dialog">
+  <div class="dialog-inner stack">
+    <div class="card-head"><h2>Record purchase</h2><button class="btn compact" type="button" data-close="purchase-dialog">Close</button></div>
+    <form id="purchase-form" class="stack">
+      <label class="field"><span>Supplier</span><select name="supplier" required></select></label>
+      <label class="field"><span>Supplier invoice number</span><input name="reference" maxlength="80" required></label>
+      <div class="stack" id="purchase-lines"></div>
+      <button class="btn" type="button" id="purchase-add-line">Add product line</button>
+      <label class="field"><span>Amount paid now (₹)</span><input name="paid" type="number" min="0" step=".01" value="0" required></label>
+      <p class="muted">The latest purchase cost becomes the product’s cost for future bills.</p>
+      <p id="purchase-error" class="notice error" role="alert" hidden></p>
+      <button class="btn primary" type="submit">Save purchase</button>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="supplier-dialog" class="dialog">
+  <div class="dialog-inner stack">
+    <div class="card-head"><h2>Suppliers</h2><button class="btn compact" type="button" data-close="supplier-dialog">Close</button></div>
+    <form id="supplier-form" class="form-grid">
+      <label class="field"><span>Supplier name</span><input name="name" maxlength="80" required></label>
+      <label class="field"><span>Phone (optional)</span><input name="phone" type="tel" maxlength="32"></label>
+      <p id="supplier-error" class="notice error span2" role="alert" hidden></p>
+      <button class="btn primary" type="submit">Add supplier</button>
+    </form>
+    <label class="field"><span>View ledger</span><select id="supplier-ledger-picker"></select></label>
+    <div id="supplier-ledger"></div>
+    <form id="supplier-payment-form" class="form-grid" hidden>
+      <label class="field"><span>Payment (₹)</span><input name="amount" type="number" min=".01" step=".01" required></label>
+      <label class="field"><span>Payment reference (optional)</span><input name="reference" maxlength="80"></label>
+      <p id="supplier-payment-error" class="notice error span2" role="alert" hidden></p>
+      <button class="btn primary" type="submit">Record supplier payment</button>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="stocktake-dialog" class="dialog">
+  <div class="dialog-inner stack">
+    <div class="card-head"><h2>Stocktake</h2><button class="btn compact" type="button" data-close="stocktake-dialog">Close</button></div>
+    <form id="stocktake-form" class="stack">
+      <label class="field"><span>Product</span><select name="sku" required></select></label>
+      <p id="stocktake-expected"></p>
+      <label class="field"><span>Counted stock (sale units)</span><input name="counted" type="number" min="0" step=".001" required></label>
+      <p id="stocktake-error" class="notice error" role="alert" hidden></p>
+      <button class="btn primary" type="submit">Save count</button>
+    </form>
+    <div id="stocktake-history"></div>
+  </div>
+</dialog>

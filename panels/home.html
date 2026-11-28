@@ -1,0 +1,63 @@
+<section id="page-dashboard" class="page">
+  <div class="page-head">
+    <div><div class="eyebrow" id="today-label"></div><h1 id="home-title">Your store, at a glance.</h1></div>
+    <div class="actions" aria-label="Quick actions">
+      <button type="button" class="btn primary" data-action="start-bill">New bill</button>
+      <button type="button" class="btn" data-action="payment-received">Payment received</button>
+      <button type="button" class="btn" data-action="add-expense">Add expense</button>
+      <button type="button" class="btn" data-action="quick-restock">Restock</button>
+      <button type="button" class="btn" data-action="scan-barcode">Scan barcode</button>
+    </div>
+  </div>
+  <div id="home-alerts" class="home-alerts" aria-label="Store alerts"></div>
+  <div class="home-metric-controls">
+    <div class="home-period" role="group" aria-label="Dashboard period">
+      <button type="button" data-home-period="today" aria-pressed="true">Today</button>
+      <button type="button" data-home-period="yesterday" aria-pressed="false">Yesterday</button>
+      <button type="button" data-home-period="this-week" aria-pressed="false">This week</button>
+    </div>
+  </div>
+  <div class="cards" id="home-metrics"></div>
+  <div class="hero">
+    <div><h2>Speak an order. Get a bill.</h2><p id="voice-status" role="status">Choose a language and use the mic to start a bill.</p></div>
+    <div class="hero-controls">
+      <label class="hero-language"><span>Order language</span>
+        <select id="voice-language">
+          <option value="en-IN">English</option><option value="hi-IN">Hindi</option>
+          <option value="te-IN">Telugu</option><option value="kn-IN">Kannada</option>
+        </select>
+      </label>
+      <button class="btn" id="home-mic" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span id="home-mic-label">Start listening</span></button>
+    </div>
+  </div>
+  <div class="split home-operations">
+    <section class="card" aria-labelledby="debtors-heading">
+      <div class="card-head"><div><h2 id="debtors-heading">Udhaar debtors</h2><p>Largest outstanding balances</p></div><button class="btn compact" type="button" data-action="customers">Customers</button></div>
+      <div id="home-debtors"></div>
+    </section>
+    <section class="card" aria-labelledby="cash-heading">
+      <div class="card-head"><div><h2 id="cash-heading">Today’s cash summary</h2><p id="cash-status"></p></div><button class="btn compact" type="button" data-action="close-day" id="close-day">Close day</button></div>
+      <div id="cash-summary"></div>
+      <button type="button" class="link-btn" id="edit-opening-cash" data-action="opening-cash">Set opening cash</button>
+    </section>
+  </div>
+  <div class="split home-insights">
+    <div class="card">
+      <div class="card-head"><div><h2>Daily sales</h2><p>Last 7 days · INR</p></div></div>
+      <div id="home-chart"></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><div><h2>Top 5 items sold this week</h2><p>Ranked by quantity in each sale unit</p></div></div>
+      <div id="home-top-items"></div>
+    </div>
+  </div>
+  <div class="card home-section">
+    <div class="card-head"><div><h2>Low stock</h2><p>At or below reorder threshold</p></div><button class="link-btn" data-action="low-stock">View all →</button></div>
+    <div id="home-low"></div>
+    <a id="share-reorder" class="btn" target="_blank" rel="noopener noreferrer" hidden>Share reorder list on WhatsApp</a>
+  </div>
+  <div class="card home-section">
+    <div class="card-head"><h2>Recent transactions</h2><button class="link-btn" data-go="reports">View all →</button></div>
+    <div id="recent-sales"></div>
+  </div>
+</section>

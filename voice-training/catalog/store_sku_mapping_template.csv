@@ -1,0 +1,160 @@
+﻿product_id,canonical_name,store_sku,store_product_name,sale_unit,verified
+LEX-0001,Rice,,,kg,false
+LEX-0002,Sona masoori rice,,,kg,false
+LEX-0003,Basmati rice,,,kg,false
+LEX-0004,Brown rice,,,kg,false
+LEX-0005,Idli rice,,,kg,false
+LEX-0006,Wheat,,,kg,false
+LEX-0007,Wheat flour,,,kg,false
+LEX-0008,Maida,,,kg,false
+LEX-0009,Semolina,,,kg,false
+LEX-0010,Idli rava,,,kg,false
+LEX-0011,Rice flour,,,kg,false
+LEX-0012,Gram flour,,,kg,false
+LEX-0013,Ragi flour,,,kg,false
+LEX-0014,Ragi,,,kg,false
+LEX-0015,Jowar,,,kg,false
+LEX-0016,Bajra,,,kg,false
+LEX-0017,Flattened rice,,,kg,false
+LEX-0018,Puffed rice,,,kg,false
+LEX-0019,Vermicelli,,,kg,false
+LEX-0020,Oats,,,kg,false
+LEX-0021,Toor dal,,,kg,false
+LEX-0022,Moong dal,,,kg,false
+LEX-0023,Whole green gram,,,kg,false
+LEX-0024,Urad dal,,,kg,false
+LEX-0025,Whole black gram,,,kg,false
+LEX-0026,Chana dal,,,kg,false
+LEX-0027,Roasted chana dal,,,kg,false
+LEX-0028,Roasted whole chana,,,kg,false
+LEX-0029,Masoor dal,,,kg,false
+LEX-0030,Kabuli chana,,,kg,false
+LEX-0031,Black chickpeas,,,kg,false
+LEX-0032,Rajma,,,kg,false
+LEX-0033,Horse gram,,,kg,false
+LEX-0034,Cowpeas,,,kg,false
+LEX-0035,Dried green peas,,,kg,false
+LEX-0036,Soya chunks,,,kg,false
+LEX-0037,Sunflower oil,,,L,false
+LEX-0038,Groundnut oil,,,L,false
+LEX-0039,Sesame oil,,,L,false
+LEX-0040,Mustard oil,,,L,false
+LEX-0041,Coconut cooking oil,,,L,false
+LEX-0042,Rice bran oil,,,L,false
+LEX-0043,Ghee,,,kg,false
+LEX-0044,Vanaspati,,,kg,false
+LEX-0045,Sugar,,,kg,false
+LEX-0046,Jaggery,,,kg,false
+LEX-0047,Salt,,,kg,false
+LEX-0048,Rock salt,,,kg,false
+LEX-0049,Tamarind,,,kg,false
+LEX-0050,Groundnuts,,,kg,false
+LEX-0051,Dried coconut,,,kg,false
+LEX-0052,Sago,,,kg,false
+LEX-0053,Corn flour,,,kg,false
+LEX-0054,Cumin seeds,,,kg,false
+LEX-0055,Mustard seeds,,,kg,false
+LEX-0056,Coriander seeds,,,kg,false
+LEX-0057,Fenugreek seeds,,,kg,false
+LEX-0058,Fennel seeds,,,kg,false
+LEX-0059,Carom seeds,,,kg,false
+LEX-0060,Black pepper,,,kg,false
+LEX-0061,Dried red chillies,,,kg,false
+LEX-0062,Cloves,,,kg,false
+LEX-0063,Cinnamon,,,kg,false
+LEX-0064,Green cardamom,,,kg,false
+LEX-0065,Black cardamom,,,kg,false
+LEX-0066,Bay leaf,,,kg,false
+LEX-0067,Sesame seeds,,,kg,false
+LEX-0068,Poppy seeds,,,kg,false
+LEX-0069,Turmeric powder 100g,,,pcs,false
+LEX-0070,Chilli powder 100g,,,pcs,false
+LEX-0071,Coriander powder packet,,,pcs,false
+LEX-0072,Garam masala packet,,,pcs,false
+LEX-0073,Sambar powder packet,,,pcs,false
+LEX-0074,Rasam powder packet,,,pcs,false
+LEX-0075,Asafoetida packet,,,pcs,false
+LEX-0076,Biryani masala packet,,,pcs,false
+LEX-0077,Chaat masala packet,,,pcs,false
+LEX-0078,Cashews,,,kg,false
+LEX-0079,Almonds,,,kg,false
+LEX-0080,Raisins,,,kg,false
+LEX-0081,Dates,,,kg,false
+LEX-0082,Pistachios,,,kg,false
+LEX-0083,Walnuts,,,kg,false
+LEX-0084,Milk,,,L,false
+LEX-0085,Curd,,,kg,false
+LEX-0086,Buttermilk,,,L,false
+LEX-0087,Paneer,,,kg,false
+LEX-0088,Butter packet,,,pcs,false
+LEX-0089,Cheese packet,,,pcs,false
+LEX-0090,Egg,,,pcs,false
+LEX-0091,Bread loaf,,,pcs,false
+LEX-0092,Rusk packet,,,pcs,false
+LEX-0093,Bun,,,pcs,false
+LEX-0094,Parle-G,,,pcs,false
+LEX-0095,Maggi 70g,,,pcs,false
+LEX-0096,Marie biscuits 100g,,,pcs,false
+LEX-0097,Good Day biscuit packet,,,pcs,false
+LEX-0098,Oreo biscuit packet,,,pcs,false
+LEX-0099,Potato chips packet,,,pcs,false
+LEX-0100,Mixture packet,,,pcs,false
+LEX-0101,Kurkure packet,,,pcs,false
+LEX-0102,Papad packet,,,pcs,false
+LEX-0103,Chocolate bar,,,pcs,false
+LEX-0104,Instant pasta packet,,,pcs,false
+LEX-0105,Tea powder 250g,,,pcs,false
+LEX-0106,Coffee powder 100g,,,pcs,false
+LEX-0107,Water bottle,,,pcs,false
+LEX-0108,Soft drink bottle,,,pcs,false
+LEX-0109,Mango drink bottle,,,pcs,false
+LEX-0110,Glucose powder packet,,,pcs,false
+LEX-0111,Tomato ketchup bottle,,,pcs,false
+LEX-0112,Mixed pickle jar,,,pcs,false
+LEX-0113,Mango pickle jar,,,pcs,false
+LEX-0114,Honey bottle,,,pcs,false
+LEX-0115,Jam jar,,,pcs,false
+LEX-0116,Baking soda packet,,,pcs,false
+LEX-0117,Baking powder packet,,,pcs,false
+LEX-0118,Bath soap 100g,,,pcs,false
+LEX-0119,Shampoo sachet,,,pcs,false
+LEX-0120,Shampoo bottle,,,pcs,false
+LEX-0121,Toothpaste 100g,,,pcs,false
+LEX-0122,Toothbrush,,,pcs,false
+LEX-0123,Hair oil bottle,,,pcs,false
+LEX-0124,Coconut hair oil bottle,,,pcs,false
+LEX-0125,Face wash tube,,,pcs,false
+LEX-0126,Talcum powder,,,pcs,false
+LEX-0127,Sanitary pads packet,,,pcs,false
+LEX-0128,Diaper packet,,,pcs,false
+LEX-0129,Shaving cream tube,,,pcs,false
+LEX-0130,Razor,,,pcs,false
+LEX-0131,Handwash bottle,,,pcs,false
+LEX-0132,Detergent 1kg packet,,,pcs,false
+LEX-0133,Laundry soap bar,,,pcs,false
+LEX-0134,Dishwash bar,,,pcs,false
+LEX-0135,Dishwash liquid bottle,,,pcs,false
+LEX-0136,Floor cleaner bottle,,,pcs,false
+LEX-0137,Toilet cleaner bottle,,,pcs,false
+LEX-0138,Scrub pad,,,pcs,false
+LEX-0139,Broom,,,pcs,false
+LEX-0140,Garbage bag roll,,,pcs,false
+LEX-0141,Matchbox,,,pcs,false
+LEX-0142,Candles packet,,,pcs,false
+LEX-0143,Incense sticks packet,,,pcs,false
+LEX-0144,Camphor packet,,,pcs,false
+LEX-0145,Cotton wicks packet,,,pcs,false
+LEX-0146,Mosquito coil packet,,,pcs,false
+LEX-0147,Mosquito repellent refill,,,pcs,false
+LEX-0148,Tissue paper packet,,,pcs,false
+LEX-0149,Aluminium foil roll,,,pcs,false
+LEX-0150,Battery,,,pcs,false
+LEX-0151,Onions,,,kg,false
+LEX-0152,Potatoes,,,kg,false
+LEX-0153,Tomatoes,,,kg,false
+LEX-0154,Garlic,,,kg,false
+LEX-0155,Ginger,,,kg,false
+LEX-0156,Green chillies,,,kg,false
+LEX-0157,Lemons,,,kg,false
+LEX-0158,Fresh coconut,,,pcs,false
+LEX-0159,Banana,,,pcs,false

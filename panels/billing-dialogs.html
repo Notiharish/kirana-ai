@@ -1,0 +1,50 @@
+<dialog id="barcode-dialog" class="dialog" aria-labelledby="barcode-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="barcode-title">Scan barcode</h2><button type="button" class="btn compact" data-close="barcode-dialog">Done</button></div>
+    <form id="barcode-form">
+      <div class="operation-fields">
+        <label class="field"><span>Barcode or SKU</span><input id="barcode-value" maxlength="64" autocomplete="off" required><small>Use a barcode scanner or type the code.</small></label>
+        <video id="barcode-camera" autoplay playsinline muted hidden></video>
+        <p id="barcode-status" class="notice" role="status" hidden></p>
+        <p id="barcode-error" class="notice error" role="alert" hidden></p>
+      </div>
+      <div class="actions">
+        <button class="btn" id="start-barcode-camera" type="button">Use camera</button>
+        <button class="btn primary" type="submit">Add to bill</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="custom-item-dialog" class="dialog" aria-labelledby="custom-item-title"><div class="dialog-inner">
+  <div class="card-head"><h2 id="custom-item-title">Add one-off item</h2><button class="btn compact" type="button" data-close="custom-item-dialog">Close</button></div>
+  <form id="custom-item-form" class="operation-fields">
+    <label class="field"><span>Description</span><input id="custom-item-name" maxlength="100" required></label>
+    <label class="field"><span>Price (₹)</span><input id="custom-item-price" type="number" min="0.01" step="0.01" required></label>
+    <label class="field"><span>Purchase cost (₹, optional)</span><input id="custom-item-cost" type="number" min="0" step="0.01"></label>
+    <p id="custom-item-error" class="notice error" role="alert" hidden></p>
+    <button class="btn primary" type="submit">Add to bill</button>
+  </form>
+</div></dialog>
+
+<dialog id="upi-dialog" class="dialog" aria-labelledby="upi-title"><div class="dialog-inner">
+  <div class="card-head"><h2 id="upi-title">UPI payment</h2><button class="btn compact" type="button" data-close="upi-dialog">Close</button></div>
+  <div class="upi-payment" id="upi-contents"></div>
+</div></dialog>
+
+<dialog id="reverse-dialog" class="dialog" aria-labelledby="reverse-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="reverse-title">Void / Return</h2><button class="btn compact" data-close="reverse-dialog">Close</button></div>
+    <form id="reverse-form">
+      <div class="notice warn">Returned catalog items go back into stock. You can return individual quantities. Pay any refund separately. If you refund cash, record it under Add expense on the day you pay it.</div>
+      <div class="stack reverse-fields">
+        <label class="field"><span>Action</span><select id="reverse-kind"><option value="void">Void sale</option><option value="return">Return all items</option><option value="partial">Return selected quantities</option></select></label>
+        <label class="field"><span>Reason (optional)</span><input id="reverse-reason" maxlength="160"></label>
+      </div>
+      <div id="partial-return-items" class="operation-fields" hidden></div><p id="reverse-error" class="notice error" role="alert" hidden></p>
+      <div class="actions"><button class="btn" type="button" data-close="reverse-dialog">Cancel</button><button class="btn danger" type="submit">Confirm reversal</button></div>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="receipt-dialog" class="dialog"><div class="dialog-inner"><div class="card-head"><h2>Sale receipt</h2><button class="btn compact" data-close="receipt-dialog">Close</button></div><div id="receipt-content"></div><div class="actions"><button class="btn" id="download-receipt">Download text</button><button class="btn" id="share-receipt" type="button">Share on WhatsApp</button><button class="btn" id="receipt-upi" type="button" hidden>Show UPI QR</button><button class="btn primary" id="print-receipt">Print / Save PDF</button></div></div></dialog>

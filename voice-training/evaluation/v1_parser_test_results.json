@@ -1,0 +1,7310 @@
+{
+  "baseline": {
+    "passed": 355,
+    "total": 707,
+    "by_language": {
+      "en": {
+        "pass": 144,
+        "total": 168
+      },
+      "te": {
+        "pass": 100,
+        "total": 182
+      },
+      "hi": {
+        "pass": 89,
+        "total": 182
+      },
+      "kn": {
+        "pass": 22,
+        "total": 175
+      }
+    },
+    "failures": [
+      {
+        "utterance": "quarter kilo Rice",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo rice — Unknown product or quantity near “quarter kilo rice”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Rice",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo rice — Unknown product near “a kilo rice”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Rice",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo rice — Unknown product near “quarters of a kilo rice”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Wheat flour",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo wheat flour — Unknown product or quantity near “quarter kilo wheat flour”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Wheat flour",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo wheat flour — Unknown product near “a kilo wheat flour”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Wheat flour",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo wheat flour — Unknown product near “quarters of a kilo wheat flour”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Toor dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo toor dal — Unknown product or quantity near “quarter kilo toor dal”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Toor dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo toor dal — Unknown product near “a kilo toor dal”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Toor dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo toor dal — Unknown product near “quarters of a kilo toor dal”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Moong dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo moong dal — Unknown product or quantity near “quarter kilo moong dal”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Moong dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo moong dal — Unknown product near “a kilo moong dal”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Moong dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo moong dal — Unknown product near “quarters of a kilo moong dal”."
+        ]
+      },
+      {
+        "utterance": "half a litre Sunflower oil",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a litre sunflower oil — Unknown product near “a litre sunflower oil”."
+        ]
+      },
+      {
+        "utterance": "half a litre Groundnut oil",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a litre groundnut oil — Unknown product near “a litre groundnut oil”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Sugar",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo sugar — Unknown product or quantity near “quarter kilo sugar”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Sugar",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo sugar — Unknown product near “a kilo sugar”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Sugar",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo sugar — Unknown product near “quarters of a kilo sugar”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Salt",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo salt — Unknown product or quantity near “quarter kilo salt”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Salt",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo salt — Unknown product near “a kilo salt”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Salt",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo salt — Unknown product near “quarters of a kilo salt”."
+        ]
+      },
+      {
+        "utterance": "half a litre Milk",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a litre milk — Unknown product near “a litre milk”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Curd",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo curd — Unknown product or quantity near “quarter kilo curd”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Curd",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo curd — Unknown product near “a kilo curd”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Curd",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo curd — Unknown product near “quarters of a kilo curd”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో బియ్యం — Unknown product or quantity near “పావు కిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో బియ్యం — Unknown product or quantity near “పావుకిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో బియ్యం — Unknown product or quantity near “కాలు కిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో బియ్యం — Unknown product or quantity near “అరకిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో బియ్యం — Unknown product or quantity near “ముప్పావు కిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర బియ్యం — Unknown product or quantity near “కిలోన్నర బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు బియ్యం — Unknown product or quantity near “వంద గ్రాములు బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో గోధుమ పిండి — Unknown product or quantity near “పావు కిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో గోధుమ పిండి — Unknown product or quantity near “పావుకిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో గోధుమ పిండి — Unknown product or quantity near “కాలు కిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో గోధుమ పిండి — Unknown product or quantity near “అరకిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో గోధుమ పిండి — Unknown product or quantity near “ముప్పావు కిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర గోధుమ పిండి — Unknown product or quantity near “కిలోన్నర గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు గోధుమ పిండి — Unknown product or quantity near “వంద గ్రాములు గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో కందిపప్పు — Unknown product or quantity near “పావు కిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో కందిపప్పు — Unknown product or quantity near “పావుకిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో కందిపప్పు — Unknown product or quantity near “కాలు కిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో కందిపప్పు — Unknown product or quantity near “అరకిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో కందిపప్పు — Unknown product or quantity near “ముప్పావు కిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర కందిపప్పు — Unknown product or quantity near “కిలోన్నర కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు కందిపప్పు — Unknown product or quantity near “వంద గ్రాములు కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో పెసరపప్పు — Unknown product or quantity near “పావు కిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో పెసరపప్పు — Unknown product or quantity near “పావుకిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో పెసరపప్పు — Unknown product or quantity near “కాలు కిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో పెసరపప్పు — Unknown product or quantity near “అరకిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో పెసరపప్పు — Unknown product or quantity near “ముప్పావు కిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర పెసరపప్పు — Unknown product or quantity near “కిలోన్నర పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు పెసరపప్పు — Unknown product or quantity near “వంద గ్రాములు పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావు లీటరు సన్ ఫ్లవర్ ఆయిల్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు లీటరు సన్ ఫ్లవర్ ఆయిల్ — Unknown product or quantity near “పావు లీటరు సన్ ఫ్లవర్ ఆయిల్”."
+        ]
+      },
+      {
+        "utterance": "లీటరున్నర సన్ ఫ్లవర్ ఆయిల్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "లీటరున్నర సన్ ఫ్లవర్ ఆయిల్ — Unknown product or quantity near “లీటరున్నర సన్ ఫ్లవర్ ఆయిల్”."
+        ]
+      },
+      {
+        "utterance": "500 ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్ — Unknown product near “ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్”."
+        ]
+      },
+      {
+        "utterance": "పావు లీటరు వేరుశెనగ నూనె",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు లీటరు వేరుశెనగ నూనె — Unknown product or quantity near “పావు లీటరు వేరుశెనగ నూనె”."
+        ]
+      },
+      {
+        "utterance": "లీటరున్నర వేరుశెనగ నూనె",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "లీటరున్నర వేరుశెనగ నూనె — Unknown product or quantity near “లీటరున్నర వేరుశెనగ నూనె”."
+        ]
+      },
+      {
+        "utterance": "500 ఎంఎల్ వేరుశెనగ నూనె",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ఎంఎల్ వేరుశెనగ నూనె — Unknown product near “ఎంఎల్ వేరుశెనగ నూనె”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో చక్కెర — Unknown product or quantity near “పావు కిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో చక్కెర — Unknown product or quantity near “పావుకిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో చక్కెర — Unknown product or quantity near “కాలు కిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో చక్కెర — Unknown product or quantity near “అరకిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో చక్కెర — Unknown product or quantity near “ముప్పావు కిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర చక్కెర — Unknown product or quantity near “కిలోన్నర చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు చక్కెర — Unknown product or quantity near “వంద గ్రాములు చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో ఉప్పు — Unknown product or quantity near “పావు కిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో ఉప్పు — Unknown product or quantity near “పావుకిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో ఉప్పు — Unknown product or quantity near “కాలు కిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో ఉప్పు — Unknown product or quantity near “అరకిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో ఉప్పు — Unknown product or quantity near “ముప్పావు కిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర ఉప్పు — Unknown product or quantity near “కిలోన్నర ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు ఉప్పు — Unknown product or quantity near “వంద గ్రాములు ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "ఒక పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 1
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "రెండు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "మూడు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 3
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "నాలుగు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 4
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "ఐదు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 5
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "ఆరు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 6
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "౨ పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "issues": [
+          "వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను కారం ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను కారం ప్యాకెట్ — Unknown product or quantity near “డజను కారం ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "పావు లీటరు పాలు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు లీటరు పాలు — Unknown product or quantity near “పావు లీటరు పాలు”."
+        ]
+      },
+      {
+        "utterance": "లీటరున్నర పాలు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "లీటరున్నర పాలు — Unknown product or quantity near “లీటరున్నర పాలు”."
+        ]
+      },
+      {
+        "utterance": "500 ఎంఎల్ పాలు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ఎంఎల్ పాలు — Unknown product near “ఎంఎల్ పాలు”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో పెరుగు — Unknown product or quantity near “పావు కిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో పెరుగు — Unknown product or quantity near “పావుకిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో పెరుగు — Unknown product or quantity near “కాలు కిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో పెరుగు — Unknown product or quantity near “అరకిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో పెరుగు — Unknown product or quantity near “ముప్పావు కిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర పెరుగు — Unknown product or quantity near “కిలోన్నర పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు పెరుగు — Unknown product or quantity near “వంద గ్రాములు పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "డజను పార్లే జీ",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను పార్లే జీ — Unknown product or quantity near “డజను పార్లే జీ”."
+        ]
+      },
+      {
+        "utterance": "డజను మ్యాగీ ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను మ్యాగీ ప్యాకెట్ — Unknown product or quantity near “డజను మ్యాగీ ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను మేరీ బిస్కెట్లు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను మేరీ బిస్కెట్లు — Unknown product or quantity near “డజను మేరీ బిస్కెట్లు”."
+        ]
+      },
+      {
+        "utterance": "డజను టీ పొడి ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను టీ పొడి ప్యాకెట్ — Unknown product or quantity near “డజను టీ పొడి ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను కాఫీ పొడి ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను కాఫీ పొడి ప్యాకెట్ — Unknown product or quantity near “డజను కాఫీ పొడి ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను సబ్బు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను సబ్బు — Unknown product or quantity near “డజను సబ్బు”."
+        ]
+      },
+      {
+        "utterance": "డజను టూత్ పేస్ట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను టూత్ పేస్ట్ — Unknown product or quantity near “డజను టూత్ పేస్ట్”."
+        ]
+      },
+      {
+        "utterance": "ఒక బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ఒక బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "రెండు బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "రెండు బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "మూడు బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "మూడు బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "నాలుగు బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "నాలుగు బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "ఐదు బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ఐదు బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "ఆరు బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ఆరు బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "డజను బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను బట్టల పొడి కిలో ప్యాకెట్ — Unknown product or quantity near “డజను బట్టల పొడి కిలో ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "౨ బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 బట్టల పొడి కిలో ప్యాకెట్ — Unit does not match Detergent 1kg packet (pcs)."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो चावल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो चावल — Unknown product or quantity near “चौथाई किलो चावल”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो चावल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो चावल — Unknown product or quantity near “पौना किलो चावल”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम चावल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम चावल — Unknown product or quantity near “सौ ग्राम चावल”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो आटा",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो आटा — Unknown product or quantity near “चौथाई किलो आटा”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो आटा",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो आटा — Unknown product or quantity near “पौना किलो आटा”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम आटा",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम आटा — Unknown product or quantity near “सौ ग्राम आटा”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो तूर दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो तूर दाल — Unknown product or quantity near “चौथाई किलो तूर दाल”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो तूर दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो तूर दाल — Unknown product or quantity near “पौना किलो तूर दाल”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम तूर दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम तूर दाल — Unknown product or quantity near “सौ ग्राम तूर दाल”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो मूंग दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो मूंग दाल — Unknown product or quantity near “चौथाई किलो मूंग दाल”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो मूंग दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो मूंग दाल — Unknown product or quantity near “पौना किलो मूंग दाल”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम मूंग दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम मूंग दाल — Unknown product or quantity near “सौ ग्राम मूंग दाल”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो चीनी",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो चीनी — Unknown product or quantity near “चौथाई किलो चीनी”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो चीनी",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो चीनी — Unknown product or quantity near “पौना किलो चीनी”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम चीनी",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम चीनी — Unknown product or quantity near “सौ ग्राम चीनी”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो नमक",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो नमक — Unknown product or quantity near “चौथाई किलो नमक”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो नमक",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो नमक — Unknown product or quantity near “पौना किलो नमक”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम नमक",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम नमक — Unknown product or quantity near “सौ ग्राम नमक”."
+        ]
+      },
+      {
+        "utterance": "एक हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "दो हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "तीन हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चार हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "पाँच हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "छह हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "२ हल्दी पाउडर सौ ग्राम पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 हल्दी पाउडर सौ ग्राम पैकेट — Unknown product near “हल्दी पाउडर सौ ग्राम पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "दो लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "तीन लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चार लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "पाँच लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "छह लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "२ लाल मिर्च पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 लाल मिर्च पाउडर पैकेट — Unknown product near “लाल मिर्च पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो दही",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो दही — Unknown product or quantity near “चौथाई किलो दही”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो दही",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो दही — Unknown product or quantity near “पौना किलो दही”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम दही",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम दही — Unknown product or quantity near “सौ ग्राम दही”."
+        ]
+      },
+      {
+        "utterance": "एक मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "दो मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "तीन मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चार मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "पाँच मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "छह मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "२ मैगी पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 मैगी पैकेट — Unknown product near “मैगी पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "दो मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "तीन मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "चार मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "पाँच मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "छह मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "२ मारी बिस्कुट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 मारी बिस्कुट — Unknown product near “मारी बिस्कुट”."
+        ]
+      },
+      {
+        "utterance": "एक चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "दो चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "तीन चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चार चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "पाँच चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "छह चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "२ चाय पत्ती पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 चाय पत्ती पैकेट — Unknown product near “चाय पत्ती पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "दो कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "तीन कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चार कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "पाँच कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "छह कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "२ कॉफी पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 कॉफी पाउडर पैकेट — Unknown product near “कॉफी पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "दो नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "तीन नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "चार नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "पाँच नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "छह नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "२ नहाने का साबुन",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 नहाने का साबुन — Unknown product near “नहाने का साबुन”."
+        ]
+      },
+      {
+        "utterance": "एक टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "दो टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "तीन टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "चार टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "पाँच टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "छह टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "२ टूथपेस्ट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 टूथपेस्ट — Unknown product near “टूथपेस्ट”."
+        ]
+      },
+      {
+        "utterance": "एक कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "दो कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "दो कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "तीन कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "तीन कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "चार कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चार कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "पाँच कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पाँच कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "छह कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "छह कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "एक दर्जन कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "एक दर्जन कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "२ कपड़े धोने का पाउडर पैकेट",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 कपड़े धोने का पाउडर पैकेट — Unknown product near “कपड़े धोने का पाउडर पैकेट”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product near “ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product near “ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 1000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product near “ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 2000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product near “ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "೨೫೦ ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "250 ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product near “ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "500 ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product near “ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product near “ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ — Unknown product near “ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 1000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product near “ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 2000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product near “ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "೨೫೦ ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "250 ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ — Unknown product near “ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "500 ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ — Unknown product near “ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product near “ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕೆಜಿ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕೆಜಿ ಹೆಸರು ಬೇಳೆ — Unknown product near “ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 1000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product near “ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 2000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product near “ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "೨೫೦ ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "250 ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ — Unknown product near “ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "500 ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ — Unknown product near “ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product near “ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 1000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product near “ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 2000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product near “ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "500 ಎಂಎಲ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ಎಂಎಲ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product near “ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product near “ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 1000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product near “ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 2000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product near “ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "500 ಎಂಎಲ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ಎಂಎಲ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product near “ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಉಪ್ಪು — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಉಪ್ಪು — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಉಪ್ಪು — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಲೀಟರ್ ಹಾಲು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಲೀಟರ್ ಹಾಲು — Unknown product or quantity near “ಕಾಲು ಲೀಟರ್ ಹಾಲು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು — Unknown product or quantity near “ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಮೊಸರು — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಮೊಸರು — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕಿಲೋ ಮೊಸರು — Unknown product near “ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಅರ್ಧ ಕೆಜಿ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಅರ್ಧ ಕೆಜಿ ಮೊಸರು — Unknown product near “ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 1000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಕಿಲೋ ಮೊಸರು — Unknown product near “ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 2000
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಕಿಲೋ ಮೊಸರು — Unknown product near “ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಮೊಸರು — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "೨೫೦ ಗ್ರಾಂ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "250 ಗ್ರಾಂ ಮೊಸರು — Unknown product near “ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "500 ಗ್ರಾಂ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ಗ್ರಾಂ ಮೊಸರು — Unknown product near “ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಡಜನ್ ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "೨ ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "೨ ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "೨ ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಡಜನ್ ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 1
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಎರಡು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಎರಡು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಮೂರು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 3
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮೂರು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ನಾಲ್ಕು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 4
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನಾಲ್ಕು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಐದು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 5
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಐದು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಆರು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 6
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಆರು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "೨ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 2
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "2 ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      }
+    ]
+  },
+  "with_suggested_aliases": {
+    "passed": 543,
+    "total": 707,
+    "by_language": {
+      "en": {
+        "pass": 144,
+        "total": 168
+      },
+      "te": {
+        "pass": 114,
+        "total": 182
+      },
+      "hi": {
+        "pass": 161,
+        "total": 182
+      },
+      "kn": {
+        "pass": 124,
+        "total": 175
+      }
+    },
+    "failures": [
+      {
+        "utterance": "quarter kilo Rice",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo rice — Unknown product or quantity near “quarter kilo rice”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Rice",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo rice — Unknown product near “a kilo rice”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Rice",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo rice — Unknown product near “quarters of a kilo rice”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Wheat flour",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo wheat flour — Unknown product or quantity near “quarter kilo wheat flour”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Wheat flour",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo wheat flour — Unknown product near “a kilo wheat flour”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Wheat flour",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo wheat flour — Unknown product near “quarters of a kilo wheat flour”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Toor dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo toor dal — Unknown product or quantity near “quarter kilo toor dal”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Toor dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo toor dal — Unknown product near “a kilo toor dal”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Toor dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo toor dal — Unknown product near “quarters of a kilo toor dal”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Moong dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo moong dal — Unknown product or quantity near “quarter kilo moong dal”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Moong dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo moong dal — Unknown product near “a kilo moong dal”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Moong dal",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo moong dal — Unknown product near “quarters of a kilo moong dal”."
+        ]
+      },
+      {
+        "utterance": "half a litre Sunflower oil",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a litre sunflower oil — Unknown product near “a litre sunflower oil”."
+        ]
+      },
+      {
+        "utterance": "half a litre Groundnut oil",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a litre groundnut oil — Unknown product near “a litre groundnut oil”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Sugar",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo sugar — Unknown product or quantity near “quarter kilo sugar”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Sugar",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo sugar — Unknown product near “a kilo sugar”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Sugar",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo sugar — Unknown product near “quarters of a kilo sugar”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Salt",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo salt — Unknown product or quantity near “quarter kilo salt”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Salt",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo salt — Unknown product near “a kilo salt”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Salt",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo salt — Unknown product near “quarters of a kilo salt”."
+        ]
+      },
+      {
+        "utterance": "half a litre Milk",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a litre milk — Unknown product near “a litre milk”."
+        ]
+      },
+      {
+        "utterance": "quarter kilo Curd",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "quarter kilo curd — Unknown product or quantity near “quarter kilo curd”."
+        ]
+      },
+      {
+        "utterance": "half a kilo Curd",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "half a kilo curd — Unknown product near “a kilo curd”."
+        ]
+      },
+      {
+        "utterance": "three quarters of a kilo Curd",
+        "language": "en",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "three quarters of a kilo curd — Unknown product near “quarters of a kilo curd”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో బియ్యం — Unknown product or quantity near “పావు కిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో బియ్యం — Unknown product or quantity near “పావుకిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో బియ్యం — Unknown product or quantity near “కాలు కిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో బియ్యం — Unknown product or quantity near “అరకిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో బియ్యం — Unknown product or quantity near “ముప్పావు కిలో బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర బియ్యం — Unknown product or quantity near “కిలోన్నర బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు బియ్యం",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు బియ్యం — Unknown product or quantity near “వంద గ్రాములు బియ్యం”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో గోధుమ పిండి — Unknown product or quantity near “పావు కిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో గోధుమ పిండి — Unknown product or quantity near “పావుకిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో గోధుమ పిండి — Unknown product or quantity near “కాలు కిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో గోధుమ పిండి — Unknown product or quantity near “అరకిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో గోధుమ పిండి — Unknown product or quantity near “ముప్పావు కిలో గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర గోధుమ పిండి — Unknown product or quantity near “కిలోన్నర గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు గోధుమ పిండి",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు గోధుమ పిండి — Unknown product or quantity near “వంద గ్రాములు గోధుమ పిండి”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో కందిపప్పు — Unknown product or quantity near “పావు కిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో కందిపప్పు — Unknown product or quantity near “పావుకిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో కందిపప్పు — Unknown product or quantity near “కాలు కిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో కందిపప్పు — Unknown product or quantity near “అరకిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో కందిపప్పు — Unknown product or quantity near “ముప్పావు కిలో కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర కందిపప్పు — Unknown product or quantity near “కిలోన్నర కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు కందిపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు కందిపప్పు — Unknown product or quantity near “వంద గ్రాములు కందిపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో పెసరపప్పు — Unknown product or quantity near “పావు కిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో పెసరపప్పు — Unknown product or quantity near “పావుకిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో పెసరపప్పు — Unknown product or quantity near “కాలు కిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో పెసరపప్పు — Unknown product or quantity near “అరకిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో పెసరపప్పు — Unknown product or quantity near “ముప్పావు కిలో పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర పెసరపప్పు — Unknown product or quantity near “కిలోన్నర పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు పెసరపప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు పెసరపప్పు — Unknown product or quantity near “వంద గ్రాములు పెసరపప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావు లీటరు సన్ ఫ్లవర్ ఆయిల్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు లీటరు సన్ ఫ్లవర్ ఆయిల్ — Unknown product or quantity near “పావు లీటరు సన్ ఫ్లవర్ ఆయిల్”."
+        ]
+      },
+      {
+        "utterance": "లీటరున్నర సన్ ఫ్లవర్ ఆయిల్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "లీటరున్నర సన్ ఫ్లవర్ ఆయిల్ — Unknown product or quantity near “లీటరున్నర సన్ ఫ్లవర్ ఆయిల్”."
+        ]
+      },
+      {
+        "utterance": "500 ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్ — Unknown product near “ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్”."
+        ]
+      },
+      {
+        "utterance": "పావు లీటరు వేరుశెనగ నూనె",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు లీటరు వేరుశెనగ నూనె — Unknown product or quantity near “పావు లీటరు వేరుశెనగ నూనె”."
+        ]
+      },
+      {
+        "utterance": "లీటరున్నర వేరుశెనగ నూనె",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "లీటరున్నర వేరుశెనగ నూనె — Unknown product or quantity near “లీటరున్నర వేరుశెనగ నూనె”."
+        ]
+      },
+      {
+        "utterance": "500 ఎంఎల్ వేరుశెనగ నూనె",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ఎంఎల్ వేరుశెనగ నూనె — Unknown product near “ఎంఎల్ వేరుశెనగ నూనె”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో చక్కెర — Unknown product or quantity near “పావు కిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో చక్కెర — Unknown product or quantity near “పావుకిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో చక్కెర — Unknown product or quantity near “కాలు కిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో చక్కెర — Unknown product or quantity near “అరకిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో చక్కెర — Unknown product or quantity near “ముప్పావు కిలో చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర చక్కెర — Unknown product or quantity near “కిలోన్నర చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు చక్కెర",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు చక్కెర — Unknown product or quantity near “వంద గ్రాములు చక్కెర”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో ఉప్పు — Unknown product or quantity near “పావు కిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో ఉప్పు — Unknown product or quantity near “పావుకిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో ఉప్పు — Unknown product or quantity near “కాలు కిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో ఉప్పు — Unknown product or quantity near “అరకిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో ఉప్పు — Unknown product or quantity near “ముప్పావు కిలో ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర ఉప్పు — Unknown product or quantity near “కిలోన్నర ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు ఉప్పు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు ఉప్పు — Unknown product or quantity near “వంద గ్రాములు ఉప్పు”."
+        ]
+      },
+      {
+        "utterance": "డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్ — Unknown product or quantity near “డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను కారం ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను కారం ప్యాకెట్ — Unknown product or quantity near “డజను కారం ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "పావు లీటరు పాలు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు లీటరు పాలు — Unknown product or quantity near “పావు లీటరు పాలు”."
+        ]
+      },
+      {
+        "utterance": "లీటరున్నర పాలు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "లీటరున్నర పాలు — Unknown product or quantity near “లీటరున్నర పాలు”."
+        ]
+      },
+      {
+        "utterance": "500 ఎంఎల్ పాలు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "500 ఎంఎల్ పాలు — Unknown product near “ఎంఎల్ పాలు”."
+        ]
+      },
+      {
+        "utterance": "పావు కిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావు కిలో పెరుగు — Unknown product or quantity near “పావు కిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "పావుకిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "పావుకిలో పెరుగు — Unknown product or quantity near “పావుకిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "కాలు కిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కాలు కిలో పెరుగు — Unknown product or quantity near “కాలు కిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "అరకిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "అరకిలో పెరుగు — Unknown product or quantity near “అరకిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "ముప్పావు కిలో పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ముప్పావు కిలో పెరుగు — Unknown product or quantity near “ముప్పావు కిలో పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "కిలోన్నర పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "కిలోన్నర పెరుగు — Unknown product or quantity near “కిలోన్నర పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "వంద గ్రాములు పెరుగు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "వంద గ్రాములు పెరుగు — Unknown product or quantity near “వంద గ్రాములు పెరుగు”."
+        ]
+      },
+      {
+        "utterance": "డజను పార్లే జీ",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను పార్లే జీ — Unknown product or quantity near “డజను పార్లే జీ”."
+        ]
+      },
+      {
+        "utterance": "డజను మ్యాగీ ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను మ్యాగీ ప్యాకెట్ — Unknown product or quantity near “డజను మ్యాగీ ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను మేరీ బిస్కెట్లు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను మేరీ బిస్కెట్లు — Unknown product or quantity near “డజను మేరీ బిస్కెట్లు”."
+        ]
+      },
+      {
+        "utterance": "డజను టీ పొడి ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను టీ పొడి ప్యాకెట్ — Unknown product or quantity near “డజను టీ పొడి ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను కాఫీ పొడి ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను కాఫీ పొడి ప్యాకెట్ — Unknown product or quantity near “డజను కాఫీ పొడి ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "డజను సబ్బు",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను సబ్బు — Unknown product or quantity near “డజను సబ్బు”."
+        ]
+      },
+      {
+        "utterance": "డజను టూత్ పేస్ట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను టూత్ పేస్ట్ — Unknown product or quantity near “డజను టూత్ పేస్ట్”."
+        ]
+      },
+      {
+        "utterance": "డజను బట్టల పొడి కిలో ప్యాకెట్",
+        "language": "te",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "డజను బట్టల పొడి కిలో ప్యాకెట్ — Unknown product or quantity near “డజను బట్టల పొడి కిలో ప్యాకెట్”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो चावल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो चावल — Unknown product or quantity near “चौथाई किलो चावल”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो चावल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो चावल — Unknown product or quantity near “पौना किलो चावल”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम चावल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम चावल — Unknown product or quantity near “सौ ग्राम चावल”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो आटा",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो आटा — Unknown product or quantity near “चौथाई किलो आटा”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो आटा",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो आटा — Unknown product or quantity near “पौना किलो आटा”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम आटा",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम आटा — Unknown product or quantity near “सौ ग्राम आटा”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो तूर दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो तूर दाल — Unknown product or quantity near “चौथाई किलो तूर दाल”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो तूर दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो तूर दाल — Unknown product or quantity near “पौना किलो तूर दाल”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम तूर दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम तूर दाल — Unknown product or quantity near “सौ ग्राम तूर दाल”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो मूंग दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो मूंग दाल — Unknown product or quantity near “चौथाई किलो मूंग दाल”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो मूंग दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो मूंग दाल — Unknown product or quantity near “पौना किलो मूंग दाल”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम मूंग दाल",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम मूंग दाल — Unknown product or quantity near “सौ ग्राम मूंग दाल”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो चीनी",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो चीनी — Unknown product or quantity near “चौथाई किलो चीनी”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो चीनी",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो चीनी — Unknown product or quantity near “पौना किलो चीनी”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम चीनी",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम चीनी — Unknown product or quantity near “सौ ग्राम चीनी”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो नमक",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो नमक — Unknown product or quantity near “चौथाई किलो नमक”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो नमक",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो नमक — Unknown product or quantity near “पौना किलो नमक”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम नमक",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम नमक — Unknown product or quantity near “सौ ग्राम नमक”."
+        ]
+      },
+      {
+        "utterance": "चौथाई किलो दही",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "चौथाई किलो दही — Unknown product or quantity near “चौथाई किलो दही”."
+        ]
+      },
+      {
+        "utterance": "पौना किलो दही",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "पौना किलो दही — Unknown product or quantity near “पौना किलो दही”."
+        ]
+      },
+      {
+        "utterance": "सौ ग्राम दही",
+        "language": "hi",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "सौ ग्राम दही — Unknown product or quantity near “सौ ग्राम दही”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-001",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-006",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-007",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-008",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-002",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-010",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-004",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಉಪ್ಪು — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಉಪ್ಪು — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಉಪ್ಪು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-009",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಉಪ್ಪು — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಉಪ್ಪು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-019",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-020",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಲೀಟರ್ ಹಾಲು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಲೀಟರ್ ಹಾಲು — Unknown product or quantity near “ಕಾಲು ಲೀಟರ್ ಹಾಲು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-005",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು — Unknown product or quantity near “ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕಿಲೋ ಮೊಸರು — Unknown product or quantity near “ಕಾಲು ಕಿಲೋ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಕಾಲು ಕೆಜಿ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 250
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಕಾಲು ಕೆಜಿ ಮೊಸರು — Unknown product or quantity near “ಕಾಲು ಕೆಜಿ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 750
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು — Unknown product or quantity near “ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 1500
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು — Unknown product or quantity near “ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ನೂರು ಗ್ರಾಂ ಮೊಸರು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-011",
+            "quantityBase": 100
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ನೂರು ಗ್ರಾಂ ಮೊಸರು — Unknown product or quantity near “ನೂರು ಗ್ರಾಂ ಮೊಸರು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಪಾರ್ಲೆ ಜಿ",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-003",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಪಾರ್ಲೆ ಜಿ — Unknown product near “ಡಜನ್ ಪಾರ್ಲೆ ಜಿ”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-012",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-013",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು — Unknown product near “ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-014",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-015",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-016",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು — Unknown product near “ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಟೂತ್‌ಪೇಸ್ಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-018",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಟೂತ್ಪೇಸ್ಟ್ — Unknown product near “ಡಜನ್ ಟೂತ್ಪೇಸ್ಟ್”."
+        ]
+      },
+      {
+        "utterance": "ಒಂದು ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "language": "kn",
+        "expected": [
+          {
+            "sku": "KAI-017",
+            "quantityBase": 12
+          }
+        ],
+        "actual": [],
+        "issues": [
+          "ಒಂದು ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್ — Unknown product near “ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್”."
+        ]
+      }
+    ]
+  },
+  "note": "Uses only built-in sample seed products, no private database. Alias changes are in memory only. These synthetic tests are not speech accuracy measurements."
+}

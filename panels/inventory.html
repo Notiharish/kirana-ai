@@ -1,0 +1,43 @@
+<section id="page-inventory" class="page" hidden>
+  <div class="page-head"><h1>Inventory</h1><div class="actions">
+    <button class="btn" id="record-purchase" type="button">Record purchase</button>
+    <button class="btn" id="manage-suppliers" type="button">Suppliers</button>
+    <button class="btn" id="open-stocktake" type="button">Stocktake</button>
+    <button class="btn" id="open-catalog-import" type="button">Import CSV</button>
+    <button class="btn" id="export-catalog" type="button">Export CSV</button>
+    <button class="btn primary" data-action="add-product" type="button"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Add product</button>
+  </div></div>
+  <div class="cards" id="inventory-summary"></div>
+  <div class="card">
+    <div class="inventory-tools">
+      <input id="inventory-search" class="search" type="search" placeholder="Search product, SKU, barcode or alias" aria-label="Search inventory">
+      <select id="inventory-filter" aria-label="Filter by stock or sales status">
+        <option value="all">All products</option><option value="low">Low stock</option><option value="out">Out of stock</option>
+        <option value="expiring-soon">Expiring soon</option><option value="expiring">Expiring or expired</option><option value="inactive">Inactive</option>
+        <option value="dead30">No sales in 30 days</option><option value="dead60">No sales in 60 days</option>
+      </select>
+      <select id="inventory-category" aria-label="Filter by category"></select>
+      <select id="inventory-sort" aria-label="Sort inventory"><option value="name">Name A–Z</option><option value="stock">Lowest stock</option><option value="recent">Recently sold</option><option value="margin">Highest margin</option></select>
+    </div>
+    <div id="inventory-table" class="table-wrap" role="region" aria-label="Inventory table" tabindex="0"></div>
+    <div class="inventory-pager" id="inventory-pager" aria-label="Product pages"></div>
+  </div>
+  <details class="card inventory-history">
+    <summary><strong>Tracked batches in stock</strong></summary>
+    <div id="purchase-batches"></div>
+  </details>
+  <div class="card inventory-history">
+    <div class="card-head"><h2>Stock movements</h2><button class="btn" id="export-movements" type="button">Export movements</button></div>
+    <div class="inventory-tools movement-tools">
+      <input class="search" id="movement-search" type="search" placeholder="Search product or SKU" aria-label="Filter movements by product">
+      <select id="movement-type" aria-label="Movement type">
+        <option value="">All movement types</option><option value="opening">Opening</option><option value="restock">Restock</option>
+        <option value="sale">Sale</option><option value="adjustment">Adjustment</option><option value="unit change">Unit change</option><option value="reversal">Reversal</option><option value="partial return">Partial return</option>
+      </select>
+      <label class="field"><span>From date</span><input id="movement-from" type="date"></label>
+      <label class="field"><span>To date</span><input id="movement-to" type="date"></label>
+    </div>
+    <div id="movements-table" class="table-wrap" role="region" aria-label="Stock movement history" tabindex="0"></div>
+    <div class="inventory-pager" id="movement-pager" aria-label="Movement pages"></div>
+  </div>
+</section>

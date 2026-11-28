@@ -1,0 +1,7779 @@
+[
+  {
+    "utterance": "quarter kilo Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Rice",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "quarter kilo Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Wheat flour",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "quarter kilo Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Toor dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "quarter kilo Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Moong dal",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 ml Sunflower oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a litre Sunflower oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one litre Sunflower oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half litres Sunflower oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two litres Sunflower oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "750 ml Sunflower oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 ml Groundnut oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a litre Groundnut oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one litre Groundnut oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half litres Groundnut oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two litres Groundnut oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "750 ml Groundnut oil",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "quarter kilo Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Sugar",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "quarter kilo Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Salt",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Turmeric powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Chilli powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 ml Milk",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a litre Milk",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one litre Milk",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half litres Milk",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two litres Milk",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "750 ml Milk",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "quarter kilo Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "half a kilo Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three quarters of a kilo Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one kilo Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one and a half kilos Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two kilos Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "100 grams Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 grams Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 g Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "3 kg Curd",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 3000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Parle-G",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Maggi 70g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Marie biscuits 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Tea powder 250g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Coffee powder 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Bath soap 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Toothpaste 100g",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "one Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "two Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "three Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "four Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "six Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "a dozen Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "2 pieces Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "5 Detergent 1kg packet",
+    "language": "en",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు బియ్యం",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు గోధుమ పిండి",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు కందిపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు పెసరపప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు లీటరు సన్ ఫ్లవర్ ఆయిల్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర లీటరు సన్ ఫ్లవర్ ఆయిల్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక లీటరు సన్ ఫ్లవర్ ఆయిల్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "లీటరున్నర సన్ ఫ్లవర్ ఆయిల్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు లీటర్లు సన్ ఫ్లవర్ ఆయిల్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ఎంఎల్ సన్ ఫ్లవర్ ఆయిల్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు లీటరు వేరుశెనగ నూనె",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర లీటరు వేరుశెనగ నూనె",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక లీటరు వేరుశెనగ నూనె",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "లీటరున్నర వేరుశెనగ నూనె",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు లీటర్లు వేరుశెనగ నూనె",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ఎంఎల్ వేరుశెనగ నూనె",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు చక్కెర",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు ఉప్పు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ కారం ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు లీటరు పాలు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర లీటరు పాలు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక లీటరు పాలు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "లీటరున్నర పాలు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు లీటర్లు పాలు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ఎంఎల్ పాలు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావు కిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "పావుకిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కాలు కిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అర కిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "అరకిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ముప్పావు కిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కిలో పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "కిలోన్నర పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కిలోలు పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "వంద గ్రాములు పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "250 గ్రాములు పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౫౦౦ గ్రాములు పెరుగు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ పార్లే జీ",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ మ్యాగీ ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ మేరీ బిస్కెట్లు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ టీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ కాఫీ పొడి ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ సబ్బు",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ టూత్ పేస్ట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఒక బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "రెండు బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "మూడు బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "నాలుగు బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఐదు బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ఆరు బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "డజను బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "౨ బట్టల పొడి కిలో ప్యాకెట్",
+    "language": "te",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम चावल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम आटा",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम तूर दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम मूंग दाल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव लीटर सूरजमुखी का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा लीटर सूरजमुखी का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक लीटर सूरजमुखी का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ लीटर सूरजमुखी का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो लीटर सूरजमुखी का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 मिलीलीटर सूरजमुखी का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव लीटर मूंगफली का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा लीटर मूंगफली का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक लीटर मूंगफली का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ लीटर मूंगफली का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो लीटर मूंगफली का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 मिलीलीटर मूंगफली का तेल",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम चीनी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम नमक",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ हल्दी पाउडर सौ ग्राम पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ लाल मिर्च पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव लीटर दूध",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा लीटर दूध",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक लीटर दूध",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ लीटर दूध",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो लीटर दूध",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 मिलीलीटर दूध",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाव किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चौथाई किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "आधा किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पौना किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सवा किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "डेढ़ किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ढाई किलो दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 2500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "सौ ग्राम दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२५० ग्राम दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ग्राम दही",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ पारले जी",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ मैगी पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ मारी बिस्कुट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ चाय पत्ती पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ कॉफी पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ नहाने का साबुन",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ टूथपेस्ट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "दो कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "तीन कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "चार कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "पाँच कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "छह कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "एक दर्जन कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "२ कपड़े धोने का पाउडर पैकेट",
+    "language": "hi",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ಅಕ್ಕಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-001",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ಗೋಧಿ ಹಿಟ್ಟು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-006",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ತೊಗರಿ ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-007",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ಹೆಸರು ಬೇಳೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-008",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಲೀಟರ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಎಂಎಲ್ ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-002",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಲೀಟರ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಎಂಎಲ್ ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-010",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ಸಕ್ಕರೆ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-004",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ಉಪ್ಪು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-009",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-019",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-020",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಲೀಟರ್ ಹಾಲು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಲೀಟರ್ ಹಾಲು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಲೀಟರ್ ಹಾಲು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಲೀಟರ್ ಹಾಲು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಲೀಟರ್ ಹಾಲು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಎಂಎಲ್ ಹಾಲು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-005",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕಿಲೋ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಕಾಲು ಕೆಜಿ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕಿಲೋ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಅರ್ಧ ಕೆಜಿ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮುಕ್ಕಾಲು ಕಿಲೋ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 750
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಿಲೋ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದೂವರೆ ಕಿಲೋ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 1500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಿಲೋ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 2000
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನೂರು ಗ್ರಾಂ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 100
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨೫೦ ಗ್ರಾಂ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 250
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "500 ಗ್ರಾಂ ಮೊಸರು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-011",
+        "quantityBase": 500
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಪಾರ್ಲೆ ಜಿ",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-003",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-012",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಮೇರಿ ಬಿಸ್ಕತ್ತು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-013",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-014",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-015",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಸ್ನಾನದ ಸಾಬೂನು",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-016",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಟೂತ್‌ಪೇಸ್ಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-018",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 1
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಎರಡು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಮೂರು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 3
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ನಾಲ್ಕು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 4
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಐದು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 5
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಆರು ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 6
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "ಒಂದು ಡಜನ್ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 12
+      }
+    ],
+    "expected_issue_count": 0
+  },
+  {
+    "utterance": "೨ ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+    "language": "kn",
+    "expected_lines": [
+      {
+        "sku": "KAI-017",
+        "quantityBase": 2
+      }
+    ],
+    "expected_issue_count": 0
+  }
+]

@@ -1,0 +1,4039 @@
+[
+  {
+    "product_id": "LEX-0001",
+    "canonical_name": "Rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Rice",
+        "raw rice"
+      ],
+      "te": [
+        "బియ్యం"
+      ],
+      "hi": [
+        "चावल"
+      ],
+      "kn": [
+        "ಅಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [
+      "biyyam",
+      "chawal",
+      "akki"
+    ],
+    "source_seed_sku": "KAI-001",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0002",
+    "canonical_name": "Sona masoori rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Sona masoori rice"
+      ],
+      "te": [
+        "సోనా మసూరి బియ్యం"
+      ],
+      "hi": [
+        "सोना मसूरी चावल"
+      ],
+      "kn": [
+        "ಸೋನಾ ಮಸೂರಿ ಅಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0003",
+    "canonical_name": "Basmati rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Basmati rice"
+      ],
+      "te": [
+        "బాస్మతి బియ్యం"
+      ],
+      "hi": [
+        "बासमती चावल"
+      ],
+      "kn": [
+        "ಬಾಸ್ಮತಿ ಅಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0004",
+    "canonical_name": "Brown rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Brown rice"
+      ],
+      "te": [
+        "బ్రౌన్ రైస్"
+      ],
+      "hi": [
+        "ब्राउन राइस"
+      ],
+      "kn": [
+        "ಬ್ರೌನ್ ರೈಸ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0005",
+    "canonical_name": "Idli rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Idli rice"
+      ],
+      "te": [
+        "ఇడ్లీ బియ్యం"
+      ],
+      "hi": [
+        "इडली चावल"
+      ],
+      "kn": [
+        "ಇಡ್ಲಿ ಅಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0006",
+    "canonical_name": "Wheat",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Wheat"
+      ],
+      "te": [
+        "గోధుమలు"
+      ],
+      "hi": [
+        "गेहूँ",
+        "गेहूं"
+      ],
+      "kn": [
+        "ಗೋಧಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0007",
+    "canonical_name": "Wheat flour",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Wheat flour",
+        "atta"
+      ],
+      "te": [
+        "గోధుమ పిండి"
+      ],
+      "hi": [
+        "आटा",
+        "गेहूँ का आटा"
+      ],
+      "kn": [
+        "ಗೋಧಿ ಹಿಟ್ಟು"
+      ]
+    },
+    "romanized_aliases": [
+      "godhuma pindi",
+      "godhi hittu"
+    ],
+    "source_seed_sku": "KAI-006",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0008",
+    "canonical_name": "Maida",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Maida",
+        "refined flour"
+      ],
+      "te": [
+        "మైదా",
+        "మైదా పిండి"
+      ],
+      "hi": [
+        "मैदा"
+      ],
+      "kn": [
+        "ಮೈದಾ ಹಿಟ್ಟು",
+        "ಮೈದಾ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0009",
+    "canonical_name": "Semolina",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Semolina",
+        "sooji",
+        "rava"
+      ],
+      "te": [
+        "బొంబాయి రవ్వ",
+        "ఉప్మా రవ్వ"
+      ],
+      "hi": [
+        "सूजी",
+        "रवा"
+      ],
+      "kn": [
+        "ಉಪ್ಪಿಟ್ಟು ರವೆ",
+        "ಸೂಜಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0010",
+    "canonical_name": "Idli rava",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Idli rava"
+      ],
+      "te": [
+        "ఇడ్లీ రవ్వ"
+      ],
+      "hi": [
+        "इडली रवा"
+      ],
+      "kn": [
+        "ಇಡ್ಲಿ ರವೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0011",
+    "canonical_name": "Rice flour",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Rice flour"
+      ],
+      "te": [
+        "బియ్యపు పిండి",
+        "బియ్యం పిండి"
+      ],
+      "hi": [
+        "चावल का आटा"
+      ],
+      "kn": [
+        "ಅಕ್ಕಿ ಹಿಟ್ಟು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0012",
+    "canonical_name": "Gram flour",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Gram flour",
+        "besan"
+      ],
+      "te": [
+        "శనగ పిండి",
+        "సెనగపిండి"
+      ],
+      "hi": [
+        "बेसन"
+      ],
+      "kn": [
+        "ಕಡಲೆ ಹಿಟ್ಟು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0013",
+    "canonical_name": "Ragi flour",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Ragi flour"
+      ],
+      "te": [
+        "రాగి పిండి"
+      ],
+      "hi": [
+        "रागी का आटा"
+      ],
+      "kn": [
+        "ರಾಗಿ ಹಿಟ್ಟು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0014",
+    "canonical_name": "Ragi",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Ragi",
+        "finger millet"
+      ],
+      "te": [
+        "రాగులు"
+      ],
+      "hi": [
+        "रागी"
+      ],
+      "kn": [
+        "ರಾಗಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0015",
+    "canonical_name": "Jowar",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Jowar",
+        "sorghum"
+      ],
+      "te": [
+        "జొన్నలు"
+      ],
+      "hi": [
+        "ज्वार"
+      ],
+      "kn": [
+        "ಜೋಳ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0016",
+    "canonical_name": "Bajra",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Bajra",
+        "pearl millet"
+      ],
+      "te": [
+        "సజ్జలు"
+      ],
+      "hi": [
+        "बाजरा"
+      ],
+      "kn": [
+        "ಸಜ್ಜೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0017",
+    "canonical_name": "Flattened rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Flattened rice",
+        "poha"
+      ],
+      "te": [
+        "అటుకులు"
+      ],
+      "hi": [
+        "पोहा",
+        "चिवड़ा"
+      ],
+      "kn": [
+        "ಅವಲಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0018",
+    "canonical_name": "Puffed rice",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Puffed rice"
+      ],
+      "te": [
+        "మరమరాలు",
+        "బొరుగులు"
+      ],
+      "hi": [
+        "मुरमुरा"
+      ],
+      "kn": [
+        "ಮಂಡಕ್ಕಿ",
+        "ಪುರಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0019",
+    "canonical_name": "Vermicelli",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Vermicelli",
+        "seviyan"
+      ],
+      "te": [
+        "సేమియా"
+      ],
+      "hi": [
+        "सेवई",
+        "सेवइयां"
+      ],
+      "kn": [
+        "ಶಾವಿಗೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0020",
+    "canonical_name": "Oats",
+    "category": "Grains",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Oats"
+      ],
+      "te": [
+        "ఓట్స్"
+      ],
+      "hi": [
+        "ओट्स"
+      ],
+      "kn": [
+        "ಓಟ್ಸ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0021",
+    "canonical_name": "Toor dal",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Toor dal",
+        "arhar dal",
+        "pigeon pea dal"
+      ],
+      "te": [
+        "కందిపప్పు",
+        "కంది పప్పు"
+      ],
+      "hi": [
+        "तूर दाल",
+        "अरहर दाल"
+      ],
+      "kn": [
+        "ತೊಗರಿ ಬೇಳೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "kandipappu",
+      "kandi pappu",
+      "togari bele"
+    ],
+    "source_seed_sku": "KAI-007",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0022",
+    "canonical_name": "Moong dal",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Moong dal",
+        "split green gram"
+      ],
+      "te": [
+        "పెసరపప్పు",
+        "పెసర పప్పు"
+      ],
+      "hi": [
+        "मूंग दाल",
+        "मूँग दाल"
+      ],
+      "kn": [
+        "ಹೆಸರು ಬೇಳೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "pesarapappu",
+      "pesara pappu",
+      "hesaru bele"
+    ],
+    "source_seed_sku": "KAI-008",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0023",
+    "canonical_name": "Whole green gram",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Whole green gram",
+        "whole moong"
+      ],
+      "te": [
+        "పెసలు"
+      ],
+      "hi": [
+        "साबुत मूंग"
+      ],
+      "kn": [
+        "ಹೆಸರು ಕಾಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0024",
+    "canonical_name": "Urad dal",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Urad dal",
+        "split black gram"
+      ],
+      "te": [
+        "మినపప్పు",
+        "మినప పప్పు"
+      ],
+      "hi": [
+        "उड़द दाल"
+      ],
+      "kn": [
+        "ಉದ್ದಿನ ಬೇಳೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "minapappu",
+      "uddina bele"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0025",
+    "canonical_name": "Whole black gram",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Whole black gram"
+      ],
+      "te": [
+        "మినుములు"
+      ],
+      "hi": [
+        "साबुत उड़द"
+      ],
+      "kn": [
+        "ಉದ್ದಿನ ಕಾಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0026",
+    "canonical_name": "Chana dal",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Chana dal",
+        "raw split bengal gram"
+      ],
+      "te": [
+        "శనగపప్పు",
+        "సెనగపప్పు",
+        "పచ్చి శనగపప్పు",
+        "పచ్చి చనా పప్పు"
+      ],
+      "hi": [
+        "चना दाल",
+        "कच्ची चना दाल"
+      ],
+      "kn": [
+        "ಕಡಲೆ ಬೇಳೆ",
+        "ಹಸಿ ಕಡಲೆ ಬೇಳೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "senagapappu",
+      "shanaga pappu",
+      "pachi chana pappu",
+      "kadale bele"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0027",
+    "canonical_name": "Roasted chana dal",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Roasted chana dal",
+        "fried gram",
+        "dalia gram"
+      ],
+      "te": [
+        "పుట్నాల పప్పు",
+        "పుట్నాలు",
+        "వేయించిన శనగపప్పు",
+        "తినే శనగపప్పు",
+        "తినే చనా పప్పు"
+      ],
+      "hi": [
+        "भुनी चना दाल",
+        "भुना हुआ चना दाल"
+      ],
+      "kn": [
+        "ಹುರಿಗಡಲೆ",
+        "ಹುರಿದ ಕಡಲೆ ಬೇಳೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "putnala pappu",
+      "putnalu",
+      "tine chana pappu",
+      "hurigadale"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0028",
+    "canonical_name": "Roasted whole chana",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Roasted whole chana"
+      ],
+      "te": [
+        "వేయించిన శనగలు"
+      ],
+      "hi": [
+        "भुना चना"
+      ],
+      "kn": [
+        "ಹುರಿದ ಕಡಲೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0029",
+    "canonical_name": "Masoor dal",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Masoor dal",
+        "red lentils"
+      ],
+      "te": [
+        "మసూర్ పప్పు"
+      ],
+      "hi": [
+        "मसूर दाल"
+      ],
+      "kn": [
+        "ಮಸೂರ್ ಬೇಳೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0030",
+    "canonical_name": "Kabuli chana",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Kabuli chana",
+        "white chickpeas"
+      ],
+      "te": [
+        "కాబూలీ శనగలు",
+        "తెల్ల శనగలు"
+      ],
+      "hi": [
+        "काबुली चना",
+        "छोले"
+      ],
+      "kn": [
+        "ಕಾಬೂಲಿ ಕಡಲೆ",
+        "ಬಿಳಿ ಕಡಲೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0031",
+    "canonical_name": "Black chickpeas",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Black chickpeas",
+        "kala chana"
+      ],
+      "te": [
+        "నల్ల శనగలు"
+      ],
+      "hi": [
+        "काला चना"
+      ],
+      "kn": [
+        "ಕಪ್ಪು ಕಡಲೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0032",
+    "canonical_name": "Rajma",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Rajma",
+        "kidney beans"
+      ],
+      "te": [
+        "రాజ్మా"
+      ],
+      "hi": [
+        "राजमा"
+      ],
+      "kn": [
+        "ರಾಜ್ಮಾ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0033",
+    "canonical_name": "Horse gram",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Horse gram"
+      ],
+      "te": [
+        "ఉలవలు"
+      ],
+      "hi": [
+        "कुलथी"
+      ],
+      "kn": [
+        "ಹುರಳಿ ಕಾಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0034",
+    "canonical_name": "Cowpeas",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Cowpeas",
+        "lobia"
+      ],
+      "te": [
+        "అలసందలు"
+      ],
+      "hi": [
+        "लोबिया"
+      ],
+      "kn": [
+        "ಅಲಸಂದೆ ಕಾಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0035",
+    "canonical_name": "Dried green peas",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Dried green peas"
+      ],
+      "te": [
+        "ఎండు పచ్చి బఠానీలు"
+      ],
+      "hi": [
+        "सूखी हरी मटर"
+      ],
+      "kn": [
+        "ಒಣ ಹಸಿ ಬಟಾಣಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0036",
+    "canonical_name": "Soya chunks",
+    "category": "Pulses",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Soya chunks"
+      ],
+      "te": [
+        "సోయా చంక్స్",
+        "మీల్ మేకర్"
+      ],
+      "hi": [
+        "सोया चंक्स"
+      ],
+      "kn": [
+        "ಸೋಯಾ ಚಂಕ್ಸ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0037",
+    "canonical_name": "Sunflower oil",
+    "category": "Oil",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Sunflower oil"
+      ],
+      "te": [
+        "సన్ ఫ్లవర్ ఆయిల్",
+        "పొద్దుతిరుగుడు నూనె"
+      ],
+      "hi": [
+        "सूरजमुखी का तेल",
+        "सनफ्लावर ऑयल"
+      ],
+      "kn": [
+        "ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+        "ಸನ್‌ಫ್ಲವರ್ ಆಯಿಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-002",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0038",
+    "canonical_name": "Groundnut oil",
+    "category": "Oil",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Groundnut oil",
+        "peanut oil"
+      ],
+      "te": [
+        "వేరుశెనగ నూనె",
+        "పల్లీల నూనె"
+      ],
+      "hi": [
+        "मूंगफली का तेल"
+      ],
+      "kn": [
+        "ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "palli noone",
+      "kadalekayi enne"
+    ],
+    "source_seed_sku": "KAI-010",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0039",
+    "canonical_name": "Sesame oil",
+    "category": "Oil",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Sesame oil",
+        "gingelly oil"
+      ],
+      "te": [
+        "నువ్వుల నూనె"
+      ],
+      "hi": [
+        "तिल का तेल"
+      ],
+      "kn": [
+        "ಎಳ್ಳೆಣ್ಣೆ",
+        "ಎಳ್ಳಿನ ಎಣ್ಣೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0040",
+    "canonical_name": "Mustard oil",
+    "category": "Oil",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Mustard oil"
+      ],
+      "te": [
+        "ఆవ నూనె",
+        "ఆవాల నూనె"
+      ],
+      "hi": [
+        "सरसों का तेल"
+      ],
+      "kn": [
+        "ಸಾಸಿವೆ ಎಣ್ಣೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0041",
+    "canonical_name": "Coconut cooking oil",
+    "category": "Oil",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Coconut cooking oil"
+      ],
+      "te": [
+        "వంట కొబ్బరి నూనె"
+      ],
+      "hi": [
+        "खाने वाला नारियल तेल"
+      ],
+      "kn": [
+        "ಅಡುಗೆ ಕೊಬ್ಬರಿ ಎಣ್ಣೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0042",
+    "canonical_name": "Rice bran oil",
+    "category": "Oil",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Rice bran oil"
+      ],
+      "te": [
+        "రైస్ బ్రాన్ ఆయిల్"
+      ],
+      "hi": [
+        "राइस ब्रान ऑयल"
+      ],
+      "kn": [
+        "ರೈಸ್ ಬ್ರಾನ್ ಎಣ್ಣೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0043",
+    "canonical_name": "Ghee",
+    "category": "Oil",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Ghee"
+      ],
+      "te": [
+        "నెయ్యి"
+      ],
+      "hi": [
+        "घी"
+      ],
+      "kn": [
+        "ತುಪ್ಪ"
+      ]
+    },
+    "romanized_aliases": [
+      "neyyi",
+      "thuppa"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0044",
+    "canonical_name": "Vanaspati",
+    "category": "Oil",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Vanaspati"
+      ],
+      "te": [
+        "వనస్పతి",
+        "డాల్డా"
+      ],
+      "hi": [
+        "वनस्पति घी"
+      ],
+      "kn": [
+        "ವನಸ್ಪತಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0045",
+    "canonical_name": "Sugar",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Sugar"
+      ],
+      "te": [
+        "చక్కెర",
+        "పంచదార"
+      ],
+      "hi": [
+        "चीनी",
+        "शक्कर"
+      ],
+      "kn": [
+        "ಸಕ್ಕರೆ"
+      ]
+    },
+    "romanized_aliases": [
+      "chakkera",
+      "panchadara",
+      "cheeni",
+      "sakkare"
+    ],
+    "source_seed_sku": "KAI-004",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0046",
+    "canonical_name": "Jaggery",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Jaggery",
+        "gur"
+      ],
+      "te": [
+        "బెల్లం"
+      ],
+      "hi": [
+        "गुड़"
+      ],
+      "kn": [
+        "ಬೆಲ್ಲ"
+      ]
+    },
+    "romanized_aliases": [
+      "bellam",
+      "gur",
+      "bella"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0047",
+    "canonical_name": "Salt",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Salt"
+      ],
+      "te": [
+        "ఉప్పు"
+      ],
+      "hi": [
+        "नमक"
+      ],
+      "kn": [
+        "ಉಪ್ಪು"
+      ]
+    },
+    "romanized_aliases": [
+      "uppu",
+      "namak"
+    ],
+    "source_seed_sku": "KAI-009",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0048",
+    "canonical_name": "Rock salt",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Rock salt"
+      ],
+      "te": [
+        "రాళ్ల ఉప్పు",
+        "సైంధవ లవణం"
+      ],
+      "hi": [
+        "सेंधा नमक"
+      ],
+      "kn": [
+        "ಕಲ್ಲುಪ್ಪು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0049",
+    "canonical_name": "Tamarind",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Tamarind"
+      ],
+      "te": [
+        "చింతపండు"
+      ],
+      "hi": [
+        "इमली"
+      ],
+      "kn": [
+        "ಹುಣಸೆಹಣ್ಣು"
+      ]
+    },
+    "romanized_aliases": [
+      "chintapandu",
+      "imli",
+      "hunasehannu"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0050",
+    "canonical_name": "Groundnuts",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Groundnuts",
+        "peanuts"
+      ],
+      "te": [
+        "పల్లీలు",
+        "వేరుశెనగలు"
+      ],
+      "hi": [
+        "मूंगफली"
+      ],
+      "kn": [
+        "ಕಡಲೆಕಾಯಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0051",
+    "canonical_name": "Dried coconut",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Dried coconut"
+      ],
+      "te": [
+        "ఎండు కొబ్బరి",
+        "కొబ్బరి కురిడి"
+      ],
+      "hi": [
+        "सूखा नारियल"
+      ],
+      "kn": [
+        "ಒಣ ಕೊಬ್ಬರಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0052",
+    "canonical_name": "Sago",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Sago",
+        "sabudana"
+      ],
+      "te": [
+        "సగ్గుబియ్యం"
+      ],
+      "hi": [
+        "साबूदाना"
+      ],
+      "kn": [
+        "ಸಬ್ಬಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0053",
+    "canonical_name": "Corn flour",
+    "category": "Staples",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Corn flour"
+      ],
+      "te": [
+        "కార్న్ ఫ్లోర్"
+      ],
+      "hi": [
+        "कॉर्न फ्लोर"
+      ],
+      "kn": [
+        "ಕಾರ್ನ್ ಫ್ಲೋರ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0054",
+    "canonical_name": "Cumin seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Cumin seeds",
+        "jeera"
+      ],
+      "te": [
+        "జీలకర్ర"
+      ],
+      "hi": [
+        "जीरा"
+      ],
+      "kn": [
+        "ಜೀರಿಗೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0055",
+    "canonical_name": "Mustard seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Mustard seeds"
+      ],
+      "te": [
+        "ఆవాలు"
+      ],
+      "hi": [
+        "राई",
+        "सरसों के दाने"
+      ],
+      "kn": [
+        "ಸಾಸಿವೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0056",
+    "canonical_name": "Coriander seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Coriander seeds"
+      ],
+      "te": [
+        "ధనియాలు"
+      ],
+      "hi": [
+        "साबुत धनिया"
+      ],
+      "kn": [
+        "ಕೊತ್ತಂಬರಿ ಬೀಜ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0057",
+    "canonical_name": "Fenugreek seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Fenugreek seeds"
+      ],
+      "te": [
+        "మెంతులు"
+      ],
+      "hi": [
+        "मेथी दाना"
+      ],
+      "kn": [
+        "ಮೆಂತ್ಯ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0058",
+    "canonical_name": "Fennel seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Fennel seeds",
+        "saunf"
+      ],
+      "te": [
+        "సోంపు"
+      ],
+      "hi": [
+        "सौंफ"
+      ],
+      "kn": [
+        "ಸೋಂಪು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0059",
+    "canonical_name": "Carom seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Carom seeds",
+        "ajwain"
+      ],
+      "te": [
+        "వాము"
+      ],
+      "hi": [
+        "अजवाइन"
+      ],
+      "kn": [
+        "ಓಮ ಕಾಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0060",
+    "canonical_name": "Black pepper",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Black pepper"
+      ],
+      "te": [
+        "మిరియాలు"
+      ],
+      "hi": [
+        "काली मिर्च"
+      ],
+      "kn": [
+        "ಮೆಣಸು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0061",
+    "canonical_name": "Dried red chillies",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Dried red chillies"
+      ],
+      "te": [
+        "ఎండు మిరపకాయలు",
+        "ఎండు మిర్చి"
+      ],
+      "hi": [
+        "सूखी लाल मिर्च"
+      ],
+      "kn": [
+        "ಒಣ ಮೆಣಸಿನಕಾಯಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0062",
+    "canonical_name": "Cloves",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Cloves"
+      ],
+      "te": [
+        "లవంగాలు"
+      ],
+      "hi": [
+        "लौंग"
+      ],
+      "kn": [
+        "ಲವಂಗ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0063",
+    "canonical_name": "Cinnamon",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Cinnamon"
+      ],
+      "te": [
+        "దాల్చిన చెక్క"
+      ],
+      "hi": [
+        "दालचीनी"
+      ],
+      "kn": [
+        "ಚಕ್ಕೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0064",
+    "canonical_name": "Green cardamom",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Green cardamom"
+      ],
+      "te": [
+        "ఏలకులు",
+        "యాలకులు"
+      ],
+      "hi": [
+        "हरी इलायची"
+      ],
+      "kn": [
+        "ಏಲಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0065",
+    "canonical_name": "Black cardamom",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Black cardamom"
+      ],
+      "te": [
+        "నల్ల ఏలకులు"
+      ],
+      "hi": [
+        "बड़ी इलायची"
+      ],
+      "kn": [
+        "ಕಪ್ಪು ಏಲಕ್ಕಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0066",
+    "canonical_name": "Bay leaf",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Bay leaf"
+      ],
+      "te": [
+        "బిర్యానీ ఆకు"
+      ],
+      "hi": [
+        "तेज पत्ता"
+      ],
+      "kn": [
+        "ಪಲಾವ್ ಎಲೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0067",
+    "canonical_name": "Sesame seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Sesame seeds"
+      ],
+      "te": [
+        "నువ్వులు"
+      ],
+      "hi": [
+        "तिल"
+      ],
+      "kn": [
+        "ಎಳ್ಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0068",
+    "canonical_name": "Poppy seeds",
+    "category": "Spices",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Poppy seeds"
+      ],
+      "te": [
+        "గసగసాలు"
+      ],
+      "hi": [
+        "खसखस"
+      ],
+      "kn": [
+        "ಗಸಗಸೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0069",
+    "canonical_name": "Turmeric powder 100g",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Turmeric powder 100g"
+      ],
+      "te": [
+        "పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+        "పసుపు ప్యాకెట్"
+      ],
+      "hi": [
+        "हल्दी पाउडर सौ ग्राम पैकेट",
+        "हल्दी पैकेट"
+      ],
+      "kn": [
+        "ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+        "ಅರಿಶಿನ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [
+      "pasupu packet",
+      "haldi packet",
+      "arishina packet"
+    ],
+    "source_seed_sku": "KAI-019",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0070",
+    "canonical_name": "Chilli powder 100g",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Chilli powder 100g"
+      ],
+      "te": [
+        "కారం ప్యాకెట్",
+        "మిరప పొడి ప్యాకెట్"
+      ],
+      "hi": [
+        "लाल मिर्च पाउडर पैकेट"
+      ],
+      "kn": [
+        "ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [
+      "karam packet",
+      "mirchi powder packet",
+      "khara pudi packet"
+    ],
+    "source_seed_sku": "KAI-020",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0071",
+    "canonical_name": "Coriander powder packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Coriander powder packet"
+      ],
+      "te": [
+        "ధనియాల పొడి ప్యాకెట్"
+      ],
+      "hi": [
+        "धनिया पाउडर पैकेट"
+      ],
+      "kn": [
+        "ಕೊತ್ತಂಬರಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0072",
+    "canonical_name": "Garam masala packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Garam masala packet"
+      ],
+      "te": [
+        "గరం మసాలా ప్యాకెట్"
+      ],
+      "hi": [
+        "गरम मसाला पैकेट"
+      ],
+      "kn": [
+        "ಗರಂ ಮಸಾಲಾ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0073",
+    "canonical_name": "Sambar powder packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Sambar powder packet"
+      ],
+      "te": [
+        "సాంబార్ పొడి ప్యాకెట్"
+      ],
+      "hi": [
+        "सांभर मसाला पैकेट"
+      ],
+      "kn": [
+        "ಸಾಂಬಾರ್ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0074",
+    "canonical_name": "Rasam powder packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Rasam powder packet"
+      ],
+      "te": [
+        "రసం పొడి ప్యాకెట్"
+      ],
+      "hi": [
+        "रसम पाउडर पैकेट"
+      ],
+      "kn": [
+        "ಸಾರಿನ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0075",
+    "canonical_name": "Asafoetida packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Asafoetida packet",
+        "hing packet"
+      ],
+      "te": [
+        "ఇంగువ ప్యాకెట్"
+      ],
+      "hi": [
+        "हींग पैकेट"
+      ],
+      "kn": [
+        "ಇಂಗು ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0076",
+    "canonical_name": "Biryani masala packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Biryani masala packet"
+      ],
+      "te": [
+        "బిర్యానీ మసాలా ప్యాకెట్"
+      ],
+      "hi": [
+        "बिरयानी मसाला पैकेट"
+      ],
+      "kn": [
+        "ಬಿರಿಯಾನಿ ಮಸಾಲಾ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0077",
+    "canonical_name": "Chaat masala packet",
+    "category": "Spices",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Chaat masala packet"
+      ],
+      "te": [
+        "చాట్ మసాలా ప్యాకెట్"
+      ],
+      "hi": [
+        "चाट मसाला पैकेट"
+      ],
+      "kn": [
+        "ಚಾಟ್ ಮಸಾಲಾ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0078",
+    "canonical_name": "Cashews",
+    "category": "Dry fruits",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Cashews"
+      ],
+      "te": [
+        "జీడిపప్పు"
+      ],
+      "hi": [
+        "काजू"
+      ],
+      "kn": [
+        "ಗೋಡಂಬಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0079",
+    "canonical_name": "Almonds",
+    "category": "Dry fruits",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Almonds"
+      ],
+      "te": [
+        "బాదం పప్పు",
+        "బాదం"
+      ],
+      "hi": [
+        "बादाम"
+      ],
+      "kn": [
+        "ಬಾದಾಮಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0080",
+    "canonical_name": "Raisins",
+    "category": "Dry fruits",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Raisins"
+      ],
+      "te": [
+        "ఎండు ద్రాక్ష",
+        "కిస్మిస్"
+      ],
+      "hi": [
+        "किशमिश"
+      ],
+      "kn": [
+        "ಒಣ ದ್ರಾಕ್ಷಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0081",
+    "canonical_name": "Dates",
+    "category": "Dry fruits",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Dates"
+      ],
+      "te": [
+        "ఖర్జూరాలు"
+      ],
+      "hi": [
+        "खजूर"
+      ],
+      "kn": [
+        "ಖರ್ಜೂರ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0082",
+    "canonical_name": "Pistachios",
+    "category": "Dry fruits",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Pistachios"
+      ],
+      "te": [
+        "పిస్తా"
+      ],
+      "hi": [
+        "पिस्ता"
+      ],
+      "kn": [
+        "ಪಿಸ್ತಾ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0083",
+    "canonical_name": "Walnuts",
+    "category": "Dry fruits",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Walnuts"
+      ],
+      "te": [
+        "అక్రోట్లు"
+      ],
+      "hi": [
+        "अखरोट"
+      ],
+      "kn": [
+        "ಅಕ್ರೋಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0084",
+    "canonical_name": "Milk",
+    "category": "Dairy",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Milk"
+      ],
+      "te": [
+        "పాలు"
+      ],
+      "hi": [
+        "दूध"
+      ],
+      "kn": [
+        "ಹಾಲು"
+      ]
+    },
+    "romanized_aliases": [
+      "paalu",
+      "doodh",
+      "haalu"
+    ],
+    "source_seed_sku": "KAI-005",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0085",
+    "canonical_name": "Curd",
+    "category": "Dairy",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Curd",
+        "yogurt"
+      ],
+      "te": [
+        "పెరుగు"
+      ],
+      "hi": [
+        "दही"
+      ],
+      "kn": [
+        "ಮೊಸರು"
+      ]
+    },
+    "romanized_aliases": [
+      "perugu",
+      "dahi",
+      "mosaru"
+    ],
+    "source_seed_sku": "KAI-011",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0086",
+    "canonical_name": "Buttermilk",
+    "category": "Dairy",
+    "sale_unit": "L",
+    "base_unit": "ml",
+    "aliases": {
+      "en": [
+        "Buttermilk"
+      ],
+      "te": [
+        "మజ్జిగ"
+      ],
+      "hi": [
+        "छाछ"
+      ],
+      "kn": [
+        "ಮಜ್ಜಿಗೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0087",
+    "canonical_name": "Paneer",
+    "category": "Dairy",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Paneer"
+      ],
+      "te": [
+        "పనీర్"
+      ],
+      "hi": [
+        "पनीर"
+      ],
+      "kn": [
+        "ಪನೀರ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0088",
+    "canonical_name": "Butter packet",
+    "category": "Dairy",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Butter packet"
+      ],
+      "te": [
+        "వెన్న ప్యాకెట్",
+        "బటర్ ప్యాకెట్"
+      ],
+      "hi": [
+        "मक्खन पैकेट"
+      ],
+      "kn": [
+        "ಬೆಣ್ಣೆ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0089",
+    "canonical_name": "Cheese packet",
+    "category": "Dairy",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Cheese packet"
+      ],
+      "te": [
+        "చీజ్ ప్యాకెట్"
+      ],
+      "hi": [
+        "चीज़ पैकेट"
+      ],
+      "kn": [
+        "ಚೀಸ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0090",
+    "canonical_name": "Egg",
+    "category": "Dairy",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Egg",
+        "eggs"
+      ],
+      "te": [
+        "గుడ్డు",
+        "గుడ్లు",
+        "కోడిగుడ్లు"
+      ],
+      "hi": [
+        "अंडा",
+        "अंडे"
+      ],
+      "kn": [
+        "ಮೊಟ್ಟೆ",
+        "ಮೊಟ್ಟೆಗಳು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0091",
+    "canonical_name": "Bread loaf",
+    "category": "Bakery",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Bread loaf"
+      ],
+      "te": [
+        "బ్రెడ్",
+        "బ్రెడ్ ప్యాకెట్"
+      ],
+      "hi": [
+        "ब्रेड",
+        "ब्रेड पैकेट"
+      ],
+      "kn": [
+        "ಬ್ರೆಡ್",
+        "ಬ್ರೆಡ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0092",
+    "canonical_name": "Rusk packet",
+    "category": "Bakery",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Rusk packet"
+      ],
+      "te": [
+        "రస్క్ ప్యాకెట్"
+      ],
+      "hi": [
+        "रस्क पैकेट"
+      ],
+      "kn": [
+        "ರಸ್ಕ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0093",
+    "canonical_name": "Bun",
+    "category": "Bakery",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Bun",
+        "buns"
+      ],
+      "te": [
+        "బన్",
+        "బన్నులు"
+      ],
+      "hi": [
+        "बन"
+      ],
+      "kn": [
+        "ಬನ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0094",
+    "canonical_name": "Parle-G",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Parle-G"
+      ],
+      "te": [
+        "పార్లే జీ",
+        "పార్లేజీ"
+      ],
+      "hi": [
+        "पारले जी",
+        "पार्ले जी"
+      ],
+      "kn": [
+        "ಪಾರ್ಲೆ ಜಿ",
+        "ಪಾರ್ಲೆ-ಜಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-003",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0095",
+    "canonical_name": "Maggi 70g",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Maggi 70g"
+      ],
+      "te": [
+        "మ్యాగీ ప్యాకెట్",
+        "మాగీ ప్యాకెట్"
+      ],
+      "hi": [
+        "मैगी पैकेट"
+      ],
+      "kn": [
+        "ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-012",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0096",
+    "canonical_name": "Marie biscuits 100g",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Marie biscuits 100g"
+      ],
+      "te": [
+        "మేరీ బిస్కెట్లు",
+        "మేరీ బిస్కెట్"
+      ],
+      "hi": [
+        "मारी बिस्कुट"
+      ],
+      "kn": [
+        "ಮೇರಿ ಬಿಸ್ಕತ್ತು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-013",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0097",
+    "canonical_name": "Good Day biscuit packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Good Day biscuit packet"
+      ],
+      "te": [
+        "గుడ్ డే బిస్కెట్"
+      ],
+      "hi": [
+        "गुड डे बिस्कुट"
+      ],
+      "kn": [
+        "ಗುಡ್ ಡೇ ಬಿಸ್ಕತ್ತು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0098",
+    "canonical_name": "Oreo biscuit packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Oreo biscuit packet"
+      ],
+      "te": [
+        "ఓరియో బిస్కెట్"
+      ],
+      "hi": [
+        "ओरियो बिस्कुट"
+      ],
+      "kn": [
+        "ಓರಿಯೋ ಬಿಸ್ಕತ್ತು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0099",
+    "canonical_name": "Potato chips packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Potato chips packet"
+      ],
+      "te": [
+        "ఆలూ చిప్స్ ప్యాకెట్"
+      ],
+      "hi": [
+        "आलू चिप्स पैकेट"
+      ],
+      "kn": [
+        "ಆಲೂಗಡ್ಡೆ ಚಿಪ್ಸ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0100",
+    "canonical_name": "Mixture packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Mixture packet"
+      ],
+      "te": [
+        "మిక్చర్ ప్యాకెట్"
+      ],
+      "hi": [
+        "मिक्सचर पैकेट"
+      ],
+      "kn": [
+        "ಮಿಕ್ಸ್ಚರ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0101",
+    "canonical_name": "Kurkure packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Kurkure packet"
+      ],
+      "te": [
+        "కుర్‌కురే ప్యాకెట్"
+      ],
+      "hi": [
+        "कुरकुरे पैकेट"
+      ],
+      "kn": [
+        "ಕುರ್ಕುರೆ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0102",
+    "canonical_name": "Papad packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Papad packet"
+      ],
+      "te": [
+        "అప్పడాల ప్యాకెట్"
+      ],
+      "hi": [
+        "पापड़ पैकेट"
+      ],
+      "kn": [
+        "ಹಪ್ಪಳ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0103",
+    "canonical_name": "Chocolate bar",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Chocolate bar"
+      ],
+      "te": [
+        "చాక్లెట్ బార్"
+      ],
+      "hi": [
+        "चॉकलेट बार"
+      ],
+      "kn": [
+        "ಚಾಕೊಲೇಟ್ ಬಾರ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0104",
+    "canonical_name": "Instant pasta packet",
+    "category": "Snacks",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Instant pasta packet"
+      ],
+      "te": [
+        "పాస్తా ప్యాకెట్"
+      ],
+      "hi": [
+        "पास्ता पैकेट"
+      ],
+      "kn": [
+        "ಪಾಸ್ತಾ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0105",
+    "canonical_name": "Tea powder 250g",
+    "category": "Beverages",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Tea powder 250g"
+      ],
+      "te": [
+        "టీ పొడి ప్యాకెట్"
+      ],
+      "hi": [
+        "चाय पत्ती पैकेट"
+      ],
+      "kn": [
+        "ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-014",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0106",
+    "canonical_name": "Coffee powder 100g",
+    "category": "Beverages",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Coffee powder 100g"
+      ],
+      "te": [
+        "కాఫీ పొడి ప్యాకెట్"
+      ],
+      "hi": [
+        "कॉफी पाउडर पैकेट"
+      ],
+      "kn": [
+        "ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-015",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0107",
+    "canonical_name": "Water bottle",
+    "category": "Beverages",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Water bottle"
+      ],
+      "te": [
+        "నీళ్ల సీసా",
+        "వాటర్ బాటిల్"
+      ],
+      "hi": [
+        "पानी की बोतल"
+      ],
+      "kn": [
+        "ನೀರಿನ ಬಾಟಲಿ",
+        "ವಾಟರ್ ಬಾಟಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0108",
+    "canonical_name": "Soft drink bottle",
+    "category": "Beverages",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Soft drink bottle"
+      ],
+      "te": [
+        "కూల్ డ్రింక్ బాటిల్"
+      ],
+      "hi": [
+        "कोल्ड ड्रिंक बोतल"
+      ],
+      "kn": [
+        "ಕೋಲ್ಡ್ ಡ್ರಿಂಕ್ ಬಾಟಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0109",
+    "canonical_name": "Mango drink bottle",
+    "category": "Beverages",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Mango drink bottle"
+      ],
+      "te": [
+        "మామిడి జ్యూస్ బాటిల్"
+      ],
+      "hi": [
+        "आम जूस बोतल"
+      ],
+      "kn": [
+        "ಮಾವಿನ ಜ್ಯೂಸ್ ಬಾಟಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0110",
+    "canonical_name": "Glucose powder packet",
+    "category": "Beverages",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Glucose powder packet"
+      ],
+      "te": [
+        "గ్లూకోజ్ ప్యాకెట్"
+      ],
+      "hi": [
+        "ग्लूकोज़ पाउडर पैकेट"
+      ],
+      "kn": [
+        "ಗ್ಲೂಕೋಸ್ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0111",
+    "canonical_name": "Tomato ketchup bottle",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Tomato ketchup bottle"
+      ],
+      "te": [
+        "టమాటా సాస్ బాటిల్"
+      ],
+      "hi": [
+        "टमाटर केचप बोतल"
+      ],
+      "kn": [
+        "ಟೊಮ್ಯಾಟೊ ಕೆಚಪ್ ಬಾಟಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0112",
+    "canonical_name": "Mixed pickle jar",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Mixed pickle jar"
+      ],
+      "te": [
+        "మిక్స్డ్ పచ్చడి సీసా"
+      ],
+      "hi": [
+        "मिक्स अचार डिब्बा"
+      ],
+      "kn": [
+        "ಮಿಶ್ರ ಉಪ್ಪಿನಕಾಯಿ ಡಬ್ಬಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0113",
+    "canonical_name": "Mango pickle jar",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Mango pickle jar"
+      ],
+      "te": [
+        "మామిడికాయ పచ్చడి సీసా",
+        "ఆవకాయ సీసా"
+      ],
+      "hi": [
+        "आम का अचार डिब्बा"
+      ],
+      "kn": [
+        "ಮಾವಿನಕಾಯಿ ಉಪ್ಪಿನಕಾಯಿ ಡಬ್ಬಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0114",
+    "canonical_name": "Honey bottle",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Honey bottle"
+      ],
+      "te": [
+        "తేనె సీసా"
+      ],
+      "hi": [
+        "शहद की बोतल"
+      ],
+      "kn": [
+        "ಜೇನುತುಪ್ಪದ ಬಾಟಲಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0115",
+    "canonical_name": "Jam jar",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Jam jar"
+      ],
+      "te": [
+        "జామ్ సీసా"
+      ],
+      "hi": [
+        "जैम डिब्बा"
+      ],
+      "kn": [
+        "ಜಾಮ್ ಬಾಟಲಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0116",
+    "canonical_name": "Baking soda packet",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Baking soda packet"
+      ],
+      "te": [
+        "వంట సోడా ప్యాకెట్"
+      ],
+      "hi": [
+        "खाने का सोडा पैकेट"
+      ],
+      "kn": [
+        "ಅಡುಗೆ ಸೋಡಾ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0117",
+    "canonical_name": "Baking powder packet",
+    "category": "Condiments",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Baking powder packet"
+      ],
+      "te": [
+        "బేకింగ్ పౌడర్ ప్యాకెట్"
+      ],
+      "hi": [
+        "बेकिंग पाउडर पैकेट"
+      ],
+      "kn": [
+        "ಬೇಕಿಂಗ್ ಪೌಡರ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0118",
+    "canonical_name": "Bath soap 100g",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Bath soap 100g",
+        "bath soap",
+        "soap",
+        "soaps"
+      ],
+      "te": [
+        "సబ్బు",
+        "సబ్బులు",
+        "స్నానపు సబ్బు"
+      ],
+      "hi": [
+        "नहाने का साबुन",
+        "साबुन"
+      ],
+      "kn": [
+        "ಸ್ನಾನದ ಸಾಬೂನು",
+        "ಸಾಬೂನು"
+      ]
+    },
+    "romanized_aliases": [
+      "sabbu",
+      "sabbulu",
+      "sabun",
+      "saboonu"
+    ],
+    "source_seed_sku": "KAI-016",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0119",
+    "canonical_name": "Shampoo sachet",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Shampoo sachet",
+        "shampoo sachets"
+      ],
+      "te": [
+        "షాంపూ సాచెట్",
+        "షాంపూ ప్యాకెట్"
+      ],
+      "hi": [
+        "शैम्पू सैशे",
+        "शैम्पू पाउच"
+      ],
+      "kn": [
+        "ಶಾಂಪೂ ಸ್ಯಾಶೆ",
+        "ಶಾಂಪೂ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [
+      "shampoo sachet",
+      "shampoo packet"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0120",
+    "canonical_name": "Shampoo bottle",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Shampoo bottle",
+        "shampoo bottles"
+      ],
+      "te": [
+        "షాంపూ బాటిల్",
+        "షాంపూ సీసా"
+      ],
+      "hi": [
+        "शैम्पू की बोतल"
+      ],
+      "kn": [
+        "ಶಾಂಪೂ ಬಾಟಲಿ"
+      ]
+    },
+    "romanized_aliases": [
+      "shampoo bottle"
+    ],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0121",
+    "canonical_name": "Toothpaste 100g",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Toothpaste 100g"
+      ],
+      "te": [
+        "టూత్ పేస్ట్",
+        "టూత్‌పేస్ట్"
+      ],
+      "hi": [
+        "टूथपेस्ट"
+      ],
+      "kn": [
+        "ಟೂತ್‌ಪೇಸ್ಟ್",
+        "ಟೂತ್ ಪೇಸ್ಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-018",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0122",
+    "canonical_name": "Toothbrush",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Toothbrush",
+        "toothbrushes"
+      ],
+      "te": [
+        "టూత్ బ్రష్",
+        "టూత్ బ్రష్‌లు"
+      ],
+      "hi": [
+        "टूथब्रश"
+      ],
+      "kn": [
+        "ಟೂತ್ ಬ್ರಷ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0123",
+    "canonical_name": "Hair oil bottle",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Hair oil bottle"
+      ],
+      "te": [
+        "తల నూనె సీసా",
+        "హెయిర్ ఆయిల్ బాటిల్"
+      ],
+      "hi": [
+        "बालों का तेल बोतल"
+      ],
+      "kn": [
+        "ತಲೆ ಎಣ್ಣೆ ಬಾಟಲಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0124",
+    "canonical_name": "Coconut hair oil bottle",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Coconut hair oil bottle"
+      ],
+      "te": [
+        "కొబ్బరి తల నూనె సీసా"
+      ],
+      "hi": [
+        "नारियल हेयर ऑयल बोतल"
+      ],
+      "kn": [
+        "ಕೊಬ್ಬರಿ ಕೂದಲು ಎಣ್ಣೆ ಬಾಟಲಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0125",
+    "canonical_name": "Face wash tube",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Face wash tube"
+      ],
+      "te": [
+        "ఫేస్ వాష్ ట్యూబ్"
+      ],
+      "hi": [
+        "फेस वॉश ट्यूब"
+      ],
+      "kn": [
+        "ಫೇಸ್ ವಾಶ್ ಟ್ಯೂಬ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0126",
+    "canonical_name": "Talcum powder",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Talcum powder"
+      ],
+      "te": [
+        "పౌడర్ డబ్బా",
+        "టాల్కం పౌడర్"
+      ],
+      "hi": [
+        "टैल्कम पाउडर"
+      ],
+      "kn": [
+        "ಟಾಲ್ಕಂ ಪೌಡರ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0127",
+    "canonical_name": "Sanitary pads packet",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Sanitary pads packet"
+      ],
+      "te": [
+        "శానిటరీ ప్యాడ్స్ ప్యాకెట్"
+      ],
+      "hi": [
+        "सैनिटरी पैड पैकेट"
+      ],
+      "kn": [
+        "ಸ್ಯಾನಿಟರಿ ಪ್ಯಾಡ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0128",
+    "canonical_name": "Diaper packet",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Diaper packet"
+      ],
+      "te": [
+        "డైపర్ ప్యాకెట్"
+      ],
+      "hi": [
+        "डायपर पैकेट"
+      ],
+      "kn": [
+        "ಡೈಪರ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0129",
+    "canonical_name": "Shaving cream tube",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Shaving cream tube"
+      ],
+      "te": [
+        "షేవింగ్ క్రీమ్ ట్యూబ్"
+      ],
+      "hi": [
+        "शेविंग क्रीम ट्यूब"
+      ],
+      "kn": [
+        "ಶೇವಿಂಗ್ ಕ್ರೀಮ್ ಟ್ಯೂಬ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0130",
+    "canonical_name": "Razor",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Razor"
+      ],
+      "te": [
+        "రేజర్"
+      ],
+      "hi": [
+        "रेज़र"
+      ],
+      "kn": [
+        "ರೇಜರ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0131",
+    "canonical_name": "Handwash bottle",
+    "category": "Personal care",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Handwash bottle"
+      ],
+      "te": [
+        "హ్యాండ్ వాష్ బాటిల్"
+      ],
+      "hi": [
+        "हैंडवॉश बोतल"
+      ],
+      "kn": [
+        "ಹ್ಯಾಂಡ್ ವಾಶ್ ಬಾಟಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0132",
+    "canonical_name": "Detergent 1kg packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Detergent 1kg packet"
+      ],
+      "te": [
+        "బట్టల పొడి కిలో ప్యాకెట్",
+        "డిటర్జెంట్ ప్యాకెట్"
+      ],
+      "hi": [
+        "कपड़े धोने का पाउडर पैकेट",
+        "डिटर्जेंट पैकेट"
+      ],
+      "kn": [
+        "ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+        "ಡಿಟರ್ಜೆಂಟ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": "KAI-017",
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0133",
+    "canonical_name": "Laundry soap bar",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Laundry soap bar"
+      ],
+      "te": [
+        "బట్టల సబ్బు"
+      ],
+      "hi": [
+        "कपड़े धोने का साबुन"
+      ],
+      "kn": [
+        "ಬಟ್ಟೆ ಒಗೆಯುವ ಸಾಬೂನು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0134",
+    "canonical_name": "Dishwash bar",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Dishwash bar"
+      ],
+      "te": [
+        "గిన్నెల సబ్బు",
+        "అంట్ల సబ్బు"
+      ],
+      "hi": [
+        "बर्तन धोने का साबुन"
+      ],
+      "kn": [
+        "ಪಾತ್ರೆ ತೊಳೆಯುವ ಸಾಬೂನು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0135",
+    "canonical_name": "Dishwash liquid bottle",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Dishwash liquid bottle"
+      ],
+      "te": [
+        "గిన్నెలు కడిగే లిక్విడ్"
+      ],
+      "hi": [
+        "बर्तन धोने का लिक्विड"
+      ],
+      "kn": [
+        "ಪಾತ್ರೆ ತೊಳೆಯುವ ಲಿಕ್ವಿಡ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0136",
+    "canonical_name": "Floor cleaner bottle",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Floor cleaner bottle"
+      ],
+      "te": [
+        "ఫ్లోర్ క్లీనర్ బాటిల్"
+      ],
+      "hi": [
+        "फर्श साफ करने का लिक्विड"
+      ],
+      "kn": [
+        "ನೆಲ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಲಿಕ್ವಿಡ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0137",
+    "canonical_name": "Toilet cleaner bottle",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Toilet cleaner bottle"
+      ],
+      "te": [
+        "టాయిలెట్ క్లీనర్ బాటిల్"
+      ],
+      "hi": [
+        "टॉयलेट क्लीनर बोतल"
+      ],
+      "kn": [
+        "ಟಾಯ್ಲೆಟ್ ಕ್ಲೀನರ್ ಬಾಟಲಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0138",
+    "canonical_name": "Scrub pad",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Scrub pad"
+      ],
+      "te": [
+        "స్క్రబ్బర్",
+        "పీచు"
+      ],
+      "hi": [
+        "स्क्रबर"
+      ],
+      "kn": [
+        "ಸ್ಕ್ರಬ್ಬರ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0139",
+    "canonical_name": "Broom",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Broom"
+      ],
+      "te": [
+        "చీపురు",
+        "చీపురుకట్ట"
+      ],
+      "hi": [
+        "झाड़ू"
+      ],
+      "kn": [
+        "ಪೊರಕೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0140",
+    "canonical_name": "Garbage bag roll",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Garbage bag roll"
+      ],
+      "te": [
+        "చెత్త సంచుల రోల్"
+      ],
+      "hi": [
+        "कचरा बैग रोल"
+      ],
+      "kn": [
+        "ಕಸದ ಚೀಲದ ರೋಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0141",
+    "canonical_name": "Matchbox",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Matchbox",
+        "matchboxes"
+      ],
+      "te": [
+        "అగ్గిపెట్టె",
+        "అగ్గిపెట్టెలు"
+      ],
+      "hi": [
+        "माचिस"
+      ],
+      "kn": [
+        "ಬೆಂಕಿಪೊಟ್ಟಣ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0142",
+    "canonical_name": "Candles packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Candles packet"
+      ],
+      "te": [
+        "కొవ్వొత్తుల ప్యాకెట్"
+      ],
+      "hi": [
+        "मोमबत्ती पैकेट"
+      ],
+      "kn": [
+        "ಮೇಣದಬತ್ತಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0143",
+    "canonical_name": "Incense sticks packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Incense sticks packet"
+      ],
+      "te": [
+        "అగరబత్తీల ప్యాకెట్",
+        "ఊదుబత్తులు"
+      ],
+      "hi": [
+        "अगरबत्ती पैकेट"
+      ],
+      "kn": [
+        "ಅಗರಬತ್ತಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0144",
+    "canonical_name": "Camphor packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Camphor packet"
+      ],
+      "te": [
+        "కర్పూరం ప్యాకెట్"
+      ],
+      "hi": [
+        "कपूर पैकेट"
+      ],
+      "kn": [
+        "ಕರ್ಪೂರ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0145",
+    "canonical_name": "Cotton wicks packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Cotton wicks packet"
+      ],
+      "te": [
+        "దూది వత్తుల ప్యాకెట్"
+      ],
+      "hi": [
+        "रुई की बत्ती पैकेट"
+      ],
+      "kn": [
+        "ಹತ್ತಿ ಬತ್ತಿ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0146",
+    "canonical_name": "Mosquito coil packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Mosquito coil packet"
+      ],
+      "te": [
+        "దోమల కాయిల్ ప్యాకెట్"
+      ],
+      "hi": [
+        "मच्छर कॉइल पैकेट"
+      ],
+      "kn": [
+        "ಸೊಳ್ಳೆ ಕಾಯಿಲ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0147",
+    "canonical_name": "Mosquito repellent refill",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Mosquito repellent refill"
+      ],
+      "te": [
+        "దోమల లిక్విడ్ రీఫిల్"
+      ],
+      "hi": [
+        "मच्छर लिक्विड रिफिल"
+      ],
+      "kn": [
+        "ಸೊಳ್ಳೆ ಲಿಕ್ವಿಡ್ ರೀಫಿಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0148",
+    "canonical_name": "Tissue paper packet",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Tissue paper packet"
+      ],
+      "te": [
+        "టిష్యూ పేపర్ ప్యాకెట్"
+      ],
+      "hi": [
+        "टिश्यू पेपर पैकेट"
+      ],
+      "kn": [
+        "ಟಿಶ್ಯೂ ಪೇಪರ್ ಪ್ಯಾಕೆಟ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0149",
+    "canonical_name": "Aluminium foil roll",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Aluminium foil roll"
+      ],
+      "te": [
+        "అల్యూమినియం ఫాయిల్ రోల్"
+      ],
+      "hi": [
+        "एल्युमिनियम फॉयल रोल"
+      ],
+      "kn": [
+        "ಅಲ್ಯೂಮಿನಿಯಂ ಫಾಯಿಲ್ ರೋಲ್"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0150",
+    "canonical_name": "Battery",
+    "category": "Household",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Battery",
+        "AA battery"
+      ],
+      "te": [
+        "బ్యాటరీ",
+        "ఏఏ బ్యాటరీ"
+      ],
+      "hi": [
+        "बैटरी",
+        "एए बैटरी"
+      ],
+      "kn": [
+        "ಬ್ಯಾಟರಿ",
+        "ಎಎ ಬ್ಯಾಟರಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0151",
+    "canonical_name": "Onions",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Onions"
+      ],
+      "te": [
+        "ఉల్లిపాయలు",
+        "ఉల్లిగడ్డలు"
+      ],
+      "hi": [
+        "प्याज"
+      ],
+      "kn": [
+        "ಈರುಳ್ಳಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0152",
+    "canonical_name": "Potatoes",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Potatoes"
+      ],
+      "te": [
+        "బంగాళాదుంపలు",
+        "ఆలుగడ్డలు"
+      ],
+      "hi": [
+        "आलू"
+      ],
+      "kn": [
+        "ಆಲೂಗಡ್ಡೆ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0153",
+    "canonical_name": "Tomatoes",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Tomatoes"
+      ],
+      "te": [
+        "టమాటాలు"
+      ],
+      "hi": [
+        "टमाटर"
+      ],
+      "kn": [
+        "ಟೊಮ್ಯಾಟೊ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0154",
+    "canonical_name": "Garlic",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Garlic"
+      ],
+      "te": [
+        "వెల్లుల్లి"
+      ],
+      "hi": [
+        "लहसुन"
+      ],
+      "kn": [
+        "ಬೆಳ್ಳುಳ್ಳಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0155",
+    "canonical_name": "Ginger",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Ginger"
+      ],
+      "te": [
+        "అల్లం"
+      ],
+      "hi": [
+        "अदरक"
+      ],
+      "kn": [
+        "ಶುಂಠಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0156",
+    "canonical_name": "Green chillies",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Green chillies"
+      ],
+      "te": [
+        "పచ్చిమిరపకాయలు"
+      ],
+      "hi": [
+        "हरी मिर्च"
+      ],
+      "kn": [
+        "ಹಸಿ ಮೆಣಸಿನಕಾಯಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0157",
+    "canonical_name": "Lemons",
+    "category": "Produce",
+    "sale_unit": "kg",
+    "base_unit": "g",
+    "aliases": {
+      "en": [
+        "Lemons"
+      ],
+      "te": [
+        "నిమ్మకాయలు"
+      ],
+      "hi": [
+        "नींबू"
+      ],
+      "kn": [
+        "ನಿಂಬೆಹಣ್ಣು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0158",
+    "canonical_name": "Fresh coconut",
+    "category": "Produce",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Fresh coconut"
+      ],
+      "te": [
+        "కొబ్బరికాయ",
+        "కొబ్బరికాయలు"
+      ],
+      "hi": [
+        "नारियल"
+      ],
+      "kn": [
+        "ತೆಂಗಿನಕಾಯಿ"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  },
+  {
+    "product_id": "LEX-0159",
+    "canonical_name": "Banana",
+    "category": "Produce",
+    "sale_unit": "pcs",
+    "base_unit": "pcs",
+    "aliases": {
+      "en": [
+        "Banana",
+        "bananas"
+      ],
+      "te": [
+        "అరటిపండు",
+        "అరటిపండ్లు"
+      ],
+      "hi": [
+        "केला",
+        "केले"
+      ],
+      "kn": [
+        "ಬಾಳೆಹಣ್ಣು"
+      ]
+    },
+    "romanized_aliases": [],
+    "source_seed_sku": null,
+    "requires_catalog_binding": true
+  }
+]

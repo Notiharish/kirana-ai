@@ -1,0 +1,296 @@
+[
+  {
+    "sku": "KAI-001",
+    "expected_name": "Rice",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Rice",
+      "raw rice",
+      "బియ్యం",
+      "चावल",
+      "ಅಕ್ಕಿ",
+      "biyyam",
+      "chawal",
+      "akki"
+    ]
+  },
+  {
+    "sku": "KAI-006",
+    "expected_name": "Wheat flour",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Wheat flour",
+      "atta",
+      "గోధుమ పిండి",
+      "आटा",
+      "गेहूँ का आटा",
+      "ಗೋಧಿ ಹಿಟ್ಟು",
+      "godhuma pindi",
+      "godhi hittu"
+    ]
+  },
+  {
+    "sku": "KAI-007",
+    "expected_name": "Toor dal",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Toor dal",
+      "arhar dal",
+      "pigeon pea dal",
+      "కందిపప్పు",
+      "కంది పప్పు",
+      "तूर दाल",
+      "अरहर दाल",
+      "ತೊಗರಿ ಬೇಳೆ",
+      "kandipappu",
+      "kandi pappu",
+      "togari bele"
+    ]
+  },
+  {
+    "sku": "KAI-008",
+    "expected_name": "Moong dal",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Moong dal",
+      "split green gram",
+      "పెసరపప్పు",
+      "పెసర పప్పు",
+      "मूंग दाल",
+      "मूँग दाल",
+      "ಹೆಸರು ಬೇಳೆ",
+      "pesarapappu",
+      "pesara pappu",
+      "hesaru bele"
+    ]
+  },
+  {
+    "sku": "KAI-002",
+    "expected_name": "Sunflower oil",
+    "expected_unit": "L",
+    "suggested_aliases": [
+      "Sunflower oil",
+      "సన్ ఫ్లవర్ ఆయిల్",
+      "పొద్దుతిరుగుడు నూనె",
+      "सूरजमुखी का तेल",
+      "सनफ्लावर ऑयल",
+      "ಸೂರ್ಯಕಾಂತಿ ಎಣ್ಣೆ",
+      "ಸನ್‌ಫ್ಲವರ್ ಆಯಿಲ್"
+    ]
+  },
+  {
+    "sku": "KAI-010",
+    "expected_name": "Groundnut oil",
+    "expected_unit": "L",
+    "suggested_aliases": [
+      "Groundnut oil",
+      "peanut oil",
+      "వేరుశెనగ నూనె",
+      "పల్లీల నూనె",
+      "मूंगफली का तेल",
+      "ಕಡಲೆಕಾಯಿ ಎಣ್ಣೆ",
+      "palli noone",
+      "kadalekayi enne"
+    ]
+  },
+  {
+    "sku": "KAI-004",
+    "expected_name": "Sugar",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Sugar",
+      "చక్కెర",
+      "పంచదార",
+      "चीनी",
+      "शक्कर",
+      "ಸಕ್ಕರೆ",
+      "chakkera",
+      "panchadara",
+      "cheeni",
+      "sakkare"
+    ]
+  },
+  {
+    "sku": "KAI-009",
+    "expected_name": "Salt",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Salt",
+      "ఉప్పు",
+      "नमक",
+      "ಉಪ್ಪು",
+      "uppu",
+      "namak"
+    ]
+  },
+  {
+    "sku": "KAI-019",
+    "expected_name": "Turmeric powder 100g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Turmeric powder 100g",
+      "పసుపు పొడి వంద గ్రాముల ప్యాకెట్",
+      "పసుపు ప్యాకెట్",
+      "हल्दी पाउडर सौ ग्राम पैकेट",
+      "हल्दी पैकेट",
+      "ಅರಿಶಿನ ಪುಡಿ ನೂರು ಗ್ರಾಂ ಪ್ಯಾಕೆಟ್",
+      "ಅರಿಶಿನ ಪ್ಯಾಕೆಟ್",
+      "pasupu packet",
+      "haldi packet",
+      "arishina packet"
+    ]
+  },
+  {
+    "sku": "KAI-020",
+    "expected_name": "Chilli powder 100g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Chilli powder 100g",
+      "కారం ప్యాకెట్",
+      "మిరప పొడి ప్యాకెట్",
+      "लाल मिर्च पाउडर पैकेट",
+      "ಖಾರದ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+      "karam packet",
+      "mirchi powder packet",
+      "khara pudi packet"
+    ]
+  },
+  {
+    "sku": "KAI-005",
+    "expected_name": "Milk",
+    "expected_unit": "L",
+    "suggested_aliases": [
+      "Milk",
+      "పాలు",
+      "दूध",
+      "ಹಾಲು",
+      "paalu",
+      "doodh",
+      "haalu"
+    ]
+  },
+  {
+    "sku": "KAI-011",
+    "expected_name": "Curd",
+    "expected_unit": "kg",
+    "suggested_aliases": [
+      "Curd",
+      "yogurt",
+      "పెరుగు",
+      "दही",
+      "ಮೊಸರು",
+      "perugu",
+      "dahi",
+      "mosaru"
+    ]
+  },
+  {
+    "sku": "KAI-003",
+    "expected_name": "Parle-G",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Parle-G",
+      "పార్లే జీ",
+      "పార్లేజీ",
+      "पारले जी",
+      "पार्ले जी",
+      "ಪಾರ್ಲೆ ಜಿ",
+      "ಪಾರ್ಲೆ-ಜಿ"
+    ]
+  },
+  {
+    "sku": "KAI-012",
+    "expected_name": "Maggi 70g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Maggi 70g",
+      "మ్యాగీ ప్యాకెట్",
+      "మాగీ ప్యాకెట్",
+      "मैगी पैकेट",
+      "ಮ್ಯಾಗಿ ಪ್ಯಾಕೆಟ್"
+    ]
+  },
+  {
+    "sku": "KAI-013",
+    "expected_name": "Marie biscuits 100g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Marie biscuits 100g",
+      "మేరీ బిస్కెట్లు",
+      "మేరీ బిస్కెట్",
+      "मारी बिस्कुट",
+      "ಮೇರಿ ಬಿಸ್ಕತ್ತು"
+    ]
+  },
+  {
+    "sku": "KAI-014",
+    "expected_name": "Tea powder 250g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Tea powder 250g",
+      "టీ పొడి ప్యాకెట్",
+      "चाय पत्ती पैकेट",
+      "ಚಹಾ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+    ]
+  },
+  {
+    "sku": "KAI-015",
+    "expected_name": "Coffee powder 100g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Coffee powder 100g",
+      "కాఫీ పొడి ప్యాకెట్",
+      "कॉफी पाउडर पैकेट",
+      "ಕಾಫಿ ಪುಡಿ ಪ್ಯಾಕೆಟ್"
+    ]
+  },
+  {
+    "sku": "KAI-016",
+    "expected_name": "Bath soap 100g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Bath soap 100g",
+      "bath soap",
+      "soap",
+      "soaps",
+      "సబ్బు",
+      "సబ్బులు",
+      "స్నానపు సబ్బు",
+      "नहाने का साबुन",
+      "साबुन",
+      "ಸ್ನಾನದ ಸಾಬೂನು",
+      "ಸಾಬೂನು",
+      "sabbu",
+      "sabbulu",
+      "sabun",
+      "saboonu"
+    ]
+  },
+  {
+    "sku": "KAI-018",
+    "expected_name": "Toothpaste 100g",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Toothpaste 100g",
+      "టూత్ పేస్ట్",
+      "టూత్‌పేస్ట్",
+      "टूथपेस्ट",
+      "ಟೂತ್‌ಪೇಸ್ಟ್",
+      "ಟೂತ್ ಪೇಸ್ಟ್"
+    ]
+  },
+  {
+    "sku": "KAI-017",
+    "expected_name": "Detergent 1kg packet",
+    "expected_unit": "pcs",
+    "suggested_aliases": [
+      "Detergent 1kg packet",
+      "బట్టల పొడి కిలో ప్యాకెట్",
+      "డిటర్జెంట్ ప్యాకెట్",
+      "कपड़े धोने का पाउडर पैकेट",
+      "डिटर्जेंट पैकेट",
+      "ಬಟ್ಟೆ ಒಗೆಯುವ ಪುಡಿ ಪ್ಯಾಕೆಟ್",
+      "ಡಿಟರ್ಜೆಂಟ್ ಪ್ಯಾಕೆಟ್"
+    ]
+  }
+]

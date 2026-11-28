@@ -1,0 +1,11 @@
+node_modules/
+kirana.db
+kirana.db-journal
+kirana.db-shm
+kirana.db-wal
+
+backups/
+
+.mobile-tls/
+
+.DS_Store
