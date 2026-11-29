@@ -1,0 +1,26 @@
+<dialog id="account-dialog" class="dialog" aria-labelledby="account-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="account-title">Change phone or PIN</h2><button class="btn compact" type="button" data-close="account-dialog">Close</button></div>
+    <form id="account-form" class="operation-fields">
+      <label class="field"><span>Sign-in phone</span><input id="account-phone" type="tel" required maxlength="32"></label>
+      <label class="field"><span>Current PIN</span><input id="account-current-pin" type="password" inputmode="numeric" pattern="[0-9]{4,6}" maxlength="6" autocomplete="current-password" required></label>
+      <label class="field"><span>New PIN (optional)</span><input id="account-new-pin" type="password" inputmode="numeric" pattern="[0-9]{4,6}" maxlength="6" autocomplete="new-password"></label>
+      <p class="muted">Saving signs out every device. Sign in again with the updated credentials.</p>
+      <p class="notice error" id="account-error" role="alert" hidden></p>
+      <button type="submit" class="btn primary">Save sign-in details</button>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="danger-dialog" class="dialog" aria-labelledby="danger-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="danger-title"></h2><button class="btn compact" type="button" data-close="danger-dialog">Cancel</button></div>
+    <p id="danger-description"></p>
+    <form id="danger-form" class="operation-fields">
+      <label class="field"><span id="danger-store-label">Type the current store name</span><input id="danger-store-name" maxlength="80" autocomplete="off" required></label>
+      <label class="field"><span>Current PIN</span><input id="danger-pin" type="password" inputmode="numeric" pattern="[0-9]{4,6}" maxlength="6" autocomplete="current-password" required></label>
+      <p class="notice error" id="danger-error" role="alert" hidden></p>
+      <button class="btn danger" type="submit">Confirm replacement</button>
+    </form>
+  </div>
+</dialog>

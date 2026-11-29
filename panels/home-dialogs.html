@@ -1,0 +1,17 @@
+<dialog id="cash-dialog" class="dialog" aria-labelledby="cash-dialog-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="cash-dialog-title">Cash</h2><button type="button" class="btn compact" data-close="cash-dialog">Close</button></div>
+    <form id="cash-form">
+      <p id="cash-dialog-detail" class="notice" hidden></p>
+      <div class="operation-fields">
+        <label class="field"><span id="cash-amount-label">Amount (₹)</span><input type="number" id="cash-amount" step="0.01" required></label>
+        <div class="operation-fields" id="expense-fields" hidden>
+          <label class="field"><span>Description</span><input id="expense-description" maxlength="120"></label>
+          <label class="field"><span>Payment mode</span><select id="expense-mode"><option value="cash">Cash</option><option value="upi">UPI</option></select></label>
+        </div>
+      </div>
+      <p id="cash-error" class="notice error" role="alert" hidden></p>
+      <div class="actions"><button class="btn primary" id="save-cash" type="submit">Save</button></div>
+    </form>
+  </div>
+</dialog>

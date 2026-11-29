@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "13.0.0",
+    "cookie-parser": "^1.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "fuse.js": "^7.5.0",
+    "libphonenumber-js": "^1.13.17",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^4.6.7"
+  },
+  "name": "kirana-ai",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "setup-login": "node auth.js",
+    "start:mobile": "node scripts/mobile.js",
+    "test:voice": "node scripts/test-voice.cjs",
+    "build": "vite build --config web/vite.config.mjs",
+    "typecheck": "tsc -p web/tsconfig.json --noEmit",
+    "test": "vitest run web",
+    "start:demo": "DEMO_MODE=true node server.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

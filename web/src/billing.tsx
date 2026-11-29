@@ -1,0 +1,98 @@
+import {useEffect,useMemo,useState,type ReactNode} from 'react';
+import Fuse from 'fuse.js';
+import {Icon} from './icons';
+import {amountOf,balanceOf,modeNames,money,paise,quantity,scale,showQty,type Customer,type Line,type Mode,type Product,type Repair,type Store} from './model';
+import {Card,Modal} from './panels';
+
+export type Draft = {lines:Line[];mode:Mode;customerId:string;discount:number;roundOff:number;allowShort:boolean};
+export const emptyDraft:Draft = {lines:[],mode:'cash',customerId:'',discount:0,roundOff:0,allowShort:false};
+export const cartTotal = (draft:Draft,store:Store) => draft.lines.reduce((sum,line)=>{
+  const product = store.products.find(entry=>entry.sku===line.sku);
+  return sum+amountOf(line.price??product?.sellPaise??0,line.quantityBase,product?.unit??'pcs');
+},0)-draft.discount+draft.roundOff;
+export function addLine(lines:Line[],line:Line) {
+  if(lines.some(entry=>entry.sku===line.sku)) return lines.map(entry=>entry.sku===line.sku ? {...entry,quantityBase:entry.quantityBase+line.quantityBase} : entry);
+  return [...lines,line];
+}
+
+export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,canReview,openQr,toast}:{draft:Draft;store:Store;onChange:(value:Draft)=>void;
+  onReview:()=>void;issues:Repair[];repair:(issue:Repair,product?:Product)=>void;onRead:()=>void;canReview:boolean;openQr:()=>void;toast?:ReactNode}) {
+  const [search,setSearch] = useState('');
+  const [paid,setPaid] = useState('');
+  const [custom,setCustom] = useState(false);
+  useEffect(()=>{if (!draft.lines.length) setPaid('');},[draft.lines.length]);
+  const products = useMemo(()=>store.products.filter(product=>product.active),[store.products]);
+  const fuse = useMemo(()=>new Fuse(products,{keys:['name','sku','aliases','barcode'],threshold:.32}),[products]);
+  const matches = search.trim() ? fuse.search(search,{limit:6}).map(result=>result.item) : [];
+  const customer = store.customers?.find(entry=>entry.id===draft.customerId);
+  const total = cartTotal(draft,store);
+  const exceeds = !!customer && draft.mode==='udhaar' && customer.creditLimitPaise!==undefined && balanceOf(store,customer)+total>customer.creditLimitPaise;
+  const short = draft.lines.some(line=> (products.find(p=>p.sku===line.sku)?.stockBase ?? Infinity) < line.quantityBase);
+  const cashShort = draft.mode==='cash' && paid!=='' && paise(paid)<total;
+  const update = (next:Partial<Draft>)=>onChange({...draft,...next,allowShort:next.allowShort??false});
+  const modify = (line:Line,fields:Partial<Line>)=>update({lines:draft.lines.map(entry=>entry.sku===line.sku ? {...line,...fields} : entry)});
+  const add = (product:Product) => {
+    update({lines:addLine(draft.lines,{sku:product.sku,quantityBase:scale(product.unit)})});
+    setSearch('');
+  };
+  return <Card title="Current bill" actions={<span className="pill">{draft.lines.length} {draft.lines.length===1?'line':'lines'}</span>}>
+    {toast}
+    <div className="field-grid">
+      <label>Find product<input placeholder="Name, alias, SKU or barcode" value={search} onChange={event=>setSearch(event.target.value)}
+        onKeyDown={event=>{if(event.key==='Enter' && matches.length===1){event.preventDefault();add(matches[0]);}}}/></label>
+      <label>Customer<select value={draft.customerId} onChange={event=>update({customerId:event.target.value})}>
+        <option value="">Walk-in</option>{(store.customers??[]).map(entry=><option value={entry.id} key={entry.id}>{entry.name}{entry.phone ? ' · '+entry.phone : ''}</option>)}
+      </select></label>
+    </div>
+    {customer && <CustomerBalance store={store} customer={customer}/>}
+    {!!search && <div className="search-results">{matches.map(product=><button key={product.sku} onClick={()=>add(product)}>{product.name} · {money(product.sellPaise)} / {product.unit}</button>)}{!matches.length && <small>No matches.</small>}</div>}
+    {!!issues.length && <div className="notice warning"><strong>Check these items before confirming</strong>{issues.map((issue,index)=><div className="repair" key={index}>
+      <p>{issue.message}</p><div className="actions">{issue.choices.map(product=><button key={product.sku} onClick={()=>repair(issue,product)}>{product.name}</button>)}
+        {issue.name && <button onClick={()=>repair(issue)}>Add as new product</button>}</div>
+    </div>)}</div>}
+    {!draft.lines.length && <div className="bill-empty"><Icon name="bill" size={30}/><strong>No items yet</strong><p>Speak an order or find a product to start a bill.</p></div>}
+    <div className="draft-lines">{draft.lines.map(line=>{
+      const product = products.find(entry=>entry.sku===line.sku);
+      const name = product?.name??line.name??line.sku;
+      const unit = product?.unit??'pcs';
+      const value = line.price??product?.sellPaise??0;
+      return <div className="draft-line" key={line.sku}>
+        <div className="card-title"><div><strong>{name}</strong>{product && <small className={product.stockBase<line.quantityBase?'negative':''}>{showQty(product.stockBase,unit)} in stock</small>}</div>
+          <strong>{money(amountOf(value,line.quantityBase,unit))}</strong></div>
+        <div className="line-edit"><div className="number-step"><button aria-label={'Decrease '+name} onClick={()=>modify(line,{quantityBase:Math.max(unit==='pcs'?1:50,line.quantityBase-(unit==='pcs'?1:250))})}>−</button>
+          <input type="number" aria-label={name+' quantity in '+unit} min={1/scale(unit)} step={1/scale(unit)} value={quantity(line.quantityBase,unit)} onChange={event=>modify(line,{quantityBase:Math.round(Number(event.target.value)*scale(unit))})}/>
+          <button aria-label={'Increase '+name} onClick={()=>modify(line,{quantityBase:line.quantityBase+(unit==='pcs'?1:250)})}>+</button></div>
+          <small>{unit}</small><label className="price-input"><span>Price (₹)</span><input aria-label={name+' unit price'} type="number" min=".01" step=".01" value={value/100} onChange={event=>modify(line,{price:paise(event.target.value)})}/></label>
+          <button aria-label={'Remove '+name} className="quiet" onClick={()=>update({lines:draft.lines.filter(entry=>entry.sku!==line.sku)})}>×</button></div>
+        {product && line.price!==undefined && line.price!==product.sellPaise && <small>List price {money(product.sellPaise)} / {unit}</small>}
+        {unit!=='pcs' && <div className="actions chips">{[[250,'¼'],[500,'½'],[1000,'1']].map(([base,label])=><button key={base} onClick={()=>modify(line,{quantityBase:Number(base)})}>{label} {unit}</button>)}</div>}
+      </div>;
+    })}</div>
+    <button className="quiet add-custom" onClick={()=>setCustom(true)}><Icon name="plus" size={16}/> Custom item</button>
+    {custom && <Modal title="Add custom item" onClose={()=>setCustom(false)}><form onSubmit={event=>{
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      update({lines:[...draft.lines,{sku:'CUSTOM-'+Date.now(),quantityBase:1,name:String(data.get('name')).trim(),price:paise(data.get('price'))}]});
+      setCustom(false);
+    }}><label>Item name<input name="name" defaultValue="Other item" maxLength={100} required/></label>
+      <label>Price (₹)<input name="price" type="number" min=".01" step=".01" required/></label><button className="primary">Add to draft</button></form></Modal>}
+    {!!draft.lines.length && <>
+      <div className="field-grid"><label>Discount (₹)<input type="number" min="0" step=".01" value={draft.discount/100} onChange={event=>update({discount:paise(event.target.value)})}/></label>
+        <label>Round-off (₹)<input type="number" step=".01" value={draft.roundOff/100} onChange={event=>update({roundOff:paise(event.target.value)})}/></label></div>
+      <div className="actions payment" aria-label="Payment method">{(['cash','upi','udhaar'] as const).map(mode=><button key={mode} aria-pressed={draft.mode===mode} onClick={()=>update({mode})}>{modeNames[mode]}</button>)}</div>
+      {draft.mode==='cash' && <div className="cash-change"><label>Cash received (₹)<input type="number" min="0" step=".01" value={paid} onChange={event=>setPaid(event.target.value)}/></label>
+        {paid!=='' && <span>{cashShort?'Cash is short':'Change '+money(paise(paid)-total)}</span>}</div>}
+      {draft.mode==='upi' && <button onClick={openQr}><Icon name="qr"/> Show exact-amount QR</button>}
+      {draft.mode==='udhaar' && !customer && <p className="notice warning">Choose a saved customer for Udhaar.</p>}
+      {exceeds && <p className="notice warning">This bill would exceed the customer’s credit limit.</p>}
+      {short && <label className="notice warning inline"><input type="checkbox" checked={draft.allowShort} onChange={event=>update({allowShort:event.target.checked})}/>Stock is short. Sell anyway.</label>}
+      <div className="bill-total"><span>Total</span><strong>{money(total)}</strong></div>
+      <div className="actions"><button onClick={onRead}>Read bill aloud</button><button className="primary" disabled={!canReview||cashShort||exceeds} onClick={onReview}>Review and confirm <Icon name="arrow" size={16}/></button></div>
+    </>}
+  </Card>;
+}
+
+function CustomerBalance({store,customer}:{store:Store;customer:Customer}) {
+  return <p className="customer-note">Udhaar balance <strong>{money(balanceOf(store,customer))}</strong>
+    {customer.creditLimitPaise!==undefined && <> · Credit limit <strong>{money(customer.creditLimitPaise)}</strong></>}</p>;
+}

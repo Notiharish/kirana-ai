@@ -1,0 +1,51 @@
+.settings-side {
+  display: grid;
+  gap: 14px;
+}
+
+.settings-actions {
+  margin-top: 10px;
+}
+
+.settings-facts {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+
+.settings-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.settings-facts dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.settings-danger {
+  border-color: #efc6c6;
+}
+
+.settings-danger summary {
+  font-weight: 750;
+  color: var(--danger);
+  cursor: pointer;
+}
+
+.settings-danger p {
+  margin-top: 8px;
+}
+
+#store-logo-preview,
+.receipt-logo {
+  max-width: 140px;
+  max-height: 65px;
+  object-fit: contain;
+}
+
+.receipt-profile-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

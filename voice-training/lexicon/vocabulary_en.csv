@@ -1,0 +1,205 @@
+﻿product_id,canonical_name,alias,sale_unit
+LEX-0001,Rice,Rice,kg
+LEX-0001,Rice,raw rice,kg
+LEX-0002,Sona masoori rice,Sona masoori rice,kg
+LEX-0003,Basmati rice,Basmati rice,kg
+LEX-0004,Brown rice,Brown rice,kg
+LEX-0005,Idli rice,Idli rice,kg
+LEX-0006,Wheat,Wheat,kg
+LEX-0007,Wheat flour,Wheat flour,kg
+LEX-0007,Wheat flour,atta,kg
+LEX-0008,Maida,Maida,kg
+LEX-0008,Maida,refined flour,kg
+LEX-0009,Semolina,Semolina,kg
+LEX-0009,Semolina,sooji,kg
+LEX-0009,Semolina,rava,kg
+LEX-0010,Idli rava,Idli rava,kg
+LEX-0011,Rice flour,Rice flour,kg
+LEX-0012,Gram flour,Gram flour,kg
+LEX-0012,Gram flour,besan,kg
+LEX-0013,Ragi flour,Ragi flour,kg
+LEX-0014,Ragi,Ragi,kg
+LEX-0014,Ragi,finger millet,kg
+LEX-0015,Jowar,Jowar,kg
+LEX-0015,Jowar,sorghum,kg
+LEX-0016,Bajra,Bajra,kg
+LEX-0016,Bajra,pearl millet,kg
+LEX-0017,Flattened rice,Flattened rice,kg
+LEX-0017,Flattened rice,poha,kg
+LEX-0018,Puffed rice,Puffed rice,kg
+LEX-0019,Vermicelli,Vermicelli,kg
+LEX-0019,Vermicelli,seviyan,kg
+LEX-0020,Oats,Oats,kg
+LEX-0021,Toor dal,Toor dal,kg
+LEX-0021,Toor dal,arhar dal,kg
+LEX-0021,Toor dal,pigeon pea dal,kg
+LEX-0022,Moong dal,Moong dal,kg
+LEX-0022,Moong dal,split green gram,kg
+LEX-0023,Whole green gram,Whole green gram,kg
+LEX-0023,Whole green gram,whole moong,kg
+LEX-0024,Urad dal,Urad dal,kg
+LEX-0024,Urad dal,split black gram,kg
+LEX-0025,Whole black gram,Whole black gram,kg
+LEX-0026,Chana dal,Chana dal,kg
+LEX-0026,Chana dal,raw split bengal gram,kg
+LEX-0027,Roasted chana dal,Roasted chana dal,kg
+LEX-0027,Roasted chana dal,fried gram,kg
+LEX-0027,Roasted chana dal,dalia gram,kg
+LEX-0028,Roasted whole chana,Roasted whole chana,kg
+LEX-0029,Masoor dal,Masoor dal,kg
+LEX-0029,Masoor dal,red lentils,kg
+LEX-0030,Kabuli chana,Kabuli chana,kg
+LEX-0030,Kabuli chana,white chickpeas,kg
+LEX-0031,Black chickpeas,Black chickpeas,kg
+LEX-0031,Black chickpeas,kala chana,kg
+LEX-0032,Rajma,Rajma,kg
+LEX-0032,Rajma,kidney beans,kg
+LEX-0033,Horse gram,Horse gram,kg
+LEX-0034,Cowpeas,Cowpeas,kg
+LEX-0034,Cowpeas,lobia,kg
+LEX-0035,Dried green peas,Dried green peas,kg
+LEX-0036,Soya chunks,Soya chunks,kg
+LEX-0037,Sunflower oil,Sunflower oil,L
+LEX-0038,Groundnut oil,Groundnut oil,L
+LEX-0038,Groundnut oil,peanut oil,L
+LEX-0039,Sesame oil,Sesame oil,L
+LEX-0039,Sesame oil,gingelly oil,L
+LEX-0040,Mustard oil,Mustard oil,L
+LEX-0041,Coconut cooking oil,Coconut cooking oil,L
+LEX-0042,Rice bran oil,Rice bran oil,L
+LEX-0043,Ghee,Ghee,kg
+LEX-0044,Vanaspati,Vanaspati,kg
+LEX-0045,Sugar,Sugar,kg
+LEX-0046,Jaggery,Jaggery,kg
+LEX-0046,Jaggery,gur,kg
+LEX-0047,Salt,Salt,kg
+LEX-0048,Rock salt,Rock salt,kg
+LEX-0049,Tamarind,Tamarind,kg
+LEX-0050,Groundnuts,Groundnuts,kg
+LEX-0050,Groundnuts,peanuts,kg
+LEX-0051,Dried coconut,Dried coconut,kg
+LEX-0052,Sago,Sago,kg
+LEX-0052,Sago,sabudana,kg
+LEX-0053,Corn flour,Corn flour,kg
+LEX-0054,Cumin seeds,Cumin seeds,kg
+LEX-0054,Cumin seeds,jeera,kg
+LEX-0055,Mustard seeds,Mustard seeds,kg
+LEX-0056,Coriander seeds,Coriander seeds,kg
+LEX-0057,Fenugreek seeds,Fenugreek seeds,kg
+LEX-0058,Fennel seeds,Fennel seeds,kg
+LEX-0058,Fennel seeds,saunf,kg
+LEX-0059,Carom seeds,Carom seeds,kg
+LEX-0059,Carom seeds,ajwain,kg
+LEX-0060,Black pepper,Black pepper,kg
+LEX-0061,Dried red chillies,Dried red chillies,kg
+LEX-0062,Cloves,Cloves,kg
+LEX-0063,Cinnamon,Cinnamon,kg
+LEX-0064,Green cardamom,Green cardamom,kg
+LEX-0065,Black cardamom,Black cardamom,kg
+LEX-0066,Bay leaf,Bay leaf,kg
+LEX-0067,Sesame seeds,Sesame seeds,kg
+LEX-0068,Poppy seeds,Poppy seeds,kg
+LEX-0069,Turmeric powder 100g,Turmeric powder 100g,pcs
+LEX-0070,Chilli powder 100g,Chilli powder 100g,pcs
+LEX-0071,Coriander powder packet,Coriander powder packet,pcs
+LEX-0072,Garam masala packet,Garam masala packet,pcs
+LEX-0073,Sambar powder packet,Sambar powder packet,pcs
+LEX-0074,Rasam powder packet,Rasam powder packet,pcs
+LEX-0075,Asafoetida packet,Asafoetida packet,pcs
+LEX-0075,Asafoetida packet,hing packet,pcs
+LEX-0076,Biryani masala packet,Biryani masala packet,pcs
+LEX-0077,Chaat masala packet,Chaat masala packet,pcs
+LEX-0078,Cashews,Cashews,kg
+LEX-0079,Almonds,Almonds,kg
+LEX-0080,Raisins,Raisins,kg
+LEX-0081,Dates,Dates,kg
+LEX-0082,Pistachios,Pistachios,kg
+LEX-0083,Walnuts,Walnuts,kg
+LEX-0084,Milk,Milk,L
+LEX-0085,Curd,Curd,kg
+LEX-0085,Curd,yogurt,kg
+LEX-0086,Buttermilk,Buttermilk,L
+LEX-0087,Paneer,Paneer,kg
+LEX-0088,Butter packet,Butter packet,pcs
+LEX-0089,Cheese packet,Cheese packet,pcs
+LEX-0090,Egg,Egg,pcs
+LEX-0090,Egg,eggs,pcs
+LEX-0091,Bread loaf,Bread loaf,pcs
+LEX-0092,Rusk packet,Rusk packet,pcs
+LEX-0093,Bun,Bun,pcs
+LEX-0093,Bun,buns,pcs
+LEX-0094,Parle-G,Parle-G,pcs
+LEX-0095,Maggi 70g,Maggi 70g,pcs
+LEX-0096,Marie biscuits 100g,Marie biscuits 100g,pcs
+LEX-0097,Good Day biscuit packet,Good Day biscuit packet,pcs
+LEX-0098,Oreo biscuit packet,Oreo biscuit packet,pcs
+LEX-0099,Potato chips packet,Potato chips packet,pcs
+LEX-0100,Mixture packet,Mixture packet,pcs
+LEX-0101,Kurkure packet,Kurkure packet,pcs
+LEX-0102,Papad packet,Papad packet,pcs
+LEX-0103,Chocolate bar,Chocolate bar,pcs
+LEX-0104,Instant pasta packet,Instant pasta packet,pcs
+LEX-0105,Tea powder 250g,Tea powder 250g,pcs
+LEX-0106,Coffee powder 100g,Coffee powder 100g,pcs
+LEX-0107,Water bottle,Water bottle,pcs
+LEX-0108,Soft drink bottle,Soft drink bottle,pcs
+LEX-0109,Mango drink bottle,Mango drink bottle,pcs
+LEX-0110,Glucose powder packet,Glucose powder packet,pcs
+LEX-0111,Tomato ketchup bottle,Tomato ketchup bottle,pcs
+LEX-0112,Mixed pickle jar,Mixed pickle jar,pcs
+LEX-0113,Mango pickle jar,Mango pickle jar,pcs
+LEX-0114,Honey bottle,Honey bottle,pcs
+LEX-0115,Jam jar,Jam jar,pcs
+LEX-0116,Baking soda packet,Baking soda packet,pcs
+LEX-0117,Baking powder packet,Baking powder packet,pcs
+LEX-0118,Bath soap 100g,Bath soap 100g,pcs
+LEX-0118,Bath soap 100g,bath soap,pcs
+LEX-0118,Bath soap 100g,soap,pcs
+LEX-0118,Bath soap 100g,soaps,pcs
+LEX-0119,Shampoo sachet,Shampoo sachet,pcs
+LEX-0119,Shampoo sachet,shampoo sachets,pcs
+LEX-0120,Shampoo bottle,Shampoo bottle,pcs
+LEX-0120,Shampoo bottle,shampoo bottles,pcs
+LEX-0121,Toothpaste 100g,Toothpaste 100g,pcs
+LEX-0122,Toothbrush,Toothbrush,pcs
+LEX-0122,Toothbrush,toothbrushes,pcs
+LEX-0123,Hair oil bottle,Hair oil bottle,pcs
+LEX-0124,Coconut hair oil bottle,Coconut hair oil bottle,pcs
+LEX-0125,Face wash tube,Face wash tube,pcs
+LEX-0126,Talcum powder,Talcum powder,pcs
+LEX-0127,Sanitary pads packet,Sanitary pads packet,pcs
+LEX-0128,Diaper packet,Diaper packet,pcs
+LEX-0129,Shaving cream tube,Shaving cream tube,pcs
+LEX-0130,Razor,Razor,pcs
+LEX-0131,Handwash bottle,Handwash bottle,pcs
+LEX-0132,Detergent 1kg packet,Detergent 1kg packet,pcs
+LEX-0133,Laundry soap bar,Laundry soap bar,pcs
+LEX-0134,Dishwash bar,Dishwash bar,pcs
+LEX-0135,Dishwash liquid bottle,Dishwash liquid bottle,pcs
+LEX-0136,Floor cleaner bottle,Floor cleaner bottle,pcs
+LEX-0137,Toilet cleaner bottle,Toilet cleaner bottle,pcs
+LEX-0138,Scrub pad,Scrub pad,pcs
+LEX-0139,Broom,Broom,pcs
+LEX-0140,Garbage bag roll,Garbage bag roll,pcs
+LEX-0141,Matchbox,Matchbox,pcs
+LEX-0141,Matchbox,matchboxes,pcs
+LEX-0142,Candles packet,Candles packet,pcs
+LEX-0143,Incense sticks packet,Incense sticks packet,pcs
+LEX-0144,Camphor packet,Camphor packet,pcs
+LEX-0145,Cotton wicks packet,Cotton wicks packet,pcs
+LEX-0146,Mosquito coil packet,Mosquito coil packet,pcs
+LEX-0147,Mosquito repellent refill,Mosquito repellent refill,pcs
+LEX-0148,Tissue paper packet,Tissue paper packet,pcs
+LEX-0149,Aluminium foil roll,Aluminium foil roll,pcs
+LEX-0150,Battery,Battery,pcs
+LEX-0150,Battery,AA battery,pcs
+LEX-0151,Onions,Onions,kg
+LEX-0152,Potatoes,Potatoes,kg
+LEX-0153,Tomatoes,Tomatoes,kg
+LEX-0154,Garlic,Garlic,kg
+LEX-0155,Ginger,Ginger,kg
+LEX-0156,Green chillies,Green chillies,kg
+LEX-0157,Lemons,Lemons,kg
+LEX-0158,Fresh coconut,Fresh coconut,pcs
+LEX-0159,Banana,Banana,pcs
+LEX-0159,Banana,bananas,pcs

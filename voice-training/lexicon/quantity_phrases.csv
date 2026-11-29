@@ -1,0 +1,102 @@
+﻿language,spoken_phrase,sale_unit,quantity_base,base_unit
+en,quarter kilo,kg,250,g
+en,half a kilo,kg,500,g
+en,three quarters of a kilo,kg,750,g
+en,one kilo,kg,1000,g
+en,one and a half kilos,kg,1500,g
+en,two kilos,kg,2000,g
+en,100 grams,kg,100,g
+en,250 grams,kg,250,g
+en,500 g,kg,500,g
+en,3 kg,kg,3000,g
+en,250 ml,L,250,ml
+en,half a litre,L,500,ml
+en,one litre,L,1000,ml
+en,one and a half litres,L,1500,ml
+en,two litres,L,2000,ml
+en,750 ml,L,750,ml
+en,one,pcs,1,pcs
+en,two,pcs,2,pcs
+en,three,pcs,3,pcs
+en,four,pcs,4,pcs
+en,six,pcs,6,pcs
+en,a dozen,pcs,12,pcs
+en,2 pieces,pcs,2,pcs
+en,5,pcs,5,pcs
+te,పావు కిలో,kg,250,g
+te,పావుకిలో,kg,250,g
+te,కాలు కిలో,kg,250,g
+te,అర కిలో,kg,500,g
+te,అరకిలో,kg,500,g
+te,ముప్పావు కిలో,kg,750,g
+te,ఒక కిలో,kg,1000,g
+te,కిలోన్నర,kg,1500,g
+te,రెండు కిలోలు,kg,2000,g
+te,వంద గ్రాములు,kg,100,g
+te,250 గ్రాములు,kg,250,g
+te,౫౦౦ గ్రాములు,kg,500,g
+te,పావు లీటరు,L,250,ml
+te,అర లీటరు,L,500,ml
+te,ఒక లీటరు,L,1000,ml
+te,లీటరున్నర,L,1500,ml
+te,రెండు లీటర్లు,L,2000,ml
+te,500 ఎంఎల్,L,500,ml
+te,ఒక,pcs,1,pcs
+te,రెండు,pcs,2,pcs
+te,మూడు,pcs,3,pcs
+te,నాలుగు,pcs,4,pcs
+te,ఐదు,pcs,5,pcs
+te,ఆరు,pcs,6,pcs
+te,డజను,pcs,12,pcs
+te,౨,pcs,2,pcs
+hi,पाव किलो,kg,250,g
+hi,चौथाई किलो,kg,250,g
+hi,आधा किलो,kg,500,g
+hi,पौना किलो,kg,750,g
+hi,एक किलो,kg,1000,g
+hi,सवा किलो,kg,1250,g
+hi,डेढ़ किलो,kg,1500,g
+hi,दो किलो,kg,2000,g
+hi,ढाई किलो,kg,2500,g
+hi,सौ ग्राम,kg,100,g
+hi,२५० ग्राम,kg,250,g
+hi,500 ग्राम,kg,500,g
+hi,पाव लीटर,L,250,ml
+hi,आधा लीटर,L,500,ml
+hi,एक लीटर,L,1000,ml
+hi,डेढ़ लीटर,L,1500,ml
+hi,दो लीटर,L,2000,ml
+hi,500 मिलीलीटर,L,500,ml
+hi,एक,pcs,1,pcs
+hi,दो,pcs,2,pcs
+hi,तीन,pcs,3,pcs
+hi,चार,pcs,4,pcs
+hi,पाँच,pcs,5,pcs
+hi,छह,pcs,6,pcs
+hi,एक दर्जन,pcs,12,pcs
+hi,२,pcs,2,pcs
+kn,ಕಾಲು ಕಿಲೋ,kg,250,g
+kn,ಕಾಲು ಕೆಜಿ,kg,250,g
+kn,ಅರ್ಧ ಕಿಲೋ,kg,500,g
+kn,ಅರ್ಧ ಕೆಜಿ,kg,500,g
+kn,ಮುಕ್ಕಾಲು ಕಿಲೋ,kg,750,g
+kn,ಒಂದು ಕಿಲೋ,kg,1000,g
+kn,ಒಂದೂವರೆ ಕಿಲೋ,kg,1500,g
+kn,ಎರಡು ಕಿಲೋ,kg,2000,g
+kn,ನೂರು ಗ್ರಾಂ,kg,100,g
+kn,೨೫೦ ಗ್ರಾಂ,kg,250,g
+kn,500 ಗ್ರಾಂ,kg,500,g
+kn,ಕಾಲು ಲೀಟರ್,L,250,ml
+kn,ಅರ್ಧ ಲೀಟರ್,L,500,ml
+kn,ಒಂದು ಲೀಟರ್,L,1000,ml
+kn,ಒಂದೂವರೆ ಲೀಟರ್,L,1500,ml
+kn,ಎರಡು ಲೀಟರ್,L,2000,ml
+kn,500 ಎಂಎಲ್,L,500,ml
+kn,ಒಂದು,pcs,1,pcs
+kn,ಎರಡು,pcs,2,pcs
+kn,ಮೂರು,pcs,3,pcs
+kn,ನಾಲ್ಕು,pcs,4,pcs
+kn,ಐದು,pcs,5,pcs
+kn,ಆರು,pcs,6,pcs
+kn,ಒಂದು ಡಜನ್,pcs,12,pcs
+kn,೨,pcs,2,pcs

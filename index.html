@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light"><title>Kirana AI · Store assistant</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#104537">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="styles.css?v=panels">
+<link rel="stylesheet" href="panels/login.css?v=panels">
+<link rel="stylesheet" href="panels/home.css?v=panels">
+<link rel="stylesheet" href="panels/billing.css?v=panels">
+<link rel="stylesheet" href="panels/inventory.css?v=panels">
+<link rel="stylesheet" href="panels/reports.css?v=history-pagination">
+<link rel="stylesheet" href="panels/settings.css?v=panels">
+<link rel="stylesheet" href="panels/customers.css?v=panels">
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z"/></symbol><symbol id="i-bill" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-4 2-4-2-3 2zM8 8h8m-8 4h8m-8 4h4"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4m-9 4v10m-4-16 9 4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9V4"/></symbol><symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="8"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol></svg>
+<main id="login-screen" class="login-screen" hidden>
+  <div class="card login-card">
+    <div class="logo" aria-hidden="true">K.</div>
+    <h1>Sign in to Kirana AI</h1>
+    <p id="login-help">Enter your store phone number and PIN.</p>
+    <form id="login-form" class="stack">
+      <div class="field">
+        <label for="login-phone">Phone number</label>
+        <div class="login-phone-control">
+          <div class="login-phone-prefix">
+            <span id="login-dial-code" aria-hidden="true">+91</span>
+            <select name="country" aria-label="Country or region">
+              <option value="IN">India (+91)</option>
+              <option value="">Other (enter country code)</option>
+            </select>
+          </div>
+          <input id="login-phone" name="phone" type="tel" maxlength="32" autocomplete="username" aria-describedby="phone-help" required>
+        </div>
+        <small id="phone-help">Enter your 10-digit mobile number.</small>
+      </div>
+      <label class="field"><span>PIN</span><input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,6}" minlength="4" maxlength="6" autocomplete="current-password" required></label>
+      <p id="login-error" class="notice error" role="alert" hidden></p>
+      <a id="open-app-server" class="btn full" href="http://127.0.0.1:4173/" hidden>Open Kirana AI on port 4173</a>
+      <button class="btn primary full" type="submit">Sign in</button>
+    </form>
+    <button class="btn full install-app" data-install-app type="button" hidden>Install app</button>
+  </div>
+</main>
+<div class="app" id="workspace" hidden><aside><div class="brand"><div class="logo">K.</div><div><strong>Kirana AI</strong><small>Store assistant · V1</small></div></div><nav class="nav" aria-label="Main navigation"><button data-page="dashboard" class="active"><svg class="icon"><use href="#i-home"/></svg>Home</button><button data-page="billing"><svg class="icon"><use href="#i-bill"/></svg>Billing</button><button data-page="inventory"><svg class="icon"><use href="#i-box"/></svg>Inventory</button><button data-page="reports"><svg class="icon"><use href="#i-chart"/></svg>Reports</button><button data-page="settings"><svg class="icon"><use href="#i-settings"/></svg>Settings</button></nav><div class="side-foot"><strong>V1.0 · Local prototype</strong>Single-device demo. Back up regularly.</div></aside>
+<main class="main"><header class="topbar"><div class="eyebrow">Retail workspace / <span id="top-page">Home</span></div><div class="mobile-brand"><span class="logo" style="width:29px;height:29px;font-size:15px;border-radius:8px">K.</span>Kirana AI</div><div class="status"><span class="dot" id="storage-dot"></span><span id="storage-status">Connecting to SQLite</span></div><button class="btn compact install-app" data-install-app type="button" hidden>Install app</button><button id="staff-sign-out" class="btn compact" type="button">Sign out</button></header><div id="global-error" class="notice error" role="alert" hidden style="margin-bottom:15px"></div>
+<!-- panel:home -->
+<!-- panel:billing -->
+<!-- panel:inventory -->
+<!-- panel:reports -->
+<!-- panel:settings -->
+</main></div>
+<dialog id="install-app-help" class="dialog">
+  <div class="dialog-inner stack">
+    <h2>Install Kirana AI</h2>
+    <p>In Safari, tap Share, choose Add to Home Screen, and turn on Open as Web App.</p>
+    <form method="dialog"><button class="btn primary">Done</button></form>
+  </div>
+</dialog>
+<!-- panel:settings-dialogs -->
+<!-- panel:inventory-dialogs -->
+<!-- panel:home-dialogs -->
+<!-- panel:customers-dialogs -->
+<!-- panel:billing-dialogs -->
+<!-- panel:purchases-dialogs -->
+<div class="receipt-print" id="receipt-print"></div><div id="report-print"></div><div id="toast" class="toast" role="status" hidden></div>
+<script src="phone-number.js?v=panels"></script>
+<script src="gst-model.js?v=operations"></script>
+<script src="purchase-model.js?v=operations"></script>
+<script src="store-model.js?v=panels"></script>
+<script src="panels/home.js?v=panels"></script>
+<script src="panels/voice-vocabulary.js"></script>
+<script src="panels/order-parser.js?v=product-editor"></script>
+<script src="panels/gst.js?v=operations"></script>
+<script src="panels/billing.js?v=panels"></script>
+<script src="panels/billing-drafts.js?v=panels"></script>
+<script src="panels/billing-checkout.js?v=panels"></script>
+<script src="panels/purchases.js?v=operations"></script>
+<script src="panels/inventory.js?v=panels"></script>
+<script src="panels/customers.js?v=panels"></script>
+<script src="panels/reports.js?v=history-pagination"></script>
+<script src="panels/settings.js?v=panels"></script>
+<script src="panels/security.js?v=operations"></script>
+<script src="panels/login.js?v=panels"></script>
+<script src="app.js?v=mobile"></script>
+<script src="/install-app.js" defer></script></body></html>

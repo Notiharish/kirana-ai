@@ -1,0 +1,83 @@
+[
+  {
+    "aliases": [
+      "shampoo",
+      "shampoos",
+      "షాంపూ",
+      "షాంపూలు",
+      "शैम्पू",
+      "ಶಾಂಪೂ"
+    ],
+    "candidate_product_ids": [
+      "LEX-0119",
+      "LEX-0120"
+    ],
+    "policy": "clarify_if_multiple_active_variants"
+  },
+  {
+    "aliases": [
+      "oil",
+      "నూనె",
+      "तेल",
+      "ಎಣ್ಣೆ"
+    ],
+    "candidate_product_ids": [
+      "LEX-0037",
+      "LEX-0038",
+      "LEX-0039",
+      "LEX-0040",
+      "LEX-0041",
+      "LEX-0042"
+    ],
+    "policy": "clarify_if_multiple_active_variants"
+  },
+  {
+    "aliases": [
+      "dal",
+      "పప్పు",
+      "दाल",
+      "ಬೇಳೆ"
+    ],
+    "candidate_product_ids": [
+      "LEX-0021",
+      "LEX-0022",
+      "LEX-0026",
+      "LEX-0024",
+      "LEX-0029",
+      "LEX-0027"
+    ],
+    "policy": "clarify_if_multiple_active_variants"
+  },
+  {
+    "aliases": [
+      "biscuit",
+      "biscuits",
+      "బిస్కెట్లు",
+      "बिस्कुट",
+      "ಬಿಸ್ಕತ್ತು"
+    ],
+    "candidate_product_ids": [
+      "LEX-0094",
+      "LEX-0096",
+      "LEX-0097",
+      "LEX-0098"
+    ],
+    "policy": "clarify_if_multiple_active_variants"
+  },
+  {
+    "aliases": [
+      "chana",
+      "చనా",
+      "चना",
+      "ಕಡಲೆ"
+    ],
+    "candidate_product_ids": [
+      "LEX-0026",
+      "LEX-0027",
+      "LEX-0030",
+      "LEX-0031",
+      "LEX-0028"
+    ],
+    "policy": "clarify_if_multiple_active_variants"
+  }
+]

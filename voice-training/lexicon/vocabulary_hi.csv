@@ -1,0 +1,182 @@
+﻿product_id,canonical_name,alias,sale_unit
+LEX-0001,Rice,चावल,kg
+LEX-0002,Sona masoori rice,सोना मसूरी चावल,kg
+LEX-0003,Basmati rice,बासमती चावल,kg
+LEX-0004,Brown rice,ब्राउन राइस,kg
+LEX-0005,Idli rice,इडली चावल,kg
+LEX-0006,Wheat,गेहूँ,kg
+LEX-0006,Wheat,गेहूं,kg
+LEX-0007,Wheat flour,आटा,kg
+LEX-0007,Wheat flour,गेहूँ का आटा,kg
+LEX-0008,Maida,मैदा,kg
+LEX-0009,Semolina,सूजी,kg
+LEX-0009,Semolina,रवा,kg
+LEX-0010,Idli rava,इडली रवा,kg
+LEX-0011,Rice flour,चावल का आटा,kg
+LEX-0012,Gram flour,बेसन,kg
+LEX-0013,Ragi flour,रागी का आटा,kg
+LEX-0014,Ragi,रागी,kg
+LEX-0015,Jowar,ज्वार,kg
+LEX-0016,Bajra,बाजरा,kg
+LEX-0017,Flattened rice,पोहा,kg
+LEX-0017,Flattened rice,चिवड़ा,kg
+LEX-0018,Puffed rice,मुरमुरा,kg
+LEX-0019,Vermicelli,सेवई,kg
+LEX-0019,Vermicelli,सेवइयां,kg
+LEX-0020,Oats,ओट्स,kg
+LEX-0021,Toor dal,तूर दाल,kg
+LEX-0021,Toor dal,अरहर दाल,kg
+LEX-0022,Moong dal,मूंग दाल,kg
+LEX-0022,Moong dal,मूँग दाल,kg
+LEX-0023,Whole green gram,साबुत मूंग,kg
+LEX-0024,Urad dal,उड़द दाल,kg
+LEX-0025,Whole black gram,साबुत उड़द,kg
+LEX-0026,Chana dal,चना दाल,kg
+LEX-0026,Chana dal,कच्ची चना दाल,kg
+LEX-0027,Roasted chana dal,भुनी चना दाल,kg
+LEX-0027,Roasted chana dal,भुना हुआ चना दाल,kg
+LEX-0028,Roasted whole chana,भुना चना,kg
+LEX-0029,Masoor dal,मसूर दाल,kg
+LEX-0030,Kabuli chana,काबुली चना,kg
+LEX-0030,Kabuli chana,छोले,kg
+LEX-0031,Black chickpeas,काला चना,kg
+LEX-0032,Rajma,राजमा,kg
+LEX-0033,Horse gram,कुलथी,kg
+LEX-0034,Cowpeas,लोबिया,kg
+LEX-0035,Dried green peas,सूखी हरी मटर,kg
+LEX-0036,Soya chunks,सोया चंक्स,kg
+LEX-0037,Sunflower oil,सूरजमुखी का तेल,L
+LEX-0037,Sunflower oil,सनफ्लावर ऑयल,L
+LEX-0038,Groundnut oil,मूंगफली का तेल,L
+LEX-0039,Sesame oil,तिल का तेल,L
+LEX-0040,Mustard oil,सरसों का तेल,L
+LEX-0041,Coconut cooking oil,खाने वाला नारियल तेल,L
+LEX-0042,Rice bran oil,राइस ब्रान ऑयल,L
+LEX-0043,Ghee,घी,kg
+LEX-0044,Vanaspati,वनस्पति घी,kg
+LEX-0045,Sugar,चीनी,kg
+LEX-0045,Sugar,शक्कर,kg
+LEX-0046,Jaggery,गुड़,kg
+LEX-0047,Salt,नमक,kg
+LEX-0048,Rock salt,सेंधा नमक,kg
+LEX-0049,Tamarind,इमली,kg
+LEX-0050,Groundnuts,मूंगफली,kg
+LEX-0051,Dried coconut,सूखा नारियल,kg
+LEX-0052,Sago,साबूदाना,kg
+LEX-0053,Corn flour,कॉर्न फ्लोर,kg
+LEX-0054,Cumin seeds,जीरा,kg
+LEX-0055,Mustard seeds,राई,kg
+LEX-0055,Mustard seeds,सरसों के दाने,kg
+LEX-0056,Coriander seeds,साबुत धनिया,kg
+LEX-0057,Fenugreek seeds,मेथी दाना,kg
+LEX-0058,Fennel seeds,सौंफ,kg
+LEX-0059,Carom seeds,अजवाइन,kg
+LEX-0060,Black pepper,काली मिर्च,kg
+LEX-0061,Dried red chillies,सूखी लाल मिर्च,kg
+LEX-0062,Cloves,लौंग,kg
+LEX-0063,Cinnamon,दालचीनी,kg
+LEX-0064,Green cardamom,हरी इलायची,kg
+LEX-0065,Black cardamom,बड़ी इलायची,kg
+LEX-0066,Bay leaf,तेज पत्ता,kg
+LEX-0067,Sesame seeds,तिल,kg
+LEX-0068,Poppy seeds,खसखस,kg
+LEX-0069,Turmeric powder 100g,हल्दी पाउडर सौ ग्राम पैकेट,pcs
+LEX-0069,Turmeric powder 100g,हल्दी पैकेट,pcs
+LEX-0070,Chilli powder 100g,लाल मिर्च पाउडर पैकेट,pcs
+LEX-0071,Coriander powder packet,धनिया पाउडर पैकेट,pcs
+LEX-0072,Garam masala packet,गरम मसाला पैकेट,pcs
+LEX-0073,Sambar powder packet,सांभर मसाला पैकेट,pcs
+LEX-0074,Rasam powder packet,रसम पाउडर पैकेट,pcs
+LEX-0075,Asafoetida packet,हींग पैकेट,pcs
+LEX-0076,Biryani masala packet,बिरयानी मसाला पैकेट,pcs
+LEX-0077,Chaat masala packet,चाट मसाला पैकेट,pcs
+LEX-0078,Cashews,काजू,kg
+LEX-0079,Almonds,बादाम,kg
+LEX-0080,Raisins,किशमिश,kg
+LEX-0081,Dates,खजूर,kg
+LEX-0082,Pistachios,पिस्ता,kg
+LEX-0083,Walnuts,अखरोट,kg
+LEX-0084,Milk,दूध,L
+LEX-0085,Curd,दही,kg
+LEX-0086,Buttermilk,छाछ,L
+LEX-0087,Paneer,पनीर,kg
+LEX-0088,Butter packet,मक्खन पैकेट,pcs
+LEX-0089,Cheese packet,चीज़ पैकेट,pcs
+LEX-0090,Egg,अंडा,pcs
+LEX-0090,Egg,अंडे,pcs
+LEX-0091,Bread loaf,ब्रेड,pcs
+LEX-0091,Bread loaf,ब्रेड पैकेट,pcs
+LEX-0092,Rusk packet,रस्क पैकेट,pcs
+LEX-0093,Bun,बन,pcs
+LEX-0094,Parle-G,पारले जी,pcs
+LEX-0094,Parle-G,पार्ले जी,pcs
+LEX-0095,Maggi 70g,मैगी पैकेट,pcs
+LEX-0096,Marie biscuits 100g,मारी बिस्कुट,pcs
+LEX-0097,Good Day biscuit packet,गुड डे बिस्कुट,pcs
+LEX-0098,Oreo biscuit packet,ओरियो बिस्कुट,pcs
+LEX-0099,Potato chips packet,आलू चिप्स पैकेट,pcs
+LEX-0100,Mixture packet,मिक्सचर पैकेट,pcs
+LEX-0101,Kurkure packet,कुरकुरे पैकेट,pcs
+LEX-0102,Papad packet,पापड़ पैकेट,pcs
+LEX-0103,Chocolate bar,चॉकलेट बार,pcs
+LEX-0104,Instant pasta packet,पास्ता पैकेट,pcs
+LEX-0105,Tea powder 250g,चाय पत्ती पैकेट,pcs
+LEX-0106,Coffee powder 100g,कॉफी पाउडर पैकेट,pcs
+LEX-0107,Water bottle,पानी की बोतल,pcs
+LEX-0108,Soft drink bottle,कोल्ड ड्रिंक बोतल,pcs
+LEX-0109,Mango drink bottle,आम जूस बोतल,pcs
+LEX-0110,Glucose powder packet,ग्लूकोज़ पाउडर पैकेट,pcs
+LEX-0111,Tomato ketchup bottle,टमाटर केचप बोतल,pcs
+LEX-0112,Mixed pickle jar,मिक्स अचार डिब्बा,pcs
+LEX-0113,Mango pickle jar,आम का अचार डिब्बा,pcs
+LEX-0114,Honey bottle,शहद की बोतल,pcs
+LEX-0115,Jam jar,जैम डिब्बा,pcs
+LEX-0116,Baking soda packet,खाने का सोडा पैकेट,pcs
+LEX-0117,Baking powder packet,बेकिंग पाउडर पैकेट,pcs
+LEX-0118,Bath soap 100g,नहाने का साबुन,pcs
+LEX-0118,Bath soap 100g,साबुन,pcs
+LEX-0119,Shampoo sachet,शैम्पू सैशे,pcs
+LEX-0119,Shampoo sachet,शैम्पू पाउच,pcs
+LEX-0120,Shampoo bottle,शैम्पू की बोतल,pcs
+LEX-0121,Toothpaste 100g,टूथपेस्ट,pcs
+LEX-0122,Toothbrush,टूथब्रश,pcs
+LEX-0123,Hair oil bottle,बालों का तेल बोतल,pcs
+LEX-0124,Coconut hair oil bottle,नारियल हेयर ऑयल बोतल,pcs
+LEX-0125,Face wash tube,फेस वॉश ट्यूब,pcs
+LEX-0126,Talcum powder,टैल्कम पाउडर,pcs
+LEX-0127,Sanitary pads packet,सैनिटरी पैड पैकेट,pcs
+LEX-0128,Diaper packet,डायपर पैकेट,pcs
+LEX-0129,Shaving cream tube,शेविंग क्रीम ट्यूब,pcs
+LEX-0130,Razor,रेज़र,pcs
+LEX-0131,Handwash bottle,हैंडवॉश बोतल,pcs
+LEX-0132,Detergent 1kg packet,कपड़े धोने का पाउडर पैकेट,pcs
+LEX-0132,Detergent 1kg packet,डिटर्जेंट पैकेट,pcs
+LEX-0133,Laundry soap bar,कपड़े धोने का साबुन,pcs
+LEX-0134,Dishwash bar,बर्तन धोने का साबुन,pcs
+LEX-0135,Dishwash liquid bottle,बर्तन धोने का लिक्विड,pcs
+LEX-0136,Floor cleaner bottle,फर्श साफ करने का लिक्विड,pcs
+LEX-0137,Toilet cleaner bottle,टॉयलेट क्लीनर बोतल,pcs
+LEX-0138,Scrub pad,स्क्रबर,pcs
+LEX-0139,Broom,झाड़ू,pcs
+LEX-0140,Garbage bag roll,कचरा बैग रोल,pcs
+LEX-0141,Matchbox,माचिस,pcs
+LEX-0142,Candles packet,मोमबत्ती पैकेट,pcs
+LEX-0143,Incense sticks packet,अगरबत्ती पैकेट,pcs
+LEX-0144,Camphor packet,कपूर पैकेट,pcs
+LEX-0145,Cotton wicks packet,रुई की बत्ती पैकेट,pcs
+LEX-0146,Mosquito coil packet,मच्छर कॉइल पैकेट,pcs
+LEX-0147,Mosquito repellent refill,मच्छर लिक्विड रिफिल,pcs
+LEX-0148,Tissue paper packet,टिश्यू पेपर पैकेट,pcs
+LEX-0149,Aluminium foil roll,एल्युमिनियम फॉयल रोल,pcs
+LEX-0150,Battery,बैटरी,pcs
+LEX-0150,Battery,एए बैटरी,pcs
+LEX-0151,Onions,प्याज,kg
+LEX-0152,Potatoes,आलू,kg
+LEX-0153,Tomatoes,टमाटर,kg
+LEX-0154,Garlic,लहसुन,kg
+LEX-0155,Ginger,अदरक,kg
+LEX-0156,Green chillies,हरी मिर्च,kg
+LEX-0157,Lemons,नींबू,kg
+LEX-0158,Fresh coconut,नारियल,pcs
+LEX-0159,Banana,केला,pcs
+LEX-0159,Banana,केले,pcs

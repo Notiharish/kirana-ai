@@ -1,0 +1,67 @@
+<dialog id="remind-dialog" class="dialog" aria-labelledby="remind-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="remind-title">Remind on WhatsApp</h2><button type="button" class="btn compact" data-close="remind-dialog">Close</button></div>
+    <form id="remind-form">
+      <div class="operation-fields">
+        <label class="field"><span>Customer’s WhatsApp number</span><input id="remind-phone" type="tel" maxlength="32" required></label>
+        <label class="field"><span>Message preview</span><textarea id="remind-text" readonly></textarea></label>
+      </div>
+      <p id="remind-error" class="notice error" role="alert" hidden></p>
+      <div class="actions"><button class="btn primary" type="submit">Open WhatsApp</button></div>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="customer-dialog" class="dialog" aria-labelledby="customer-title"><div class="dialog-inner">
+  <div class="card-head"><h2 id="customer-title">Customers</h2><button class="btn compact" type="button" data-close="customer-dialog">Close</button></div>
+  <div class="actions"><label class="field"><span>Search saved customers</span><input id="customer-search" type="search" placeholder="Name or phone"></label><button class="btn primary" id="new-customer" type="button">Add customer</button></div>
+  <div id="customer-results"></div>
+  <button class="link-btn" id="legacy-payments" type="button" hidden>Find an unlinked older bill</button>
+</div></dialog>
+
+<dialog id="customer-edit-dialog" class="dialog" aria-labelledby="customer-edit-title"><div class="dialog-inner">
+  <div class="card-head"><h2 id="customer-edit-title">Save customer</h2><button class="btn compact" type="button" data-close="customer-edit-dialog">Close</button></div>
+  <form id="customer-form" class="form-grid">
+    <label class="field"><span>Name</span><input id="customer-record-name" maxlength="80" required></label>
+    <label class="field"><span>WhatsApp phone</span><input id="customer-record-phone" type="tel" maxlength="32"></label>
+    <label class="field span2"><span>Address</span><textarea id="customer-record-address" maxlength="300" rows="2"></textarea></label>
+    <label class="field"><span>Opening khata balance (₹)</span><input id="customer-record-opening" type="number" min="0" step="0.01"></label>
+    <label class="field"><span>Credit limit (₹)</span><input id="customer-record-limit" type="number" min="0" step="0.01"><small>Leave blank for no limit.</small></label>
+    <label class="field span2"><span>Names used on older bills</span><input id="customer-record-aliases" placeholder="Ramesh, Ramesh K"><small>Separate names with commas. Used to match older bills without a saved customer.</small></label>
+    <p id="customer-record-error" class="notice error span2" role="alert" hidden></p>
+    <button class="btn primary" type="submit">Save customer</button>
+  </form>
+</div></dialog>
+
+<dialog id="account-payment-dialog" class="dialog" aria-labelledby="account-payment-title"><div class="dialog-inner">
+  <div class="card-head"><h2 id="account-payment-title">Payment received</h2><button class="btn compact" type="button" data-close="account-payment-dialog">Close</button></div>
+  <p id="account-payment-balance"></p>
+  <form id="account-payment-form" class="operation-fields">
+    <label class="field"><span>Amount received (₹)</span><input id="account-payment-amount" type="number" min="0.01" step="0.01" required></label>
+    <label class="field"><span>Mode</span><select id="account-payment-mode"><option value="cash">Cash</option><option value="upi">UPI</option></select></label>
+    <p id="account-payment-error" class="notice error" role="alert" hidden></p>
+    <button class="btn primary" type="submit">Apply to oldest balances</button>
+  </form>
+</div></dialog>
+
+<dialog id="customer-statement-dialog" class="dialog" aria-labelledby="customer-statement-title"><div class="dialog-inner">
+  <div class="card-head"><h2 id="customer-statement-title">Customer statement</h2><button class="btn compact" type="button" data-close="customer-statement-dialog">Close</button></div>
+  <p id="customer-statement-balance"></p><div class="table-wrap" id="customer-statement-table"></div>
+  <div class="actions"><button class="btn" id="customer-statement-download" type="button">Download CSV</button><button class="btn primary" id="customer-statement-share" type="button">Share on WhatsApp</button></div>
+</div></dialog>
+
+<dialog id="udhaar-dialog" class="dialog" aria-labelledby="udhaar-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="udhaar-title">Record Udhaar payment</h2><button class="btn compact" data-close="udhaar-dialog">Close</button></div>
+    <form id="udhaar-form">
+      <label class="field"><span>Udhaar bill</span><select id="udhaar-bill" required></select></label>
+      <p id="udhaar-balance" role="status"></p>
+      <div class="reverse-fields">
+        <label class="field"><span>Amount received (₹)</span><input id="udhaar-amount" type="number" min="0.01" step="0.01" required></label>
+        <label class="field"><span>Payment mode</span><select id="udhaar-method"><option value="cash">Cash</option><option value="upi">UPI</option></select></label>
+      </div>
+      <p id="udhaar-error" class="notice error" role="alert" hidden></p>
+      <div class="actions"><button class="btn" type="button" data-close="udhaar-dialog">Cancel</button><button class="btn primary" type="submit">Save payment</button></div>
+    </form>
+  </div>
+</dialog>
