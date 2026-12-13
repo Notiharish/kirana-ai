@@ -98,9 +98,10 @@ function debtors() {
 }
 
 function renderDebtors() {
+  const list = $('home-debtors');
+  const expanded = list.querySelector('details')?.open;
   const today = dayKey();
-  const top = debtors().slice(0,5);
-  $('home-debtors').innerHTML = top.length ? top.map(entry=>{
+  const rows = debtors().map(entry=>{
     const days = daysBetween(entry.oldestDue,today);
     const due = days > 0 ? `${days} day${days===1?'':'s'} overdue`
       : days === 0 ? 'Due today' : `Due in ${-days} day${days===-1?'':'s'}`;
@@ -112,7 +113,28 @@ function renderDebtors() {
         <button class="btn compact" type="button" data-debtor-payment="${esc(entry.key)}">Mark received</button>
       </div>
     </div>`;
-  }).join('') : '<div class="empty">No outstanding Udhaar.</div>';
+  });
+  list.innerHTML = rows.length ? rows.slice(0,5).join('') : '<div class="empty">No outstanding Udhaar.</div>';
+  $('sample-debtors').hidden = rows.length>0 || storeRole!=='owner';
+  if (rows.length>5) {
+    list.insertAdjacentHTML('beforeend',`<details ${expanded?'open':''}><summary>Show all ${rows.length} debtors</summary>${rows.slice(5).join('')}</details>`);
+  }
+}
+
+let sampleDebtorsLoaded = false;
+async function showSampleDebtors() {
+  if (!$('sample-debtors').open || sampleDebtorsLoaded) return;
+  sampleDebtorsLoaded = true;
+  const list = $('sample-debtors-list');
+  list.textContent = 'Loading sample debtors…';
+  try {
+    const {debtors} = await apiRequest('/api/counter/sample-debtors');
+    list.innerHTML = debtors.map(customer=>`<div class="operation-row"><strong>${esc(customer.name)}</strong>
+      <span class="mono">${esc(money(customer.balance))}</span></div>`).join('');
+  } catch (error) {
+    sampleDebtorsLoaded = false;
+    list.textContent = error.message;
+  }
 }
 
 function openReminder(key) {
@@ -188,6 +210,7 @@ async function saveUdhaarPayment(event) {
 }
 
 let customerPickerMode = 'manage';
+let reviewAfterCustomer = false;
 let editingCustomerId = null;
 let receivingCustomerId = null;
 let statementCustomerId = null;
@@ -196,24 +219,32 @@ function renderCustomerPicker() {
   const query = customerNameKey($('customer-search').value);
   const phoneQuery = compactPhone(query);
   const accounts = new Map(debtors().map(entry=>[entry.key,entry.totalPaise]));
+  const manage = storeRole==='owner' && !reviewAfterCustomer;
+  const showBalance = manage || (storeRole==='owner' && customerPickerMode==='billing' && $('payment-mode').value==='udhaar');
   const customers = (state.customers ?? []).filter(c=>
     (customerPickerMode!=='pay' || accounts.has(c.id)) &&
-    (!query || c.phone?.includes(phoneQuery) || [c.name,...(c.aliases ?? [])].some(value=>customerNameKey(value).includes(query))))
+    (!query || (/\d/.test(phoneQuery) && c.phone?.includes(phoneQuery)) || [c.name,...(c.aliases ?? [])].some(value=>customerNameKey(value).includes(query))))
     .sort((a,b)=>a.name.localeCompare(b.name));
   $('customer-results').innerHTML = customers.length ? customers.map(c=>`<div class="operation-row">
-    <div><strong>${esc(c.name)}</strong><small>${esc(c.phone ?? 'No phone saved')}${c.address?' · '+esc(c.address):''}</small></div>
-    <strong>${esc(money(accounts.get(c.id) ?? 0))} due</strong><div class="actions">
-      ${customerPickerMode==='billing'?`<button class="btn primary compact" type="button" data-choose-customer="${esc(c.id)}">Use in bill</button>`:''}
-      ${accounts.has(c.id)?`<button class="btn compact" type="button" data-pay-customer="${esc(c.id)}">Payment received</button>`:''}
-      <button class="btn compact" type="button" data-statement-customer="${esc(c.id)}">Statement</button>
-      <button class="btn compact" type="button" data-edit-customer="${esc(c.id)}">Edit</button></div></div>`).join('')
+    <div>${customerPickerMode==='billing'
+      ? `<button class="btn compact" type="button" data-choose-customer="${esc(c.id)}">${esc(c.name)}</button>`
+      : `<strong>${esc(c.name)}</strong>`}
+    <small>${esc(c.phone ?? 'No phone saved')}${storeRole==='owner' && c.address?' · '+esc(c.address):''}</small></div>
+    ${showBalance?`<strong>${esc(money(accounts.get(c.id) ?? 0))} due</strong>`:''}<div class="actions">
+      ${manage && accounts.has(c.id)?`<button class="btn compact" type="button" data-pay-customer="${esc(c.id)}">Payment received</button>`:''}
+      ${manage?`<button class="btn compact" type="button" data-statement-customer="${esc(c.id)}">Statement</button>
+      <button class="btn compact" type="button" data-edit-customer="${esc(c.id)}">Edit</button>`:''}</div></div>`).join('')
     : '<div class="empty">No matching saved customers.</div>';
   $('legacy-payments').hidden = customerPickerMode!=='pay' || !openCreditBills().some(s=>!s.customerId);
 }
 
-function openCustomers(mode = 'manage') {
+function openCustomers(mode = 'manage',checkout = false) {
   customerPickerMode = mode;
-  $('customer-title').textContent = mode==='pay'?'Choose an account to record payment':mode==='billing'?'Choose a customer':'Customers';
+  reviewAfterCustomer = checkout;
+  $('customer-title').textContent = checkout?'Who is this bill for?':mode==='pay'?'Choose an account to record payment':mode==='billing'?'Kirana customer':'Customers';
+  $('new-customer').textContent = mode==='billing'?'New customer':'Add customer';
+  $('new-customer').hidden = storeRole!=='owner';
+  $('customer-checkout-walk-in').hidden = !checkout || $('payment-mode').value==='udhaar';
   $('customer-search').value = '';
   renderCustomerPicker();
   $('customer-dialog').showModal();
@@ -222,11 +253,15 @@ function openCustomers(mode = 'manage') {
 
 function chooseBillingCustomer(id) {
   const customer = customerById(id);
+  const resumeReview = reviewAfterCustomer && $('customer-dialog').open;
+  reviewAfterCustomer = false;
+  walkInSelected = !customer;
   $('billing-customer-id').value = customer?.id ?? '';
   $('customer-name').value = customer?.name ?? '';
   $('customer-phone').value = customer?.phone ?? '';
   if ($('customer-dialog').open) $('customer-dialog').close();
   renderCart();
+  if (resumeReview) reviewSale();
 }
 
 function renderBillingCustomer(customer, legacyName) {
@@ -238,8 +273,12 @@ function renderBillingCustomer(customer, legacyName) {
 
 function openCustomerForm(id = null) {
   const c = customerById(id);
+  const newForBill = customerPickerMode==='billing' && !c;
   editingCustomerId = c?.id ?? null;
-  $('customer-edit-title').textContent = c?'Edit customer':'Add customer';
+  $('customer-edit-title').textContent = c?'Edit customer':newForBill?'New Kirana customer':'Add customer';
+  $('save-customer-record').textContent = newForBill?'Save and use in bill':'Save customer';
+  $('customer-record-phone').required = newForBill;
+  $('customer-record-address').required = newForBill;
   $('customer-record-name').value = c?.name ?? '';
   $('customer-record-phone').value = c?.phone ?? '';
   $('customer-record-address').value = c?.address ?? '';
@@ -253,6 +292,9 @@ function openCustomerForm(id = null) {
 
 async function saveCustomerForm(event) {
   event.preventDefault();
+  const submit = $('save-customer-record');
+  if (submit.disabled) return;
+  submit.disabled = true;
   try {
     const next = clone(state);
     const old = customerById(editingCustomerId,next);
@@ -264,6 +306,9 @@ async function saveCustomerForm(event) {
     const aliases = [...new Set($('customer-record-aliases').value.split(',').map(value=>value.trim()).filter(Boolean))];
     assert(str(name,80),'Enter a customer name.');
     assert(!phoneInput || phone,'Enter a valid phone number.');
+    if (customerPickerMode==='billing' && !old) assert(phone && address,'Enter a valid phone number and an address.');
+    assert(!phone || !next.customers?.some(customer=>customer.id!==old?.id && customer.phone===phone),
+      'A customer with this phone number already exists. Choose the existing customer.');
     const c = {
       id:old?.id ?? uid(),name,createdAtISO:old?.createdAtISO ?? now(),openingPayments:old?.openingPayments ?? [],
       openingPaise:old?.openingPayments.length ? old.openingPaise : paise($('customer-record-opening').value || '0',true),
@@ -281,6 +326,8 @@ async function saveCustomerForm(event) {
     toast(linked?`Customer saved. Linked ${linked} older bill${linked===1?'':'s'}.`:'Customer saved.');
   } catch (error) {
     message('customer-record-error',error.message);
+  } finally {
+    submit.disabled = false;
   }
 }
 
@@ -374,14 +421,23 @@ function openBillPayment(saleId) {
 }
 
 function bindCustomers() {
+  $('sample-debtors').addEventListener('toggle',showSampleDebtors);
   $('remind-form').addEventListener('submit', sendReminder);
   $('udhaar-bill').addEventListener('change', updateUdhaarPayment);
   $('udhaar-form').addEventListener('submit', saveUdhaarPayment);
   $('customer-search').addEventListener('input',renderCustomerPicker);
   $('new-customer').addEventListener('click',()=>openCustomerForm());
+  $('udhaar-existing-customer').addEventListener('click',()=>openCustomers('billing'));
+  $('udhaar-add-customer').addEventListener('click',()=>{
+    if (storeRole!=='owner' || $('payment-mode').value!=='udhaar') return;
+    customerPickerMode = 'billing';
+    reviewAfterCustomer = false;
+    openCustomerForm();
+  });
   $('customer-form').addEventListener('submit',saveCustomerForm);
   $('account-payment-form').addEventListener('submit',saveAccountPayment);
   $('billing-walk-in').addEventListener('click',()=>chooseBillingCustomer(''));
+  $('customer-checkout-walk-in').addEventListener('click',()=>chooseBillingCustomer(''));
   $('legacy-payments').addEventListener('click',()=>openUdhaarPayment(null,null,true));
   $('customer-results').addEventListener('click',event=>{
     const button = event.target.closest('button');

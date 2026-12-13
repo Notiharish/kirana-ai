@@ -7,6 +7,8 @@ let parsedText = '';
 let transcriptLanguage = 'te-IN';
 const otherLanguageTranscripts = new Map();
 let pendingAddition = null;
+let readBillWhenReady = false;
+let walkInSelected = false;
 let receiptSale = null;
 let saving = false;
 
@@ -31,6 +33,7 @@ function switchBillingTranscriptLanguage() {
   input.value = previous?.text ?? '';
   parsedText = previous?.parsedText ?? '';
   pendingAddition = null;
+  readBillWhenReady = false;
   message('billing-voice-status','');
   syncBillingTranscriptLanguage();
   renderCart();
@@ -76,6 +79,7 @@ function useOrderRepair(index, sku) {
   mergeCart(p.sku,amount);
   parseIssues.splice(index,1);
   renderCart();
+  readBillIfReady();
 }
 
 let pendingDraftProduct = null;
@@ -100,8 +104,12 @@ function draftProduct(row) {
     : product(row.sku);
 }
 
+function shortageAmount(quantityBase,p) {
+  return Math.max(0,quantityBase-Math.max(0,p.stockBase));
+}
+
 function summarizeCart(lines = cart) {
-  const errors = [], items = [];
+  const errors = [], stockErrors = [], items = [];
   for (const row of lines) {
     const p = draftProduct(row);
     if (!p?.active) {
@@ -118,8 +126,8 @@ function summarizeCart(lines = cart) {
       continue;
     }
     const shortage = !row.custom && row.quantityBase > p.stockBase;
-    if (shortage && p.stockBase-row.quantityBase < -MAX_Q) errors.push(`${p.name} would exceed the supported stock deficit.`);
-    else if (shortage && !approvedShortage(row,p)) errors.push(`Review the stock warning for ${p.name}.`);
+    if (shortage && p.stockBase-row.quantityBase < -MAX_Q) stockErrors.push(`${p.name} would exceed the supported stock deficit.`);
+    else if (shortage && !approvedShortage(row,p)) stockErrors.push(`Review the stock warning for ${p.name}.`);
     items.push({
       sku:p.sku, nameSnapshot:p.name, quantityBase:row.quantityBase, unitSnapshot:p.unit,
       buyPaiseSnapshot:p.buyPaise, sellPaiseSnapshot:sellPaise,
@@ -147,7 +155,7 @@ function summarizeCart(lines = cart) {
   } catch (error) {
     errors.push(error.message);
   }
-  return {items,subtotal,discountPaise,roundOffPaise,total,cost,profit:total-cost,errors};
+  return {items,subtotal,discountPaise,roundOffPaise,total,cost,profit:total-cost,errors,stockErrors};
 }
 
 let billingProfitVisible = false;
@@ -181,7 +189,7 @@ function renderCartLine(row) {
     </div>
     <label class="field cart-price"><span>Price / ${esc(p.unit)} (₹)${unitPrice!==p.sellPaise?` · was ${esc(money(p.sellPaise))}`:''}</span>
       <input type="number" min="0.01" step="0.01" data-cart-price="${sku}" value="${esc(unitPrice/100)}"></label>
-    ${shortage?`<div class="notice warn stock-shortage"><span>${approved?'Stock override approved.':`Short by ${esc(showQty(row.quantityBase-Math.max(0,p.stockBase),p.unit))}.`}</span>
+    ${shortage?`<div class="notice warn stock-shortage"><span>${approved?'Stock override approved.':`Short by ${esc(showQty(shortageAmount(row.quantityBase,p),p.unit))}.`}</span>
       <button class="link-btn" type="button" data-approve-stock="${sku}" aria-pressed="${approved}" ${limitReached?'disabled':''}>${approved?'Remove approval':'Sell anyway'}</button></div>`:''}
   </div>`;
 }
@@ -202,13 +210,17 @@ function renderBillingTotal(summary) {
     : '';
 }
 
+function hasUnappliedOrder() {
+  const transcript = $('order-input').value.trim();
+  return !!pendingAddition || (!!transcript && transcript !== parsedText.trim());
+}
+
 function renderCart() {
   const gstAvailable = state.settings.gstRegistration==='regular';
   $('gst-invoice-field').hidden = !gstAvailable;
   if (!gstAvailable) $('gst-invoice-mode').value = '';
   const summary = summarizeCart();
-  const transcript = $('order-input').value.trim();
-  const dirty = !!pendingAddition || (!!transcript && transcript !== parsedText.trim());
+  const dirty = hasUnappliedOrder();
   $('cart-caption').textContent = `${cart.length} product${cart.length===1?'':'s'}`;
   $('cart-items').innerHTML = cart.length ? cart.map(renderCartLine).join('')
     : '<div class="empty">Dictate an order, find a product, or scan a barcode to start.</div>';
@@ -217,10 +229,11 @@ function renderCart() {
   renderBillingCustomer(payment.customer,payment.legacyName);
   const credit = payment.paymentMode === 'udhaar';
   $('credit-fields').hidden = !credit;
+  $('udhaar-add-customer').hidden = storeRole!=='owner';
   $('udhaar-due-day').min = dayKey();
-  const errors = [...summary.errors];
-  if (cart.length && payment.error) errors.push(payment.error);
-  if (cart.length && gstAvailable && $('gst-invoice-mode').value==='local' && !summary.errors.length) {
+  const errors = [...summary.errors,...summary.stockErrors];
+  if (cart.length && payment.error && !(credit && !payment.customer)) errors.push(payment.error);
+  if (cart.length && gstAvailable && $('gst-invoice-mode').value==='local' && !summary.errors.length && !summary.stockErrors.length) {
     try { prepareGstInvoice({items:summary.items,totalPaise:summary.total,roundOffPaise:summary.roundOffPaise}); }
     catch (error) { errors.push(error.message); }
   }
@@ -230,8 +243,10 @@ function renderCart() {
   renderCheckoutUpi(payment.paymentMode, summary.total, !errors.length && !dirty && !saving && !billingSpeech);
   message('cart-error',errors.join(' '));
   $('confirm-sale').disabled = !cart.length || !!errors.length || saving || !!billingSpeech;
+  $('confirm-sale').textContent = !payment.customer && !payment.legacyName && (!walkInSelected || credit)
+    ? 'Continue to customer' : 'Review and confirm';
   $('open-voice-edit').disabled = !cart.some(row=>!row.custom && draftProduct(row)?.active) || saving || !!billingSpeech;
-  $('read-bill').disabled = !summary.items.length || !!summary.errors.length || dirty || !!parseIssues.length || !!billingSpeech;
+  $('read-bill').disabled = !summary.items.length || !!summary.errors.length || !!billingSpeech;
   $('bill-confirm-preview').textContent = `On confirm, stock is reduced and ${credit?'the amount is added to the customer’s Udhaar balance.':'the sale is recorded with a receipt.'}`;
   renderParse();
   saveCurrentDraft();
@@ -300,13 +315,14 @@ function submitManualItem(event) {
   }
 }
 
-function buildBill() {
+function buildBill(fromVoice = false) {
   const text = $('order-input').value.trim();
   if (!text || billingSpeech) {
     if (!billingSpeech) toast('Enter an order first.',true);
     return;
   }
   pendingAddition = null;
+  readBillWhenReady = true;
   message('billing-voice-status','');
   try {
     const edit = parseBillingFollowUp(text,state.products,cart.map(row=>row.sku));
@@ -319,9 +335,11 @@ function buildBill() {
       parsedText = text;
       renderCart();
       message('billing-voice-status','Draft updated. Review the bill before confirming.');
+      readBillIfReady();
       return true;
     }
   } catch (error) {
+    readBillWhenReady = false;
     message('billing-voice-status',error.message);
     renderCart();
     return false;
@@ -330,19 +348,24 @@ function buildBill() {
   if (cart.length && result.issues.length) {
     if (result.repairs.every(issue=>issue.options?.length>1)) showAdditionChoices(result,text);
     else {
+      readBillWhenReady = false;
       message('billing-voice-status',result.issues.join(' '));
       renderCart();
     }
     return false;
   }
-  if (cart.length && !confirm('Replace the current items with this order? To keep them, cancel and start with “Add”.')) {
+  const sameItems = !result.issues.length && cart.length===result.lines.length &&
+    cart.every((row,index)=>row.sku===result.lines[index].sku && row.quantityBase===result.lines[index].quantityBase);
+  if (!sameItems && cart.length && !confirm('Replace the current items with this order? To keep them, cancel and start with “Add”.')) {
     keepCurrentBill();
     return false;
   }
-  cart = result.lines;
+  if (!sameItems) cart = result.lines;
   parseIssues = result.repairs;
   parsedText = text;
   renderCart();
+  if (fromVoice && parseIssues.some(issue=>issue.suggestions?.length)) speakBillClarification();
+  readBillIfReady();
   return true;
 }
 
@@ -351,10 +374,12 @@ function showAdditionChoices(addition,text) {
   pendingAddition = {lines,repairs,text};
   message('billing-voice-status',$('billing-voice-language').value==='te-IN' ? 'ఏ సరుకు కావాలో ఎంచుకోండి.' : 'Choose which product to add.');
   renderCart();
+  if (readBillWhenReady) speakBillClarification();
 }
 
 function keepCurrentBill() {
   pendingAddition = null;
+  readBillWhenReady = false;
   $('order-input').value = parsedText;
   message('billing-voice-status','');
   renderCart();
@@ -376,6 +401,7 @@ function chooseAdditionProduct(sku) {
   pendingAddition = null;
   message('billing-voice-status','Draft updated. Review the bill before confirming.');
   renderCart();
+  readBillIfReady();
 }
 
 function setCartQuantity(row, quantityBase) {
@@ -415,43 +441,37 @@ function mergeCart(sku, quantityBase) {
 }
 
 function billReadBack({items,total},{paymentMode,customer,legacyName}) {
-  const language = $('billing-voice-language').value==='te-IN' ? 'te-IN' : 'en-IN';
-  const telugu = language==='te-IN';
-  const unitNames = telugu ? {kg:'కిలోలు', L:'లీటర్లు', pcs:'ముక్కలు'} : {kg:'kilograms', L:'litres', pcs:'pieces'};
-  const lines = items.map(item=>{
-    const amount = qty(item.quantityBase,item.unitSnapshot)+' '+unitNames[item.unitSnapshot];
-    return telugu ? item.nameSnapshot+' '+amount : amount+' of '+item.nameSnapshot;
+  const lines = items.map(({sku,nameSnapshot,unitSnapshot,quantityBase,custom})=>{
+    const p = custom ? null : product(sku);
+    return {name:nameSnapshot,unit:unitSnapshot,quantityBase,shortageBase:p ? shortageAmount(quantityBase,p) : 0};
   });
-  const methods = telugu ? {cash:'నగదు',upi:'యూపీఐ',udhaar:'ఉధారం'} : paymentLabels;
-  const payment = methods[paymentMode];
-  const name = customer?.name || legacyName;
-  const price = telugu ? 'మొత్తం '+total/100+' రూపాయలు.' : 'Total '+money(total)+'.';
-  const method = payment ? (telugu ? 'చెల్లింపు పద్ధతి '+payment+'.' : 'Payment method '+payment+'.')
-    : (telugu ? 'చెల్లింపు పద్ధతిని ఎంచుకోండి.' : 'Choose a payment method.');
-  return {text:[...lines.map(line=>line+'.'),price,method,name ? (telugu ? 'కస్టమర్ ' : 'Customer ')+name+'.' : ''].filter(Boolean).join(' '),language};
+  return window.kiranaBillReadBack($('billing-voice-language').value,lines,total,paymentMode,customer?.name || legacyName);
 }
 
 function speakBillReadBack({text,language},statusId) {
-  const synth = window.speechSynthesis;
-  if (!synth || !window.SpeechSynthesisUtterance) {
-    message(statusId,'Read-back is unavailable in this browser.');
-    return;
-  }
-  const utterance = new window.SpeechSynthesisUtterance(text);
-  utterance.lang = language;
-  utterance.onend = () => message(statusId,'');
-  utterance.onerror = event => {
-    if (event.error !== 'interrupted' && event.error !== 'canceled') message(statusId,'Could not read the bill aloud.');
-  };
-  synth.cancel();
+  window.kiranaStopSpeaking();
   message(statusId,'Reading the bill aloud…');
-  synth.speak(utterance);
+  window.kiranaSpeak(text,language,error=>message(statusId,window.kiranaSpeechError(error)));
 }
 
 function readBillAloud() {
   if ($('read-bill').disabled) return;
   const summary = summarizeCart();
-  speakBillReadBack(billReadBack(summary,checkoutDetails(summary.total)),'read-bill-status');
+  const output = billReadBack(summary,checkoutDetails(summary.total));
+  if (hasUnappliedOrder() || parseIssues.length) output.text = output.draftOnly+' '+output.text;
+  speakBillReadBack(output,'read-bill-status');
+}
+
+function readBillIfReady() {
+  if (!readBillWhenReady || pendingAddition || parseIssues.length) return;
+  readBillWhenReady = false;
+  readBillAloud();
+}
+
+function speakBillClarification() {
+  const language = $('billing-voice-language').value;
+  const {clarify} = window.kiranaBillReadBack(language,[],0);
+  speakBillReadBack({text:clarify,language},'read-bill-status');
 }
 
 function finishBillingDictation(session, status, transcript) {
@@ -466,7 +486,7 @@ function finishBillingDictation(session, status, transcript) {
   $(mic.id+'-label').textContent = 'Start listening';
   $('billing-voice-language').disabled = false;
   message(statusId,status);
-  if (transcript && !edit) buildBill();
+  if (transcript && !edit) buildBill(true);
   else renderCart();
 }
 
@@ -495,7 +515,7 @@ function toggleBillingDictation(edit = false) {
     input.focus();
     return;
   }
-  window.speechSynthesis?.cancel();
+  window.kiranaStopSpeaking();
   const recognition = new Recognition();
   const session = {recognition,edit,input,mic,apply,statusId,original:input.value,final:''};
   recognition.lang = $('billing-voice-language').value;
@@ -647,7 +667,7 @@ function bindBilling() {
   $('gst-invoice-mode').addEventListener('change',renderCart);
   $('confirm-sale').addEventListener('click',reviewSale);
   $('record-reviewed-sale').addEventListener('click',confirmSale);
-  $('sale-review-dialog').addEventListener('close',()=>window.speechSynthesis?.cancel());
+  $('sale-review-dialog').addEventListener('close',()=>window.kiranaStopSpeaking());
   $('barcode-dialog').addEventListener('close', stopBarcodeCamera);
   $('start-barcode-camera').addEventListener('click', startBarcodeCamera);
   $('barcode-form').addEventListener('submit', event => {
@@ -671,6 +691,7 @@ function bindBilling() {
   }
   $('order-input').addEventListener('input',()=>{
     pendingAddition = null;
+    readBillWhenReady = false;
     message('billing-voice-status','');
     renderCart();
   });
@@ -695,6 +716,7 @@ function bindBilling() {
       applyBillingDraftEdit(edit);
       $('voice-edit-dialog').close();
       renderCart();
+      readBillAloud();
       toast('Draft updated. Review the bill before confirming.');
     } catch (error) {
       message('voice-edit-error',error.message);
@@ -743,6 +765,7 @@ function bindBilling() {
         parsedText = '';
         $('order-input').value = '';
         renderCart();
+        readBillIfReady();
       }
       if (button.dataset.repairSku) useOrderRepair(Number(button.dataset.repairIndex),button.dataset.repairSku);
       if (button.dataset.registerIssue !== undefined) registerUnknownProduct(Number(button.dataset.registerIssue));

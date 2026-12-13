@@ -42,6 +42,10 @@ assert.equal(screenshotOrder.issues.length,0);
 assert.equal(JSON.stringify(normalize(screenshotOrder.lines)),JSON.stringify([
   {sku:'KAI-001',quantityBase:5000},{sku:'KAI-020',quantityBase:1},
 ]));
+const curdOrder = parse('హాఫ్ కిలో పెరుగు.');
+assert.equal(curdOrder.issues.length,0);
+assert.equal(curdOrder.lines[0]?.sku,'KAI-011');
+assert.equal(curdOrder.lines[0]?.quantityBase,500);
 const sizeOnly = parse('chilli powder 100g');
 assert.equal(sizeOnly.lines[0]?.quantityBase,1);
 assert.equal(sizeOnly.issues.length,0);

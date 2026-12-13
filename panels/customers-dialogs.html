@@ -14,7 +14,7 @@
 
 <dialog id="customer-dialog" class="dialog" aria-labelledby="customer-title"><div class="dialog-inner">
   <div class="card-head"><h2 id="customer-title">Customers</h2><button class="btn compact" type="button" data-close="customer-dialog">Close</button></div>
-  <div class="actions"><label class="field"><span>Search saved customers</span><input id="customer-search" type="search" placeholder="Name or phone"></label><button class="btn primary" id="new-customer" type="button">Add customer</button></div>
+  <div class="actions"><label class="field"><span>Existing customer</span><input id="customer-search" type="search" placeholder="Name or phone"></label><button class="btn primary" id="new-customer" type="button">Add customer</button><button class="btn" id="customer-checkout-walk-in" type="button" hidden>Walk-in</button></div>
   <div id="customer-results"></div>
   <button class="link-btn" id="legacy-payments" type="button" hidden>Find an unlinked older bill</button>
 </div></dialog>
@@ -23,13 +23,13 @@
   <div class="card-head"><h2 id="customer-edit-title">Save customer</h2><button class="btn compact" type="button" data-close="customer-edit-dialog">Close</button></div>
   <form id="customer-form" class="form-grid">
     <label class="field"><span>Name</span><input id="customer-record-name" maxlength="80" required></label>
-    <label class="field"><span>WhatsApp phone</span><input id="customer-record-phone" type="tel" maxlength="32"></label>
+    <label class="field"><span>Phone number</span><input id="customer-record-phone" type="tel" autocomplete="tel" maxlength="32"></label>
     <label class="field span2"><span>Address</span><textarea id="customer-record-address" maxlength="300" rows="2"></textarea></label>
     <label class="field"><span>Opening khata balance (₹)</span><input id="customer-record-opening" type="number" min="0" step="0.01"></label>
     <label class="field"><span>Credit limit (₹)</span><input id="customer-record-limit" type="number" min="0" step="0.01"><small>Leave blank for no limit.</small></label>
     <label class="field span2"><span>Names used on older bills</span><input id="customer-record-aliases" placeholder="Ramesh, Ramesh K"><small>Separate names with commas. Used to match older bills without a saved customer.</small></label>
     <p id="customer-record-error" class="notice error span2" role="alert" hidden></p>
-    <button class="btn primary" type="submit">Save customer</button>
+    <button class="btn primary" id="save-customer-record" type="submit">Save customer</button>
   </form>
 </div></dialog>
 

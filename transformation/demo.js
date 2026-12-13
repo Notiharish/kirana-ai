@@ -43,8 +43,10 @@ function demoStore() {
     store.movements.push({id:randomUUID(),sku,type:'opening',deltaBase:stockBase,createdAtISO:opening,reason:'Demo opening stock'});
   }
   for (const movement of store.movements) movement.createdAtISO = opening;
-  store.customers = ['Ramesh','Lakshmi','Anita','Suresh','Kavita','Imran','Meena','Prakash']
-    .map((name,index) => ({id:'demo-customer-'+index,name,phone:'+1202555010'+index,openingPaise:index<4 ? 25000+index*10000 : 0,
+  store.customers = ['Ramesh','Lakshmi','Anita','Suresh','Kavita','Imran','Meena','Prakash',
+    'Sai Kumar','Padma','Ravi Teja','Anusha','Venkatesh','Sravani','Naresh','Deepika','Srikanth','Bhavani']
+    .map((name,index) => ({id:'demo-customer-'+index,name,phone:'+1202555'+String(100+index).padStart(4,'0'),
+      openingPaise:index<4 ? 25000+index*10000 : index>=8 ? 65000-(index-8)*4500 : 0,
       creditLimitPaise:250000,openingPayments:[],createdAtISO:opening}));
   for (let days = 6; days >= 0; days--) {
     const timestamp = days === 0 ? new Date().toISOString() : rules.shiftDay(today,-days) + 'T04:00:00.000Z';

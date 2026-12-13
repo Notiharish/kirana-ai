@@ -2,9 +2,9 @@ import {useEffect,useRef,useState,type FormEvent} from 'react';
 import {createRoot} from 'react-dom/client';
 import {getCountries,getCountryCallingCode,parsePhoneNumberFromString,type CountryCode} from 'libphonenumber-js/min';
 import {Icon} from './icons';
-import {api,balanceOf,billNo,dayKey,modeNames,money,netSale,operationId,paise,quantity,scale,showQty,whatsapp,type AdditionClarification,type Command,type Customer,type Intent,type Line,type Product,type Repair,type Report,type Role,type Sale,type Snapshot,type Store} from './model';
+import {api,balanceOf,billNo,dayKey,modeNames,money,netSale,operationId,paise,scale,showQty,whatsapp,type AdditionClarification,type Command,type Customer,type Intent,type Line,type Product,type Repair,type Report,type Role,type Sale,type Snapshot,type Store} from './model';
 import {BillDraft,VoiceBillEdit,addLine,cartTotal,editDraft,emptyDraft,type Draft} from './billing';
-import {Card,CustomerForm,Customers,EditProduct,ExpenseForm,History,Inventory,Modal,Reminder,ReturnForm,QrView,StatementView,Summary} from './panels';
+import {BillingCustomerPicker,Card,CustomerForm,Customers,EditProduct,ExpenseForm,History,Inventory,Modal,Reminder,ReturnForm,QrView,StatementView,Summary} from './panels';
 import {speak,useVoice} from './voice';
 import {MicTest} from './panels/microphone';
 import './styles.css';
@@ -23,13 +23,12 @@ type Page = typeof pages[number]['id'];
 type Session = {authenticated:boolean;configured:boolean;demo:boolean;role?:Role};
 type Pending = {command:Command;text:string;id:string;revision:number;reviewedBill?:string};
 type Panel = {type:'qr';amount:number} | {type:'balance'|'reminder';customer:Customer} | {type:'return';sale:Sale} | {type:'receipt';sale:Sale;newSale?:boolean}
-  | {type:'product';product:Product} | {type:'customerAdd';name:string;phone?:string} | {type:'expense';initial?:Extract<Intent,{type:'expense'}>} | {type:'register';issue:Repair} | {type:'reset'};
+  | {type:'product';product:Product} | {type:'customerAdd';name:string;phone?:string} | {type:'billingCustomer';checkout?:boolean;newCustomer?:boolean} | {type:'expense';initial?:Extract<Intent,{type:'expense'}>} | {type:'register';issue:Repair} | {type:'reset'};
 type Choice = {label:string;action:()=>void};
 const teluguOrder = 'రెండు కిలోల బియ్యం, ఒక లీటరు పొద్దుతిరుగుడు నూనె';
 const teluguAdd = 'రెండు పార్లే జీ ప్యాకెట్లు కూడా చేర్చండి';
 const teluguChange = 'బియ్యం అర కిలోకి మార్చండి';
 const teluguModes = {cash:'నగదు',upi:'యూపీఐ',udhaar:'ఉధారం'};
-const teluguUnits = {kg:'కిలోలు',L:'లీటర్లు',pcs:'ముక్కలు'};
 const orderSamples = {
   'te-IN':[teluguOrder,'మూడొందల గ్రాములు బియ్యం'],
   'en-IN':['2 kg rice, 1 litre sunflower oil, 3 Parle-G packets, cash','Show QR',"Today's sales",'Balance for Ramesh'],
@@ -119,6 +118,7 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
   const owner = role==='owner';
   const [page,setPage] = useState<Page>('billing');
   const [draft,setDraft] = useState<Draft>(emptyDraft);
+  const [walkInSelected,setWalkInSelected] = useState(false);
   const [paid,setPaid] = useState('');
   const latestBillKey = useRef(billKey(draft,paid));
   latestBillKey.current=billKey(draft,paid);
@@ -147,6 +147,7 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
   const locked = useRef(false);
   const queryLock = useRef(false);
   const readBack = useRef<{draft:string;revision:number}>();
+  const customerSave = useRef<{input:string;id:string}>();
   const press = useRef<{at:number;wasListening:boolean}>();
   const speechHandler = useRef<(transcript:string)=>void>(()=>{});
   const voice = useVoice(language,setText,transcript=>speechHandler.current(transcript));
@@ -156,7 +157,8 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
   const product = (sku:string)=>store.products.find(entry=>entry.sku===sku);
   const editableSkus = draft.lines.filter(line=>product(line.sku)?.active).map(line=>line.sku);
   const total = cartTotal(draft,store);
-  const canReview = !issues.length && !addition && !busy && validBill(draft);
+  const needsCustomer = !draft.customerId && (!walkInSelected || draft.mode==='udhaar');
+  const canReview = !issues.length && !addition && !busy && validBill(draft,paid,store,needsCustomer);
   const display = pages.find(entry=>entry.id===page) ?? pages[0];
   useEffect(()=>{
     if (!undoActive) return;
@@ -165,13 +167,14 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
   },[undoActive]);
   useEffect(()=>{if(!draft.lines.length) setPaid('');},[draft.lines.length]);
 
-  function validBill(value:Draft,cashReceived=paid) {
-    const amount=cartTotal(value,store);
-    const short=value.lines.some(line=>(product(line.sku)?.stockBase??Infinity)<line.quantityBase);
-    const customer=store.customers?.find(entry=>entry.id===value.customerId);
+  function validBill(value:Draft,cashReceived=paid,billStore=store,allowMissingCustomer=false) {
+    const amount=cartTotal(value,billStore);
+    const short=value.lines.some(line=>(billStore.products.find(entry=>entry.sku===line.sku)?.stockBase??Infinity)<line.quantityBase);
+    const customer=billStore.customers?.find(entry=>entry.id===value.customerId);
     return value.lines.length>0 && value.lines.every(line=>line.quantityBase>0 && (line.price===undefined || line.price>0)) &&
       amount>=0 && value.discount>=0 && value.discount<=amount+value.discount-value.roundOff && (!short || value.allowShort) &&
-      (value.mode!=='udhaar' || (!!customer && (customer.creditLimitPaise===undefined || balanceOf(store,customer)+amount<=customer.creditLimitPaise))) &&
+      (value.mode!=='udhaar' || (customer ? customer.creditLimitPaise===undefined || balanceOf(billStore,customer)+amount<=customer.creditLimitPaise
+        : allowMissingCustomer && !value.customerId)) &&
       (value.mode!=='cash' || cashReceived==='' || paise(cashReceived)>=amount);
   }
 
@@ -180,27 +183,32 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
       discount:value.discount,roundOff:value.roundOff};
   }
 
-  function say(message:string) {
+  function say(message:string,onSpeechEnd?:(error?:string)=>void) {
     setNotice(message);
-    speak(message,language);
+    speak(message,language,onSpeechEnd);
+  }
+  function sayBill(message:string) {
+    say(message,error=>{
+      const feedback = window.kiranaSpeechError(error);
+      if(feedback) setNotice(current=>current===message ? message+' '+feedback : current);
+    });
   }
   function stage(command:Command,message:string) {
     setError('');
     setPanel(undefined);
-    const sale = command.type==='sale';
-    setPending({command,text:message,id:operationId(),revision,reviewedBill:sale ? latestBillKey.current : undefined});
-    if(sale) say(message+(telugu ? ' బిల్లు ఖరారు చేయడానికి “అవును” అని చెప్పండి లేదా Confirm sale నొక్కండి.'
-      : ' Say “Yes” or press Confirm sale.'));
-    else {setNotice(message+' Say “Haan” or tap Confirm.');speak(message,language);}
+    setPending({command,text:message,id:operationId(),revision});
+    setNotice(message+' Say “Haan” or tap Confirm.');
+    speak(message,language);
   }
   function clearDraft() {
     setAddition(undefined);
     setPaid('');
+    setWalkInSelected(false);
     readBack.current=undefined;setDraft(emptyDraft);setIssues([]);setTranscripts({});setChoices([]);setPending(undefined);
   }
   async function confirm(operation=pending,onError:(message:string)=>void=setError) {
     if(!operation || locked.current) return false;
-    if(operation.command.type==='sale' && (!canReview || operation.revision!==revision || operation.reviewedBill!==latestBillKey.current)){
+    if(operation.command.type==='sale' && (needsCustomer || !canReview || operation.revision!==revision || operation.reviewedBill!==latestBillKey.current)){
       setPending(undefined);
       readBack.current=undefined;
       onError('Review the current bill before confirming.');
@@ -233,12 +241,12 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
           })));
           if(unitChanged && draft.lines.some(line=>line.sku===originalSku)){
             say('Product saved. Enter a new quantity for this item in the draft bill.');
-            return true;
+            return fresh;
           }
         }
       }
       say(result.message);
-      return true;
+      return fresh;
     } catch(reason) {
       if ((reason as {status?:number}).status===409) {
         setPending(undefined);
@@ -248,32 +256,54 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
       return false;
     } finally { locked.current=false;setBusy(false); }
   }
-  function saveProduct(command:Extract<Command,{type:'product'}>,onError:(message:string)=>void) {
+  async function saveProduct(command:Extract<Command,{type:'product'}>,onError:(message:string)=>void) {
     setPending(undefined);
-    return confirm({command,text:'',id:operationId(),revision},onError);
+    return !!await confirm({command,text:'',id:operationId(),revision},onError);
   }
-  function billRead(value:Draft) {
+  function attachBillingCustomer(id:string,fresh=snapshot) {
+    const next={...latestDraft.current,customerId:id};
+    readBack.current=undefined;
+    setPending(undefined);
+    setDraft(next);
+    setWalkInSelected(!id);
+    setPanel(undefined);
+    if(panel?.type==='billingCustomer' && panel.checkout) stageSaleReview(next,fresh);
+  }
+  async function saveBillingCustomer(command:Extract<Command,{type:'customer'}>) {
+    const input=JSON.stringify(command);
+    if(customerSave.current?.input!==input) customerSave.current={input,id:operationId()};
+    const {id}=customerSave.current;
+    let error='Could not save the customer. Try again.';
+    const fresh=await confirm({command,text:'',id,revision},message=>{error=message;});
+    if(!fresh) throw Error(error);
+    customerSave.current=undefined;
+    attachBillingCustomer(id,fresh);
+    if(panel?.type!=='billingCustomer' || !panel.checkout) setNotice(command.name+' saved and added to this bill.');
+  }
+  function billRead(value:Draft,billStore=store) {
     const lines = value.lines.map(line=>{
-      const item = product(line.sku);
-      const unit = item?.unit??'pcs';
-      const name = item?.name??line.name;
-      return telugu ? name+' '+quantity(line.quantityBase,unit)+' '+teluguUnits[unit] : showQty(line.quantityBase,unit)+' '+name;
+      const item = billStore.products.find(entry=>entry.sku===line.sku);
+      const shortageBase = item ? Math.max(0,line.quantityBase-Math.max(0,item.stockBase)) : 0;
+      return {name:item?.name??line.name??line.sku,unit:item?.unit??'pcs' as const,quantityBase:line.quantityBase,shortageBase};
     });
-    const customer=store.customers?.find(entry=>entry.id===value.customerId);
-    if(telugu) return lines.join(', ')+'. మొత్తం '+cartTotal(value,store)/100+' రూపాయలు. '+teluguModes[value.mode]+(customer?' · '+customer.name:'')+'.';
-    return lines.join(', ')+'. Total '+money(cartTotal(value,store))+'. '+modeNames[value.mode]+(customer?' for '+customer.name:'')+'.';
+    const customer=billStore.customers?.find(entry=>entry.id===value.customerId);
+    return window.kiranaBillReadBack(language,lines,cartTotal(value,billStore),value.mode,customer?.name);
   }
   function readBill(value:Draft,ready=canReview,cashReceived=paid) {
+    const summary = billRead(value);
+    if(!value.customerId && (!walkInSelected || value.mode==='udhaar')) {
+      readBack.current=undefined;
+      sayBill(summary.text+' '+summary.chooseCustomer);
+      return;
+    }
     readBack.current=ready ? {draft:billKey(value,cashReceived),revision} : undefined;
-    say(billRead(value)+(ready
-      ? (telugu ? ' బిల్లు ఖరారు చేయడానికి “అవును” అని చెప్పండి.' : ' Say “Yes” to confirm the bill.')
-      : (telugu ? ' ఖరారు చేసే ముందు బిల్లును పరిశీలించండి.' : ' Review the bill before confirming.')));
+    sayBill(summary.text+' '+(ready ? summary.confirm : summary.review));
   }
   function clarifyAddition(value:AdditionClarification) {
     readBack.current=undefined;
     setPending(undefined);
     setAddition(value);
-    say(telugu ? 'ఏ సరుకు కావాలో ఎంచుకోండి.' : 'Choose which product to add.');
+    say(billRead(draft).clarify);
   }
   function chooseAddition(line:Line) {
     if(!addition || locked.current || queryLock.current) return;
@@ -288,9 +318,19 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
       else readBill(next,validBill(next));
     } catch(reason) {setError(errorText(reason));}
   }
+  function stageSaleReview(value:Draft,billSnapshot=snapshot) {
+    if(!validBill(value,paid,billSnapshot.state) || issues.length || addition) {
+      setError('Review the bill items, payment method and stock warnings before confirming.');return;
+    }
+    const {text,confirmButton}=billRead(value,billSnapshot.state);
+    setError('');
+    setPending({command:saleCommand(value),text,id:operationId(),revision:billSnapshot.revision,reviewedBill:billKey(value,paid)});
+    say(text+' '+confirmButton);
+  }
   function review() {
-    if(!canReview) {setError('Review the bill items, payment method and stock warnings before confirming.');return;}
-    stage(saleCommand(draft),billRead(draft));
+    if(!canReview) return;
+    if(needsCustomer) setPanel({type:'billingCustomer',checkout:true});
+    else stageSaleReview(draft);
   }
   function choose<T>(items:T[],exact:boolean,query:string,label:(entry:T)=>string,action:(entry:T)=>void) {
     if(items.length===1 && exact) return action(items[0]);
@@ -322,8 +362,9 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
         case 'confirm':
           if(addition) throw Error('Choose a product or cancel the addition before confirming.');
           if(pending) await confirm(pending);
+          else if(canReview && needsCustomer) setPanel({type:'billingCustomer',checkout:true});
           else if(canReview && readBack.current?.draft===billKey(draft,paid) && readBack.current.revision===revision) {
-            await confirm({command:saleCommand(draft),text:billRead(draft),id:operationId(),revision,reviewedBill:readBack.current.draft});
+            await confirm({command:saleCommand(draft),text:billRead(draft).text,id:operationId(),revision,reviewedBill:readBack.current.draft});
           }
           else say('Review and read back the draft before confirming.');
           break;
@@ -342,12 +383,13 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
           setPage('billing');
           const credit = intent.customer;
           const named = credit?.exact && credit.items.length===1 ? credit.items[0] : undefined;
-          const next:Draft = {...emptyDraft,lines:intent.lines,mode:intent.mode??'cash',customerId:named?.id??''};
+          const next:Draft = {...emptyDraft,lines:intent.lines,mode:intent.mode??'cash',
+            customerId:credit ? named?.id??'' : draft.customerId};
           setPaid('');
           setDraft(next);
           setIssues(intent.repairs.length ? intent.repairs : intent.issues.map(message=>({message,choices:[]})));
           if(credit && !named) choose(credit.items,credit.exact,credit.query,customerLabel,entry=>setDraft(value=>({...value,customerId:entry.id})));
-          else if(intent.repairs.some(issue=>issue.options?.length)) say(telugu ? 'ఏ సరుకు కావాలో ఎంచుకోండి.' : 'Choose the product you meant before confirming.');
+          else if(intent.repairs.some(issue=>issue.options?.length)) say(billRead(next).clarify);
           else if(intent.issues.length) say('Check the items highlighted in the bill before confirming.');
           else if(next.lines.length) readBill(next,validBill(next,''),'');
           break;
@@ -482,6 +524,7 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
     } catch(reason) {setError(errorText(reason));}
   }
   function navigate(value:Page) {
+    if (page==='billing' && value!==page) window.kiranaStopSpeaking();
     setPage(value);setError('');setChoices([]);setAddition(undefined);
   }
   return <div className="workspace">
@@ -541,13 +584,18 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
         </div>
         <BillDraft draft={draft} store={store} onChange={value=>{setDraft(value);setPending(undefined);}} issues={issues} repair={applyRepair}
           onVoiceEdit={()=>{if(!queryLock.current) setVoiceEditOpen(true);}} voiceEditDisabled={!editableSkus.length || voice.listening || busy}
-          onRead={()=>readBill(draft)} onReview={review} canReview={canReview} openQr={showQr} paid={paid}
-          onPaidChange={value=>{setPaid(value);setPending(undefined);readBack.current=undefined;}}/>
+          onRead={()=>readBill(draft)} onReview={review} canReview={canReview} needsCustomer={needsCustomer} openQr={showQr} paid={paid}
+          onPaidChange={value=>{setPaid(value);setPending(undefined);readBack.current=undefined;}}
+          onWalkIn={()=>attachBillingCustomer('')} walkInSelected={walkInSelected}
+          onAddCustomer={owner ? ()=>{if(!locked.current && !voice.listening) setPanel({type:'billingCustomer',newCustomer:true});} : undefined}
+          onChooseCustomer={()=>{if(!locked.current && !voice.listening) setPanel({type:'billingCustomer'});}}/>
         {voiceEditOpen && <VoiceBillEdit language={language} skus={editableSkus} onClose={()=>setVoiceEditOpen(false)} onApply={edit=>{
           readBack.current=undefined;
           setPending(undefined);
-          setDraft(value=>editDraft(value,edit));
-          say('Draft updated. Review the bill before confirming.');
+          const next=editDraft(latestDraft.current,edit);
+          setDraft(next);
+          if(next.lines.length && !issues.length && !addition) readBill(next,validBill(next));
+          else say('Draft updated. Review the bill before confirming.');
         }}/>}
       </div>}
       {page==='inventory' && <Inventory store={store} owner={owner} stage={stage} saveProduct={saveProduct}/>}
@@ -581,8 +629,15 @@ function Workspace({snapshot,role,onLoad,onSignOut}:{snapshot:Snapshot;role:Role
           <button className="primary" disabled={busy} onClick={()=>void confirm()}><Icon name="check"/>{busy?'Saving…':pending.command.type==='sale'?'Confirm sale':'Confirm'}</button></div>
       </div>}
       {panel && panel.type!=='register' && <Modal key={panel.type} title={panel.type==='qr'?'UPI payment':panel.type==='balance'?panel.customer.name:panel.type==='reminder'?'WhatsApp reminder':
-        panel.type==='expense'?'Add expense':panel.type==='reset'?'Reset demo data':panel.type==='receipt'?'Receipt':panel.type==='customerAdd'?'Add customer':panel.type==='product'?panel.product.name:'Void or return'} onClose={()=>setPanel(undefined)}>
+        panel.type==='expense'?'Add expense':panel.type==='reset'?'Reset demo data':panel.type==='receipt'?'Receipt':panel.type==='customerAdd'?'Add customer':
+        panel.type==='billingCustomer'?(panel.newCustomer?'New Kirana customer':panel.checkout?'Who is this bill for?':'Kirana customer'):panel.type==='product'?panel.product.name:'Void or return'}
+        onClose={()=>setPanel(undefined)} disableClose={panel.type==='billingCustomer' && busy}>
         {panel.type==='customerAdd' && <CustomerForm name={panel.name} phone={panel.phone} stage={stage}/>}
+        {panel.type==='billingCustomer' && panel.newCustomer && owner && <CustomerForm onSave={saveBillingCustomer}/>}
+        {panel.type==='billingCustomer' && !panel.newCustomer && <BillingCustomerPicker customers={store.customers??[]} onChoose={attachBillingCustomer} busy={busy}
+          onWalkIn={panel.checkout && draft.mode!=='udhaar' ? ()=>attachBillingCustomer('') : undefined}
+          outstanding={owner && draft.mode==='udhaar' ? customer=>balanceOf(store,customer) : undefined}
+          onSave={owner ? saveBillingCustomer : undefined}/>}
         {panel.type==='product' && <><p>Selling price {money(panel.product.sellPaise)} per {panel.product.unit}</p><p>In stock {showQty(panel.product.stockBase,panel.product.unit)}</p><p>Reorder threshold {showQty(panel.product.lowStockBase,panel.product.unit)}</p></>}
         {panel.type==='qr' && <QrView amount={panel.amount} store={store} demo={demo}/>}
         {panel.type==='balance' && <StatementView customer={panel.customer} revision={revision}/>}

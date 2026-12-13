@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react';
 import {Icon} from '../icons';
-import {api,balanceOf,modeNames,money,paise,whatsapp,type Customer,type Statement,type Store} from '../model';
+import {api,balanceOf,modeNames,money,paise,whatsapp,type Command,type Customer,type Statement,type Store} from '../model';
 import {Card,Modal,type Stage} from './common';
 
 export function PaymentForm({customer,store,amount,onStage}:{customer:Customer;store:Store;amount?:number;onStage:Stage}) {
@@ -76,23 +76,71 @@ export function Customers({store,revision,stage,onQr}:{store:Store;revision:numb
   </Card>;
 }
 
-export function CustomerForm({stage,name,phone}:{stage:Stage;name?:string;phone?:string}) {
-  return <form onSubmit={event=>{
+type CustomerCommand = Extract<Command,{type:'customer'}>;
+type CustomerFormProps = {name?:string;phone?:string} & (
+  {stage:Stage;onSave?:never} | {stage?:never;onSave:(command:CustomerCommand)=>Promise<void>}
+);
+
+export function CustomerForm({stage,name,phone,onSave}:CustomerFormProps) {
+  const [error,setError] = useState('');
+  const [saving,setSaving] = useState(false);
+  return <form onSubmit={async event=>{
       event.preventDefault();
+      if(saving) return;
       const data = new FormData(event.currentTarget);
       const value = (name:string)=>String(data.get(name)??'').trim();
       const phone = value('phone').replace(/[\s()-]/g,'');
       const name = value('name');
-      stage({type:'customer',name,phone:phone && (/^\d{10}$/.test(phone) ? '+91'+phone : phone) || undefined,
-        address:value('address')||undefined,opening:paise(data.get('opening')),limit:value('limit') ? paise(data.get('limit')) : undefined},
-      'Add '+name+' with an opening balance of '+money(paise(data.get('opening')))+'?');
-
+      const normalizedPhone = /^\d{10}$/.test(phone) ? '+91'+phone : phone;
+      const address = value('address');
+      const command:CustomerCommand = {type:'customer',name,phone:normalizedPhone||undefined,
+        address:address||undefined,opening:paise(data.get('opening')),limit:value('limit') ? paise(data.get('limit')) : undefined};
+      if(stage){
+        stage(command,'Add '+name+' with an opening balance of '+money(command.opening)+'?');
+        return;
+      }
+      if(!name || !address || !/^\+[1-9]\d{7,14}$/.test(normalizedPhone)){
+        setError('Enter a name, a valid phone number, and an address.');
+        return;
+      }
+      setError('');setSaving(true);
+      try {await onSave(command);}
+      catch(reason){setError(reason instanceof Error ? reason.message : 'Could not save the customer.');}
+      finally {setSaving(false);}
     }}>
       <label>Name<input name="name" defaultValue={name} required maxLength={80}/></label>
-      <label>Phone number<input name="phone" defaultValue={phone} type="tel" placeholder="+91"/></label>
-      <label>Address<input name="address" maxLength={300}/></label>
-      <div className="field-grid"><label>Opening balance (₹)<input name="opening" type="number" min="0" step=".01" defaultValue="0" required/></label>
-        <label>Credit limit (₹)<input name="limit" type="number" min="0" step=".01"/></label></div>
-      <button className="primary">Review customer</button>
+      <label>Phone number<input name="phone" defaultValue={phone} type="tel" autoComplete="tel" placeholder="+91" required={!!onSave} maxLength={32}/></label>
+      <label>Address<textarea name="address" autoComplete="street-address" maxLength={300} required={!!onSave} rows={2}/></label>
+      {stage && <div className="field-grid"><label>Opening balance (₹)<input name="opening" type="number" min="0" step=".01" defaultValue="0" required/></label>
+        <label>Credit limit (₹)<input name="limit" type="number" min="0" step=".01"/></label></div>}
+      {error && <p role="alert" className="notice error">{error}</p>}
+      <button className="primary" disabled={saving}>{saving?'Saving…':onSave?'Save and use in bill':'Review customer'}</button>
     </form>;
+}
+
+export function BillingCustomerPicker({customers,onChoose,onSave,onWalkIn,busy,outstanding}:{customers:Customer[];onChoose:(id:string)=>void;
+  onSave?:CustomerFormProps['onSave'];onWalkIn?:()=>void;busy:boolean;outstanding?:(customer:Customer)=>number}) {
+  const [creating,setCreating] = useState(false);
+  const [search,setSearch] = useState('');
+  const query = search.trim().toLowerCase();
+  const digits = query.replace(/\D/g,'');
+  const matches = customers.filter(customer=>customer.name.toLowerCase().includes(query) ||
+    (digits && customer.phone?.includes(digits))).sort((left,right)=>left.name.localeCompare(right.name));
+  return <>
+    {(onSave || onWalkIn) && <div className="actions payment" role="group" aria-label="Customer type">
+      <button type="button" aria-pressed={!creating} disabled={busy} onClick={()=>setCreating(false)}>Existing customer</button>
+      {onSave && <button type="button" aria-pressed={creating} disabled={busy} onClick={()=>setCreating(true)}>New customer</button>}
+      {onWalkIn && <button type="button" disabled={busy} onClick={onWalkIn}>Walk-in</button>}
+    </div>}
+    {creating && onSave ? <CustomerForm onSave={onSave}/> : <>
+      <label>Find a saved customer<input type="search" value={search} onChange={event=>setSearch(event.target.value)} placeholder="Name or phone number"/></label>
+      <ul className="list">{matches.map(customer=><li key={customer.id}>
+        <button className="customer-choice" type="button" onClick={()=>onChoose(customer.id)} disabled={busy}>
+          <span><strong>{customer.name}</strong>{customer.phone && <small>{customer.phone}</small>}
+            {outstanding && <small>{money(outstanding(customer))} outstanding</small>}</span>
+        </button>
+      </li>)}</ul>
+      {!matches.length && <p role="status">No matching customers.</p>}
+    </>}
+  </>;
 }

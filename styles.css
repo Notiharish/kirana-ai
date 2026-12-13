@@ -150,14 +150,50 @@ td:last-child,th:last-child{padding-right:0}
 .split{grid-template-columns:1fr 1fr}
 }
 
-@media(max-width:740px){.app{display:block}
-.main{padding:0 13px 93px}
-aside{height:auto;position:fixed;top:auto;bottom:0;left:0;right:0;z-index:5;padding:5px 4px max(6px,env(safe-area-inset-bottom));gap:0;flex-direction:row;align-items:center}
-.brand,.side-foot{display:none}
-.sidebar-heading{order:1}
-.sidebar-toggle{width:44px;height:44px}
-.nav{display:flex;flex:1;justify-content:space-around;gap:1px}
-.nav button{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px;align-items:center;text-align:center;font-size:10px;padding:8px 2px;border-radius:8px}
+@media(max-width:740px){
+:root{
+  --mobile-nav-height:60px;
+  --mobile-nav-inset:env(safe-area-inset-bottom,0px);
+  scroll-padding-bottom:calc(var(--mobile-nav-height) + var(--mobile-nav-inset) + 8px);
+}
+.app{display:flex;flex-direction:column;min-height:100dvh}
+.main{
+  flex:1 0 auto;
+  margin:0 auto;
+  padding:env(safe-area-inset-top) max(13px,env(safe-area-inset-right)) 20px max(13px,env(safe-area-inset-left));
+}
+.app>aside{
+  order:1;
+  position:sticky;
+  top:auto;
+  bottom:0;
+  height:auto;
+  min-height:calc(var(--mobile-nav-height) + var(--mobile-nav-inset));
+  flex:none;
+  display:block;
+  overflow:visible;
+  padding:3px max(5px,env(safe-area-inset-right)) calc(4px + var(--mobile-nav-inset)) max(5px,env(safe-area-inset-left));
+  z-index:5;
+  border-top:1px solid #ffffff25;
+  box-shadow:0 -3px 14px #17362c0c;
+}
+.sidebar-heading,.side-foot{display:none}
+.nav{grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px}
+.app .nav button{
+  flex-direction:column;
+  justify-content:center;
+  gap:3px;
+  min-width:0;
+  min-height:52px;
+  padding:4px 2px;
+  border-radius:9px;
+  text-align:center;
+  font-size:11px;
+  line-height:1.2;
+}
+.app .nav button span{display:block}
+.app .nav button:hover{background:none}
+.app .nav button[aria-current="page"]{background:#28634e;font-weight:750}
 .nav .icon{width:21px;height:21px}
 .topbar{height:60px;margin-bottom:17px}
 .mobile-brand{display:flex;align-items:center;gap:6px;font-weight:800}
@@ -176,7 +212,7 @@ aside{height:auto;position:fixed;top:auto;bottom:0;left:0;right:0;z-index:5;padd
 .split,.billing-grid,.settings-grid{grid-template-columns:1fr;gap:12px}
 .form-grid{gap:10px}
 .cart-line{grid-template-columns:minmax(0,1fr) 67px auto 29px;gap:6px}
-.toast{bottom:83px;right:10px}
+.toast{bottom:calc(var(--mobile-nav-height) + var(--mobile-nav-inset) + 8px);right:10px}
 .dialog-inner{padding:16px}
 .page-head .btn{font-size:13px}
 .table-wrap{margin:0 -1px}
@@ -281,22 +317,9 @@ table{font-size:12px}
 .login-card .install-app { margin-top: 12px; }
 .topbar .install-app { white-space: nowrap; }
 @media (max-width: 740px) {
-  .main {
-    padding-top: env(safe-area-inset-top);
-    padding-left: max(13px, env(safe-area-inset-left));
-    padding-right: max(13px, env(safe-area-inset-right));
-    padding-bottom: calc(82px + env(safe-area-inset-bottom));
-  }
-
-  aside {
-    padding-left: max(4px, env(safe-area-inset-left));
-    padding-right: max(4px, env(safe-area-inset-right));
-  }
-
-  .nav button, .install-app { min-height: 44px; }
+  .install-app { min-height: 44px; }
   .topbar { gap: 6px; }
   .topbar .status { line-height: 1.2; }
-  .toast { bottom: calc(70px + env(safe-area-inset-bottom)); }
   #login-screen {
     padding-top: max(16px, env(safe-area-inset-top));
     padding-bottom: max(16px, env(safe-area-inset-bottom));

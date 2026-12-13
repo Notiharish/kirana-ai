@@ -302,24 +302,16 @@ function toggleHomeListening() {
     finishHomeListening('Microphone dictation is unavailable in this browser. Open New bill to type or use Wispr Flow.');
     return;
   }
+  window.kiranaStopSpeaking();
   const recognition = new Recognition();
+  let transcript = '';
   recognition.lang = $('voice-language').value;
   recognition.continuous = false;
   recognition.interimResults = false;
   recognition.onprocessing = ()=>$('voice-status').textContent = 'OpenAI is transcribing the recording…';
   recognition.onresult = event => {
     if (homeRecognition !== recognition) return;
-    const text = Array.from(event.results).filter(result=>result.isFinal).map(result=>result[0].transcript).join(' ').trim();
-    if (!text) return;
-    finishHomeListening('Choose a language and use the mic to start a bill.');
-    if ((cart.length || $('order-input').value.trim()) && !confirm('Replace the current draft with the dictated order?')) return;
-    clearDraft(true);
-    $('billing-voice-language').value = recognition.lang;
-    syncBillingTranscriptLanguage();
-    $('order-input').value = text;
-    nav('billing');
-    buildBill();
-    $('order-input').focus();
+    transcript = Array.from(event.results).filter(result=>result.isFinal).map(result=>result[0].transcript).join(' ').trim();
   };
   recognition.onerror = event => {
     if (homeRecognition !== recognition) return;
@@ -330,7 +322,20 @@ function toggleHomeListening() {
     finishHomeListening(status);
   };
   recognition.onend = () => {
-    if (homeRecognition === recognition) finishHomeListening('No order was captured. Try again or open New bill.');
+    if (homeRecognition !== recognition) return;
+    if (!transcript) {
+      finishHomeListening('No order was captured. Try again or open New bill.');
+      return;
+    }
+    finishHomeListening('Choose a language and use the mic to start a bill.');
+    if ((cart.length || $('order-input').value.trim()) && !confirm('Replace the current draft with the dictated order?')) return;
+    clearDraft(true);
+    $('billing-voice-language').value = recognition.lang;
+    syncBillingTranscriptLanguage();
+    $('order-input').value = transcript;
+    nav('billing');
+    buildBill(true);
+    $('order-input').focus();
   };
   homeRecognition = recognition;
   $('home-mic').setAttribute('aria-pressed','true');

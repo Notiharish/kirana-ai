@@ -139,10 +139,11 @@ describe('transformation workflows',()=>{
     expect(()=>apply(next,{...input,sku:input.sku.toLowerCase()})).toThrow(/SKU already exists/);
     expect(()=>apply(next,{...input,originalSku:input.sku,unit:'kg'})).toThrow(/current stock/);
   });
-  it('seeds an isolated 40-product, eight-customer, seven-day demo and totals the order at ₹265',()=>{
+  it('seeds an isolated 40-product, 18-customer, seven-day demo and totals the order at ₹265',()=>{
     const store=demoStore();
     expect(store.products).toHaveLength(40);
-    expect(store.customers).toHaveLength(8);
+    expect(store.customers).toHaveLength(18);
+    expect(store.customers.slice(8).every(customer=>rules.customerBalance(customer.id,store)>0)).toBe(true);
     expect(new Set(store.sales.map(sale=>rules.dayKey(sale.createdAtISO))).size).toBe(7);
     const {next}=apply(store,order('2 kilo chawal, 1 litre sunflower oil, 3 Parle-G, cash',store));
     expect(next.sales.at(-1).totalPaise).toBe(26500);

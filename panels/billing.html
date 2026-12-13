@@ -8,7 +8,7 @@
   </div>
   <div class="card billing-customer-strip">
     <div><strong id="selected-billing-customer">Walk-in</strong><p id="billing-credit-context" class="muted"></p></div>
-    <div class="actions"><button class="btn" type="button" data-action="customers">Choose customer</button>
+    <div class="actions"><button class="btn" type="button" data-action="customers" aria-haspopup="dialog">Kirana customer</button>
       <button class="btn" id="billing-walk-in" type="button" hidden>Use walk-in</button></div>
   </div>
   <div id="billing-drafts" class="billing-drafts" role="group" aria-label="Open bills"></div>
@@ -92,5 +92,9 @@
   <div class="credit-fields" id="credit-fields" hidden>
     <input type="hidden" id="customer-phone">
     <label class="field"><span>Udhaar due date</span><input id="udhaar-due-day" type="date"><small>Defaults to 7 days after the sale.</small></label>
+    <div class="actions">
+      <button class="btn" id="udhaar-existing-customer" type="button" aria-haspopup="dialog">Existing customer</button>
+      <button class="btn" id="udhaar-add-customer" type="button" aria-haspopup="dialog" hidden>Add new customer</button>
+    </div>
   </div>
 </div><div id="cart-error" class="notice error" hidden style="margin-bottom:10px"></div><button class="btn primary full" id="confirm-sale" disabled>Review and confirm</button><p class="footer-note" id="bill-confirm-preview"></p></div></div></section>

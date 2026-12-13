@@ -1,4 +1,15 @@
 import {useEffect,useRef,useState} from 'react';
+import type {Mode,Unit} from './model';
+
+declare global {
+  interface Window {
+    kiranaBillReadBack: (language:string,items:{name:string;unit:Unit;quantityBase:number;shortageBase?:number}[],totalPaise:number,
+      mode:Mode,customer?:string)=>{text:string;chooseCustomer:string;review:string;confirm:string;confirmButton:string;clarify:string};
+    kiranaSpeak: (text:string,language:string,onFinish?:(error?:string)=>void)=>void;
+    kiranaStopSpeaking: ()=>void;
+    kiranaSpeechError: (error?:string)=>string;
+  }
+}
 
 type RecognitionEvent = {results:ArrayLike<{isFinal:boolean;0:{transcript:string}}>};
 type Recognition = {lang:string;interimResults:boolean;continuous:boolean;provider?:'openai';onprocessing?:()=>void;onresult:(event:RecognitionEvent)=>void;
@@ -20,7 +31,7 @@ export function useVoice(language:string,onText:(text:string)=>void,onDone:(text
     const browser = window as VoiceWindow;
     const Recognition = browser.kiranaRecognition?.() ?? browser.SpeechRecognition ?? browser.webkitSpeechRecognition;
     if (!Recognition) return setFeedback('Speech recognition is unavailable here. Type an order below.');
-    window.speechSynthesis?.cancel();
+    window.kiranaStopSpeaking();
     const microphone = new Recognition();
     let transcript = '';
     let failed = false;
@@ -59,10 +70,6 @@ export function useVoice(language:string,onText:(text:string)=>void,onDone:(text
   return {listening,feedback,start,stop};
 }
 
-export function speak(text:string,language='en-IN') {
-  if (!window.speechSynthesis || !text) return;
-  window.speechSynthesis.cancel();
-  const message = new SpeechSynthesisUtterance(text);
-  message.lang = language;
-  window.speechSynthesis.speak(message);
+export function speak(text:string,language='en-IN',onFinish?:(error?:string)=>void) {
+  window.kiranaSpeak(text,language,onFinish);
 }

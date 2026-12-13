@@ -73,9 +73,10 @@ export function VoiceBillEdit({language,skus,onClose,onApply}:{language:string;s
   </Modal>;
 }
 
-export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,onVoiceEdit,voiceEditDisabled,canReview,openQr,paid,onPaidChange,toast}:{draft:Draft;store:Store;onChange:(value:Draft)=>void;
+export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,onVoiceEdit,voiceEditDisabled,canReview,needsCustomer,openQr,paid,onPaidChange,onChooseCustomer,onAddCustomer,onWalkIn,walkInSelected,toast}:{draft:Draft;store:Store;onChange:(value:Draft)=>void;
   onReview:()=>void;issues:Repair[];repair:(issue:Repair,product?:Product)=>void;onRead:()=>void;onVoiceEdit:()=>void;voiceEditDisabled:boolean;
-  canReview:boolean;openQr:()=>void;paid:string;onPaidChange:(value:string)=>void;toast?:ReactNode}) {
+  canReview:boolean;needsCustomer:boolean;openQr:()=>void;paid:string;onPaidChange:(value:string)=>void;onChooseCustomer:()=>void;
+  onAddCustomer?:()=>void;onWalkIn:()=>void;walkInSelected:boolean;toast?:ReactNode}) {
   const [search,setSearch] = useState('');
   const [custom,setCustom] = useState(false);
   const products = useMemo(()=>store.products.filter(product=>product.active),[store.products]);
@@ -100,9 +101,10 @@ export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,on
     <div className="field-grid">
       <label>Find product<input placeholder="Name, alias, SKU or barcode" value={search} onChange={event=>setSearch(event.target.value)}
         onKeyDown={event=>{if(event.key==='Enter' && matches.length===1){event.preventDefault();add(matches[0]);}}}/></label>
-      <label>Customer<select value={draft.customerId} onChange={event=>update({customerId:event.target.value})}>
-        <option value="">Walk-in</option>{(store.customers??[]).map(entry=><option value={entry.id} key={entry.id}>{entry.name}{entry.phone ? ' · '+entry.phone : ''}</option>)}
-      </select></label>
+      <fieldset><legend>Customer</legend><div className="actions payment">
+        <button type="button" aria-pressed={!customer && walkInSelected} onClick={onWalkIn}>Walk-in</button>
+        <button type="button" aria-haspopup="dialog" aria-pressed={!!customer} onClick={onChooseCustomer}>Kirana customer</button>
+      </div>{customer && <small>{customer.name}{customer.phone ? ' · '+customer.phone : ''}</small>}</fieldset>
     </div>
     {customer && <CustomerBalance store={store} customer={customer}/>}
     {!!search && <div className="search-results">{matches.map(product=><button key={product.sku} onClick={()=>add(product)}>{product.name} · {money(product.sellPaise)} / {product.unit}</button>)}{!matches.length && <small>No matches.</small>}</div>}
@@ -144,10 +146,15 @@ export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,on
         {paid!=='' && <span>{cashShort?'Cash is short':'Change '+money(paise(paid)-total)}</span>}</div>}
       {draft.mode==='upi' && <button onClick={openQr}><Icon name="qr"/> Show exact-amount QR</button>}
       {draft.mode==='udhaar' && !customer && <p className="notice warning">Choose a saved customer for Udhaar.</p>}
+      {draft.mode==='udhaar' && <div className="actions">
+        <button type="button" aria-haspopup="dialog" onClick={onChooseCustomer}>Existing customer</button>
+        {onAddCustomer && <button type="button" aria-haspopup="dialog" onClick={onAddCustomer}><Icon name="plus" size={16}/>Add new customer</button>}
+      </div>}
       {exceeds && <p className="notice warning">This bill would exceed the customer’s credit limit.</p>}
       {short && <label className="notice warning inline"><input type="checkbox" checked={draft.allowShort} onChange={event=>update({allowShort:event.target.checked})}/>Stock is short. Sell anyway.</label>}
       <div className="bill-total"><span>Total</span><strong>{money(total)}</strong></div>
-      <div className="actions"><button onClick={onRead}>Read bill aloud</button><button className="primary" disabled={!canReview||cashShort||exceeds} onClick={onReview}>Review and confirm <Icon name="arrow" size={16}/></button></div>
+      <div className="actions"><button onClick={onRead}>Read bill aloud</button><button className="primary" disabled={!canReview||cashShort||exceeds} onClick={onReview}>
+        {needsCustomer?'Continue to customer':'Review and confirm'} <Icon name="arrow" size={16}/></button></div>
     </>}
   </Card>;
 }

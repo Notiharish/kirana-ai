@@ -44,7 +44,7 @@ function saveCurrentDraft() {
   const fields = Object.fromEntries(draftFields.map(id=>[id,$(id).value]));
   if (hasDraftContent(fields)) {
     saveDraftRecord({id:draftId,createdAt:draftCreatedAt,fields,cart:clone(cart),parsedText,issues:clone(parseIssues),
-      transcriptLanguage,otherTranscripts:Object.fromEntries(otherLanguageTranscripts)});
+      transcriptLanguage,otherTranscripts:Object.fromEntries(otherLanguageTranscripts),walkInSelected});
   } else if (savedDrafts.has(draftId)) forgetDraft(draftId);
   try { sessionStorage.setItem(activeDraftStorageKey,draftId); } catch {}
   renderDraftTabs();
@@ -52,6 +52,8 @@ function saveCurrentDraft() {
 
 function hydrateDraft(draft) {
   pendingAddition = null;
+  readBillWhenReady = false;
+  walkInSelected = draft?.walkInSelected===true;
   draftId = draft?.id ?? uid();
   draftCreatedAt = draft?.createdAt ?? Date.now();
   cart = draft ? clone(draft.cart) : [];
@@ -64,7 +66,7 @@ function hydrateDraft(draft) {
   otherLanguageTranscripts.clear();
   for (const [language,buffer] of Object.entries(draft?.otherTranscripts ?? {})) otherLanguageTranscripts.set(language,buffer);
   billingProfitVisible = false;
-  window.speechSynthesis?.cancel();
+  window.kiranaStopSpeaking();
   manualPickedSku = '';
   $('manual-search').value = '';
   message('manual-error','');

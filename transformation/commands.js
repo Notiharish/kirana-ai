@@ -86,6 +86,8 @@ function execute(store,input,operationId,role,timestamp = new Date().toISOString
     }
     case 'customer': {
       const {name,phone,address,opening,limit} = input;
+      requireThat(!phone || !next.customers?.some(customer=>customer.phone===phone),
+        'A customer with this phone number already exists. Choose the existing customer.');
       (next.customers ??= []).push({id:operationId,name,phone,address,openingPaise:opening,
         creditLimitPaise:limit,openingPayments:[],createdAtISO:timestamp});
       message = name + ' added.';

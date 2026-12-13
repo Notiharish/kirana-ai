@@ -89,6 +89,15 @@ function mountTransformation(app,{db,readState,insertState,updateState,auth,json
     return json(response,200,{...report,...(request.query.profit === 'true' ? {gross,net} : {})});
   });
 
+  app.get('/api/counter/sample-debtors',requireStoreSession,requireOwner,(_request,response)=>{
+    const sample = demoStore();
+    const debtors = sample.customers
+      .map(customer=>({name:customer.name,balance:rules.customerBalance(customer.id,sample)}))
+      .filter(customer=>customer.balance>0)
+      .sort((left,right)=>right.balance-left.balance);
+    json(response,200,{debtors});
+  });
+
   app.get('/api/counter/customer/:id',requireStoreSession,(request,response) => {
     const row = readState.get();
     if (!row) return json(response,409,{error:'Open the store first.'});

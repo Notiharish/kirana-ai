@@ -125,6 +125,7 @@ td button {font-size:.81rem;white-space:nowrap;}
 .split-summary {display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:8px;margin:14px 0;}
 .list {padding:0;margin:8px 0 15px;list-style:none;}
 .list li {display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);}
+.customer-choice {width:100%;justify-content:flex-start;text-align:left;}
 .subhead {margin:18px 0 6px;}
 .confirmation {
   position:fixed;z-index:4;right:clamp(15px,4vw,52px);bottom:20px;left:max(250px,calc(100vw - 900px));

@@ -112,7 +112,7 @@ function nav(page) {
   }
   if (page !== 'billing') {
     cancelBillingDictation();
-    if (currentPage === 'billing') window.speechSynthesis?.cancel();
+    if (currentPage === 'billing') window.kiranaStopSpeaking();
     billingProfitVisible = false;
   }
   if (page !== 'dashboard') {

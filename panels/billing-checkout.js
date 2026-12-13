@@ -29,6 +29,11 @@ function reviewSale() {
   if ($('confirm-sale').disabled || saving || billingSpeech) return;
   const summary = summarizeCart();
   const checkout = checkoutDetails(summary.total);
+  if (!checkout.customer && !checkout.legacyName && (!walkInSelected || checkout.paymentMode==='udhaar')) {
+    openCustomers('billing',true);
+    return;
+  }
+  if (checkout.error) return;
   const readBack = billReadBack(summary,checkout);
   reviewedSaleKey = saleReviewKey(summary,checkout);
   const text = $('sale-review-text');
@@ -44,10 +49,10 @@ async function confirmSale() {
   const reviewed = reviewedSaleKey;
   reviewedSaleKey = null;
   dialog.close();
-  window.speechSynthesis?.cancel();
+  window.kiranaStopSpeaking();
   const summary = summarizeCart();
   const checkout = checkoutDetails(summary.total);
-  if (reviewed!==saleReviewKey(summary,checkout) || $('confirm-sale').disabled || pendingAddition) {
+  if (reviewed!==saleReviewKey(summary,checkout) || $('confirm-sale').disabled || pendingAddition || checkout.error) {
     renderCart();
     toast('Review the current bill before confirming.',true);
     return;
