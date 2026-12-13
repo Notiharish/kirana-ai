@@ -1,3 +1,30 @@
+<dialog id="voice-edit-dialog" class="dialog" aria-labelledby="voice-edit-title">
+  <div class="dialog-inner">
+    <div class="card-head"><h2 id="voice-edit-title">Edit bill by voice</h2><button class="btn compact" type="button" data-close="voice-edit-dialog">Close</button></div>
+    <p lang="te">“బియ్యం అర కిలోకి మార్చండి” లేదా “పార్లే జీ తీసేయండి” అని చెప్పండి.</p>
+    <p>“Change rice to 2 kg”, “Set rice price to 60 rupees”, or “Remove rice”.</p>
+    <form id="voice-edit-form" class="stack">
+      <label class="field"><span>Correction</span><textarea id="voice-edit-input" maxlength="500" placeholder="Speak or type a correction" required autofocus></textarea></label>
+      <p id="voice-edit-status" class="muted" role="status" hidden></p>
+      <p id="voice-edit-error" class="notice error" role="alert" hidden></p>
+      <div class="actions">
+        <button class="btn" id="voice-edit-mic" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span id="voice-edit-mic-label">Start listening</span></button>
+        <button class="btn primary" id="apply-voice-edit" type="submit">Apply edit</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+<dialog id="sale-review-dialog" class="dialog" aria-labelledby="sale-review-title">
+  <div class="dialog-inner stack">
+    <div class="card-head"><h2 id="sale-review-title">Review sale</h2></div>
+    <p id="sale-review-text"></p>
+    <p id="sale-review-audio" class="muted" role="status" hidden></p>
+    <div class="actions">
+      <button class="btn" type="button" data-close="sale-review-dialog" autofocus>Back to bill</button>
+      <button class="btn primary" type="button" id="record-reviewed-sale">Confirm sale</button>
+    </div>
+  </div>
+</dialog>
 <dialog id="barcode-dialog" class="dialog" aria-labelledby="barcode-title">
   <div class="dialog-inner">
     <div class="card-head"><h2 id="barcode-title">Scan barcode</h2><button type="button" class="btn compact" data-close="barcode-dialog">Done</button></div>
@@ -47,4 +74,4 @@
   </div>
 </dialog>
 
-<dialog id="receipt-dialog" class="dialog"><div class="dialog-inner"><div class="card-head"><h2>Sale receipt</h2><button class="btn compact" data-close="receipt-dialog">Close</button></div><div id="receipt-content"></div><div class="actions"><button class="btn" id="download-receipt">Download text</button><button class="btn" id="share-receipt" type="button">Share on WhatsApp</button><button class="btn" id="receipt-upi" type="button" hidden>Show UPI QR</button><button class="btn primary" id="print-receipt">Print / Save PDF</button></div></div></dialog>
+<dialog id="receipt-dialog" class="dialog"><div class="dialog-inner"><div class="card-head"><h2>Sale receipt</h2><button class="btn compact" data-close="receipt-dialog">Close</button></div><div id="receipt-content"></div><section id="receipt-store-updates" class="notice" aria-label="Store updates" hidden></section><div class="actions"><button class="btn" id="download-receipt">Download text</button><button class="btn" id="share-receipt" type="button">Share on WhatsApp</button><button class="btn" id="receipt-upi" type="button" hidden>Show UPI QR</button><button class="btn primary" id="print-receipt">Print / Save PDF</button></div></div></dialog>

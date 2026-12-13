@@ -4,14 +4,16 @@ const express = require('express');
 const {z} = require('zod');
 const {createHash} = require('node:crypto');
 const {command,execute} = require('./commands');
-const {parseIntent,summary} = require('./intents');
+const {parseIntent,summary,billChoices} = require('./intents');
 const {demoStore} = require('./demo');
 const rules = require('./rules');
 
 const mutation = z.object({id:z.string().uuid(),revision:z.number().int().positive(),command});
 const intentInput = z.object({text:z.string().trim().min(1).max(500)});
-const samples = ['2 kilo chawal, 1 litre tel, 3 Parle-G, cash','Make the oil 2 litre',
-  'Dedh kilo cheeni, paav bhar dal, 50 rupaye ka tel','రెండు కిలోలు బియ్యం','Ramesh ko 2 kilo chawal udhaar',
+const draftEditInput = intentInput.extend({skus:z.array(z.string().min(1).max(40)).min(1).max(100)});
+const billingIntentInput = intentInput.extend({draftSkus:z.array(z.string().min(1).max(100)).max(1000).optional()});
+const samples = ['2 kilo chawal, 1 litre sunflower oil, 3 Parle-G, cash','Make the oil 2 litre',
+  'Dedh kilo cheeni, paav bhar dal, 50 rupaye ka sunflower oil','రెండు కిలోలు బియ్యం','Ramesh ko 2 kilo chawal udhaar',
   'Ramesh ka kitna baaki','Aaj ka hisaab batao','QR dikhao','Ramesh ko yaad dilao','Haan'];
 
 async function normalizeViaModel(text) {
@@ -96,13 +98,38 @@ function mountTransformation(app,{db,readState,insertState,updateState,auth,json
     return json(response,200,{balance:rules.customerBalance(customer.id,store),entries:rules.statement(store,customer.id).slice(-5).reverse()});
   });
 
+  app.post('/api/intent/draft-edit',requireStoreSession,jsonBody,(request,response) => {
+    const parsed = draftEditInput.safeParse(request.body);
+    if (!parsed.success) return json(response,400,{error:'Enter a correction for an item on the bill.'});
+    const row = readState.get();
+    if (!row) return json(response,409,{error:'Open the store first.'});
+    const {text,skus} = parsed.data;
+    const {products} = JSON.parse(row.payload);
+    try {
+      return json(response,200,rules.parseDraftEdit(text,products.filter(product=>skus.includes(product.sku))));
+    } catch (error) {
+      return json(response,422,{error:error.message});
+    }
+  });
+
   app.post('/api/intent/parse',requireStoreSession,jsonBody,async(request,response) => {
-    const parsed = intentInput.safeParse(request.body);
+    const parsed = billingIntentInput.safeParse(request.body);
     if (!parsed.success) return json(response,400,{error:'Enter up to 500 characters.'});
     const row = readState.get();
     if (!row) return json(response,409,{error:'Open the store first.'});
     const store = JSON.parse(row.payload);
-    const {text} = parsed.data;
+    const {text,draftSkus} = parsed.data;
+    if (draftSkus) {
+      try {
+        const edit = rules.parseBillingFollowUp(text,store.products,draftSkus);
+        if (edit?.type==='clarifyAddition') {
+          return json(response,200,{intent:{...edit,repairs:billChoices(edit,store.products)},source:'rules'});
+        }
+        if (edit) return json(response,200,{intent:{type:'draftEdit',edit},source:'rules'});
+      } catch (error) {
+        return json(response,422,{error:error.message});
+      }
+    }
     const cacheKey = text.toLowerCase().replace(/[.!?]+$/u,'');
     if (demo && row.revision!==cacheRevision) {
       demoCache.clear();
@@ -110,7 +137,7 @@ function mountTransformation(app,{db,readState,insertState,updateState,auth,json
       cacheRevision = row.revision;
     }
     let intent = demoCache.get(cacheKey) ?? parseIntent(text,store);
-    if (intent.type==='order' && intent.issues.length && !intent.lines.length && !intent.repairs.some(repair=>repair.choices.length)) {
+    if (intent.type==='order' && intent.issues.length && !intent.lines.length && !intent.repairs.some(repair=>repair.choices.length || repair.code)) {
       const normalized = await normalizeViaModel(text);
       if (normalized) {
         const candidate = parseIntent(normalized,store);

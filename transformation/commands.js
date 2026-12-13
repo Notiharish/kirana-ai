@@ -17,7 +17,8 @@ const command = z.discriminatedUnion('type', [
   z.object({type:z.literal('payment'), customerId:id, amount:price, mode}),
   z.object({type:z.literal('expense'), description:z.string().trim().min(1).max(120), category:z.enum(['Transport','Utilities','Supplies','Staff','Rent','Food','Other']), amount:price, mode}),
   z.object({type:z.literal('restock'), sku:id, quantityBase:qty, cost:price.optional()}),
-  z.object({type:z.literal('product'), sku:z.string().trim().min(1).max(40), name:z.string().trim().min(1).max(100), category:z.string().trim().min(1).max(50),
+  z.object({type:z.literal('product'), sku:z.string().trim().min(1).max(40), originalSku:z.string().trim().min(1).max(40).nullish(),
+    stockBase:z.number().int().min(0).max(10000000).optional(), name:z.string().trim().min(1).max(100), category:z.string().trim().min(1).max(50),
     unit:z.enum(['kg','L','pcs']), aliases:z.array(z.string().trim().min(1).max(150)).max(100),
     sell:price, buy:z.number().int().min(0).max(100000000), low:z.number().int().min(0).max(10000000)}),
   z.object({type:z.literal('reverse'), saleId:id, kind:z.enum(['void','partial']), undo:z.boolean().optional(),
@@ -119,12 +120,43 @@ function execute(store,input,operationId,role,timestamp = new Date().toISOString
       break;
     }
     case 'product': {
-      const product = next.products.find(entry => entry.sku === input.sku);
-      requireThat(!product || product.unit === input.unit, 'Keep the original unit for this SKU.');
+      const originalSku = input.originalSku === undefined ? input.sku : input.originalSku;
+      const product = next.products.find(entry => entry.sku === originalSku);
+      requireThat(!input.originalSku || product, 'This product is no longer available. Reopen the inventory item.');
+      requireThat(!next.products.some(entry => entry !== product && entry.sku.toUpperCase() === input.sku.toUpperCase()),
+        'SKU already exists. Use a unique SKU.');
+      const unitChanged = !!product && product.unit !== input.unit;
+      requireThat(!unitChanged || input.stockBase !== undefined, 'Enter current stock in the new unit.');
       const fields = {name:input.name,category:input.category,unit:input.unit,aliases:input.aliases,
         sellPaise:input.sell,buyPaise:input.buy,lowStockBase:input.low};
-      if (product) Object.assign(product,fields);
-      else next.products.push({sku:input.sku,active:true,stockBase:0,...fields});
+      if (!product) {
+        next.products.push({sku:input.sku,active:true,stockBase:0,...fields});
+        next.movements.push({id:randomUUID(),sku:input.sku,type:'opening',deltaBase:0,
+          unitSnapshot:input.unit,createdAtISO:timestamp,reason:'Product registered'});
+      } else {
+        const {sku:oldSku,unit:oldUnit} = product;
+        if (oldSku !== input.sku) {
+          for (const sale of next.sales) {
+            for (const item of sale.items) if (item.sku === oldSku) item.sku = input.sku;
+            for (const entry of sale.returns ?? []) {
+              for (const item of entry.items) if (item.sku === oldSku) item.sku = input.sku;
+            }
+          }
+        }
+        if (oldSku !== input.sku || unitChanged) {
+          for (const move of next.movements) {
+            if (move.sku !== oldSku) continue;
+            move.sku = input.sku;
+            if (unitChanged) move.unitSnapshot ??= oldUnit;
+          }
+        }
+        if (unitChanged) {
+          product.stockBase = input.stockBase;
+          next.movements.push({id:randomUUID(),sku:input.sku,type:'unit change',deltaBase:0,stockBase:input.stockBase,
+            unitSnapshot:input.unit,createdAtISO:timestamp,reason:'Sale unit changed from '+oldUnit+' to '+input.unit});
+        }
+        Object.assign(product,fields,{sku:input.sku});
+      }
       message = 'Product saved.';
       break;
     }

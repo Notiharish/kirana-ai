@@ -37,8 +37,10 @@ const wordNums={...voiceTrainingVocabulary.numbers,
   ಹನ್ನೊಂದು:11,ಹನ್ನೆರಡು:12,ಹದಿಮೂರು:13,ಹದಿನಾಲ್ಕು:14,ಹದಿನೈದು:15,ಹದಿನಾರು:16,ಹದಿನೇಳು:17,ಹದಿನೆಂಟು:18,ಹತ್ತೊಂಬತ್ತು:19,ಇಪ್ಪತ್ತು:20,dedh:1.5,derh:1.5,dhai:2.5,dhaai:2.5,savaa:1.25,sava:1.25,sawa:1.25,paav:0.25,pav:0.25,dozen:12,'दर्जन':12,'डेढ़':1.5,'डेढ़':1.5,'ढाई':2.5,'सवा':1.25,'पाव':0.25,
   సున్నా:0, ఒకటి:1, ఒక:1, రెండు:2, మూడు:3, నాలుగు:4, ఐదు:5, ఆరు:6,
   ఏడు:7, ఎనిమిది:8, తొమ్మిది:9, పది:10, పదకొండు:11, పన్నెండు:12,
+  వంద:100, రెండొందలు:200, రెండొందల:200, మూడొందలు:300, మూడొందల:300, నాలుగొందలు:400, నాలుగొందల:400,
   అర:0.5, సగం:0.5,zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,half:.5,ek:1,do:2,teen:3,char:4,chaar:4,paanch:5,panch:5,che:6,saat:7,aath:8,nau:9,das:10,aadha:.5,ಒಂದು:1,ಎರಡು:2,ಮೂರು:3,ನಾಲ್ಕು:4,ಐದು:5,ಆರು:6,ಏಳು:7,ಎಂಟು:8,ಒಂಬತ್ತು:9,ಹತ್ತು:10,ಅರ್ಧ:.5,'एक':1,'दो':2,'तीन':3,'चार':4,'पाँच':5,'पांच':5,'छह':6,'सात':7,'आठ':8,'नौ':9,'दस':10,'आधा':.5};
 const paavWords = new Set(['paav','pav','पाव']);
+const teluguHundredWords = new Set(['వంద','వందలు','వందల']);
 const dozenWords = new Set(['dozen','दर्जन','డజను','ಡಜನ್']);
 const rupeeWords = new Set(['₹','rs','rupee','rupees','rupaye','rupay','रुपये','रुपए','రూపాయలు','రూపాయల','ರೂಪಾಯಿ','ರೂಪಾಯಿಗೆ']);
 const rupeeConnectors = new Set(['ka','ke','ki','का','के','की','కి','ಗೆ']);
@@ -92,10 +94,11 @@ function matchesPackSize(amount, unit, product) {
 
 function toBase(n,u,p) {
   if (!Number.isFinite(n) || n <= 0) throw Error('Quantity must be greater than zero.');
-  if (!u && p.unit !== 'pcs') throw Error(`Specify kg / grams or litres / ml for ${p.name}.`);
+  const validUnit = {kg:'kilograms or grams',L:'litres or millilitres',pcs:'a whole number of pieces'}[p.unit];
+  if (!u && p.unit !== 'pcs') throw Object.assign(Error(`Use ${validUnit} for ${p.name}.`),{code:'order-unit'});
   if (matchesPackSize(n,u,p)) return 1;
   if (p.unit === 'pcs' ? (u && u !== 'pcs') : measureUnit(u) !== p.unit) {
-    throw Error(`Unit does not match ${p.name} (${p.unit}).`);
+    throw Object.assign(Error(`Unit does not match ${p.name}. Use ${validUnit}.`),{code:'order-unit'});
   }
   return baseQty(measureInSaleUnits(n,u),p.unit);
 }
@@ -104,6 +107,17 @@ function productAliases(p) {
   const savedName = p.name.trim().normalize('NFKC').toLowerCase();
   const additions = training && training.unit===p.unit && training.name.toLowerCase()===savedName ? training.aliases : [];
   return [...new Set([p.name,...p.aliases,...(catalogAliases.get(savedName) ?? []),...additions])];
+}
+
+const genericOilAliases = ['oil','tel','तेल','నూనె','ఆయిల్','తేల్','టెల్','ಎಣ್ಣೆ'];
+const cookingOilName = /\b(?:sunflower|groundnut|peanut|coconut|mustard|sesame|olive|soybean|rice bran|palm|cooking)\s+oil\b/iu;
+function orderAliases(product) {
+  const aliases = productAliases(product);
+  if (product.unit==='L' && (/^(?:edible |cooking )?oils?$/i.test(product.category??'') ||
+      cookingOilName.test(product.name) || aliases.some(alias=>genericOilAliases.includes(alias.trim().toLowerCase())))) {
+    return [...new Set([...aliases,...genericOilAliases])];
+  }
+  return aliases;
 }
 
 function spellingDistance(left, right) {
@@ -167,6 +181,10 @@ function orderedQuantity(words, position) {
   let amount = numeric(word);
   if (amount===null || !Number.isFinite(amount)) return {amount:null,position};
   let end = position+1;
+  if (Number.isInteger(amount) && amount>=1 && amount<=9 && teluguHundredWords.has(words[end])) {
+    amount *= 100;
+    end++;
+  }
   let unit;
   if (dozenWords.has(words[end]) && !dozenWords.has(word)) {
     amount *= 12;
@@ -182,6 +200,61 @@ function orderedQuantity(words, position) {
     else if (dozenWords.has(word)) unit = 'pcs';
   }
   return {amount,unit,position:end};
+}
+
+function parseDraftEdit(text, products, optional = false) {
+  const instruction = text.trim().replace(/[.!?।॥]+$/u,'').trim();
+  const removal = /^(?:remove|delete)\s+(.+)$/iu.exec(instruction)
+    ?? /^(.+?)\s+(?:hata do|हटा दो|తీసేయి|తీసేయండి|తొలగించండి|ತೆಗೆದುಹಾಕಿ)$/iu.exec(instruction);
+  const change = /^(?:make|change|set)\s+(?:the\s+)?(.+)$/iu.exec(instruction)
+    ?? /^(.+?)\s+(?:kar do|kardo|कर दो|చేయండి|మార్చండి|ಮಾಡಿ)$/iu.exec(instruction);
+  const command = removal ?? change;
+  if (!command && optional) return null;
+  assert(command,'Say “Change rice to 2 kg”, “Set rice price to 60 rupees”, or “Remove rice”.');
+  const words = aliasTokens(command[1]);
+  const index = products.filter(p=>p.active).flatMap(p=>
+    [...orderAliases(p),p.sku].map(alias=>({p,ts:aliasTokens(alias)})));
+  const match = matchProduct(words,0,index);
+  assert(match,'Name a product already on this bill.');
+  assert(match.products.length===1,'Several bill items match. Say the full product name or SKU.');
+  const [product] = match.products;
+  const remaining = words.slice(match.length);
+  if (removal) {
+    assert(!remaining.length,'Say “Remove” followed by one product name.');
+    return {type:'remove',sku:product.sku};
+  }
+  if (['price','rate','दाम','ధర','ಬೆಲೆ'].includes(remaining[0])) {
+    remaining.shift();
+    if (remaining[0]==='to') remaining.shift();
+    if (rupeeWords.has(remaining[0])) remaining.shift();
+    if (rupeeWords.has(remaining.at(-1))) remaining.pop();
+    const amount = numeric(remaining[0]);
+    assert(remaining.length===1 && amount!==null,'Say the new unit price in rupees.');
+    return {type:'price',sku:product.sku,price:paise(amount)};
+  }
+  if (remaining[0]==='to') remaining.shift();
+  const unitWord = remaining.at(-1);
+  const teluguUnit = unitWord?.replace(/(?:లకు|కు|కి)$/u,'');
+  if (teluguUnit && teluguUnit!==unitWord && unitAt(teluguUnit)) remaining[remaining.length-1] = teluguUnit;
+  const {amount,unit,position} = orderedQuantity(remaining,0);
+  assert(amount!==null && position===remaining.length,'Say one quantity and its unit.');
+  return {type:'quantity',sku:product.sku,quantityBase:toBase(amount,unit,product)};
+}
+
+function parseBillingFollowUp(text, products, draftSkus) {
+  const instruction = text.trim().replace(/[.!?।॥]+$/u,'').trim();
+  const addition = /^add(?:\s+(.+))?$/iu.exec(instruction)
+    ?? /^(.+?)\s+(?:bhi add karo|भी जोड़ो|(?:కూడా\s+)?(?:చేర్చండి|జోడించండి|యాడ్ చేయండి)|ಕೂಡ ಸೇರಿಸಿ)$/iu.exec(instruction);
+  if (addition && draftSkus.length) {
+    assert(addition[1],'Say what to add, for example “Add two Parle-G packets”.');
+    const result = parseOrder(addition[1],products);
+    if (result.repairs.length && result.repairs.every(repair=>repair.options?.length>1)) {
+      return {type:'clarifyAddition',lines:result.lines,repairs:result.repairs};
+    }
+    assert(!result.issues.length,result.issues.join(' '));
+    return {type:'add',lines:result.lines};
+  }
+  return parseDraftEdit(instruction,products.filter(product=>draftSkus.includes(product.sku)),true);
 }
 
 function rupeeBudget(words,start) {
@@ -202,7 +275,7 @@ function rupeeBudget(words,start) {
 function parseOrder(text,products=state.products,{budgetIncrement = 1} = {}) {
   const orderText = text.replace(/^[ \t]*[-*•][ \t]+/gm,'').replace(/\brs\.(?=\s*\d)/gi,'₹').replace(/\ba dozen\b/gi,'one dozen');
   const index = products.filter(p=>p.active)
-    .flatMap(p=>productAliases(p).map(alias=>({p,ts:aliasTokens(alias)}))).filter(entry=>entry.ts.length);
+    .flatMap(p=>orderAliases(p).map(alias=>({p,ts:aliasTokens(alias)}))).filter(entry=>entry.ts.length);
   const chunks = [];
   let current = [];
   for (const token of tokens(orderText)) {
@@ -231,7 +304,9 @@ function parseOrder(text,products=state.products,{budgetIncrement = 1} = {}) {
             repair = unknownItem(chunk.slice(position),null,null,index);
             throw Error('Unknown product in a rupee-amount order.');
           }
-          assert(match.products.length===1,'Specify which product you want for the rupee amount.');
+          if (match.products.length>1) {
+            throw Object.assign(Error(`Specify which product you want: ${match.products.map(p=>p.name).join(' or ')}.`),{code:'order-ambiguity'});
+          }
           const p = match.products[0];
           const step = p.unit === 'pcs' ? 1 : budgetIncrement;
           const quantity = Math.floor(budget.budget*unitScale(p.unit)/(p.sellPaise*step))*step;
@@ -281,16 +356,20 @@ function parseOrder(text,products=state.products,{budgetIncrement = 1} = {}) {
         }
         if (candidates.length > 1) {
           if (chunk.slice(position).every(word=>fillers.has(word))) {
-            repair = {quantity:amount,unit,suggestions:repairChoices(candidates,amount,unit)};
+            const options = candidates.flatMap(p=>{
+              try { return [{sku:p.sku,quantityBase:toBase(amount,unit,p)}]; }
+              catch { return []; }
+            });
+            repair = {quantity:amount,unit,suggestions:options.map(option=>option.sku),options};
           }
-          throw Error(`Ambiguous product: choose ${candidates.map(p=>p.name).join(' or ')}.`);
+          throw Object.assign(Error(`Ambiguous product: choose ${candidates.map(p=>p.name).join(' or ')}.`),{code:'order-ambiguity'});
         }
         const p = candidates[0];
         const quantityBase = (lines.get(p.sku) ?? 0) + toBase(amount,unit,p);
         assert(int(quantityBase,1,MAX_Q),'Combined quantity exceeds supported limit.');
         lines.set(p.sku,quantityBase);
       } catch (error) {
-        repairs.push({message:`${chunk.slice(start).join(' ')} — ${error.message}`,...repair});
+        repairs.push({message:`${chunk.slice(start).join(' ')} — ${error.message}`,code:error.code,...repair});
         break;
       }
     }

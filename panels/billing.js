@@ -4,8 +4,37 @@ let cart = [];
 let draftId = uid();
 let parseIssues = [];
 let parsedText = '';
+let transcriptLanguage = 'te-IN';
+const otherLanguageTranscripts = new Map();
+let pendingAddition = null;
 let receiptSale = null;
 let saving = false;
+
+function syncBillingTranscriptLanguage() {
+  transcriptLanguage = $('billing-voice-language').value;
+  const input = $('order-input');
+  input.lang = transcriptLanguage;
+  input.placeholder = '';
+  for (const button of qa('.billing-examples [data-example]')) {
+    button.hidden = button.lang !== transcriptLanguage;
+    if (!button.hidden && !input.placeholder) input.placeholder = button.dataset.example;
+  }
+}
+
+function switchBillingTranscriptLanguage() {
+  const language = $('billing-voice-language').value;
+  if (language === transcriptLanguage) return;
+  const input = $('order-input');
+  if (input.value.trim()) otherLanguageTranscripts.set(transcriptLanguage,{text:input.value,parsedText});
+  const previous = otherLanguageTranscripts.get(language);
+  otherLanguageTranscripts.delete(language);
+  input.value = previous?.text ?? '';
+  parsedText = previous?.parsedText ?? '';
+  pendingAddition = null;
+  message('billing-voice-status','');
+  syncBillingTranscriptLanguage();
+  renderCart();
+}
 
 function renderParse() {
   const el = $('parse-feedback');
@@ -14,9 +43,16 @@ function renderParse() {
   el.hidden = false;
   if (billingSpeech) {
     el.hidden = true;
+  } else if (pendingAddition?.text === changed) {
+    const [issue] = pendingAddition.repairs;
+    const choices = issue.options.map(line=>product(line.sku)).filter(p=>p?.active);
+    el.classList.add('notice','warn');
+    el.innerHTML = `<p>${esc(issue.message)}</p><div class="actions">${choices.map(p=>
+      `<button class="btn compact" type="button" data-addition-sku="${esc(p.sku)}">${esc(p.name)}</button>`).join('')}
+      <button class="link-btn" id="keep-current-bill" type="button">Cancel addition</button></div>`;
   } else if (changed && changed !== parsedText.trim()) {
     el.classList.add('notice','warn');
-    el.textContent = 'Build the bill again to apply transcript edits.';
+    el.innerHTML = 'Edit the transcript and run it again. <button class="link-btn" id="keep-current-bill" type="button">Keep current bill</button>';
   } else if (parseIssues.length) {
     el.classList.add('notice','warn');
     el.innerHTML = `<strong>Check the order</strong><ul class="parse-issues">${parseIssues.map((issue,i)=>{
@@ -172,7 +208,7 @@ function renderCart() {
   if (!gstAvailable) $('gst-invoice-mode').value = '';
   const summary = summarizeCart();
   const transcript = $('order-input').value.trim();
-  const dirty = !!transcript && transcript !== parsedText.trim();
+  const dirty = !!pendingAddition || (!!transcript && transcript !== parsedText.trim());
   $('cart-caption').textContent = `${cart.length} product${cart.length===1?'':'s'}`;
   $('cart-items').innerHTML = cart.length ? cart.map(renderCartLine).join('')
     : '<div class="empty">Dictate an order, find a product, or scan a barcode to start.</div>';
@@ -194,6 +230,7 @@ function renderCart() {
   renderCheckoutUpi(payment.paymentMode, summary.total, !errors.length && !dirty && !saving && !billingSpeech);
   message('cart-error',errors.join(' '));
   $('confirm-sale').disabled = !cart.length || !!errors.length || saving || !!billingSpeech;
+  $('open-voice-edit').disabled = !cart.some(row=>!row.custom && draftProduct(row)?.active) || saving || !!billingSpeech;
   $('read-bill').disabled = !summary.items.length || !!summary.errors.length || dirty || !!parseIssues.length || !!billingSpeech;
   $('bill-confirm-preview').textContent = `On confirm, stock is reduced and ${credit?'the amount is added to the customer’s Udhaar balance.':'the sale is recorded with a receipt.'}`;
   renderParse();
@@ -263,17 +300,81 @@ function submitManualItem(event) {
   }
 }
 
-function buildBill(preapproved = false) {
+function buildBill() {
   const text = $('order-input').value.trim();
   if (!text || billingSpeech) {
     if (!billingSpeech) toast('Enter an order first.',true);
     return;
   }
-  if (!preapproved && cart.length && parsedText !== text && !confirm('Replace the current items with this order?')) return;
+  pendingAddition = null;
+  message('billing-voice-status','');
+  try {
+    const edit = parseBillingFollowUp(text,state.products,cart.map(row=>row.sku));
+    if (edit?.type==='clarifyAddition') {
+      showAdditionChoices(edit,text);
+      return true;
+    }
+    if (edit) {
+      applyBillingDraftEdit(edit);
+      parsedText = text;
+      renderCart();
+      message('billing-voice-status','Draft updated. Review the bill before confirming.');
+      return true;
+    }
+  } catch (error) {
+    message('billing-voice-status',error.message);
+    renderCart();
+    return false;
+  }
   const result = parseOrder(text);
+  if (cart.length && result.issues.length) {
+    if (result.repairs.every(issue=>issue.options?.length>1)) showAdditionChoices(result,text);
+    else {
+      message('billing-voice-status',result.issues.join(' '));
+      renderCart();
+    }
+    return false;
+  }
+  if (cart.length && !confirm('Replace the current items with this order? To keep them, cancel and start with “Add”.')) {
+    keepCurrentBill();
+    return false;
+  }
   cart = result.lines;
   parseIssues = result.repairs;
   parsedText = text;
+  renderCart();
+  return true;
+}
+
+function showAdditionChoices(addition,text) {
+  const {lines,repairs} = addition;
+  pendingAddition = {lines,repairs,text};
+  message('billing-voice-status',$('billing-voice-language').value==='te-IN' ? 'ఏ సరుకు కావాలో ఎంచుకోండి.' : 'Choose which product to add.');
+  renderCart();
+}
+
+function keepCurrentBill() {
+  pendingAddition = null;
+  $('order-input').value = parsedText;
+  message('billing-voice-status','');
+  renderCart();
+}
+
+function chooseAdditionProduct(sku) {
+  if (!pendingAddition || $('order-input').value.trim()!==pendingAddition.text) return;
+  const [issue,...repairs] = pendingAddition.repairs;
+  const p = product(sku);
+  if (!issue.options.some(option=>option.sku===sku) || !p?.active) return;
+  const line = {sku,quantityBase:toBase(issue.quantity,issue.unit,p)};
+  const lines = [...pendingAddition.lines,line];
+  if (repairs.length) {
+    showAdditionChoices({lines,repairs},pendingAddition.text);
+    return;
+  }
+  applyBillingDraftEdit({type:'add',lines});
+  parsedText = pendingAddition.text;
+  pendingAddition = null;
+  message('billing-voice-status','Draft updated. Review the bill before confirming.');
   renderCart();
 }
 
@@ -281,6 +382,25 @@ function setCartQuantity(row, quantityBase) {
   assert(int(quantityBase,1,MAX_Q),'Enter a supported quantity greater than zero.');
   if (row.quantityBase !== quantityBase) delete row.stockApproval;
   row.quantityBase = quantityBase;
+}
+
+function applyBillingDraftEdit(edit) {
+  if (edit.type==='add') {
+    const next = cart.map(row=>({...row}));
+    for (const line of edit.lines) {
+      const existing = next.find(row=>row.sku===line.sku);
+      if (existing) setCartQuantity(existing,existing.quantityBase+line.quantityBase);
+      else next.push(line);
+    }
+    assert(next.length<=100,'A bill can contain up to 100 items.');
+    cart = next;
+  } else if (edit.type==='remove') {
+    cart = cart.filter(row=>row.sku!==edit.sku);
+  } else {
+    const row = cart.find(item=>item.sku===edit.sku);
+    if (edit.type==='quantity') setCartQuantity(row,edit.quantityBase);
+    else row.unitPricePaise = edit.price;
+  }
 }
 
 function mergeCart(sku, quantityBase) {
@@ -294,40 +414,59 @@ function mergeCart(sku, quantityBase) {
   renderCart();
 }
 
-function readBillAloud() {
+function billReadBack({items,total},{paymentMode,customer,legacyName}) {
+  const language = $('billing-voice-language').value==='te-IN' ? 'te-IN' : 'en-IN';
+  const telugu = language==='te-IN';
+  const unitNames = telugu ? {kg:'కిలోలు', L:'లీటర్లు', pcs:'ముక్కలు'} : {kg:'kilograms', L:'litres', pcs:'pieces'};
+  const lines = items.map(item=>{
+    const amount = qty(item.quantityBase,item.unitSnapshot)+' '+unitNames[item.unitSnapshot];
+    return telugu ? item.nameSnapshot+' '+amount : amount+' of '+item.nameSnapshot;
+  });
+  const methods = telugu ? {cash:'నగదు',upi:'యూపీఐ',udhaar:'ఉధారం'} : paymentLabels;
+  const payment = methods[paymentMode];
+  const name = customer?.name || legacyName;
+  const price = telugu ? 'మొత్తం '+total/100+' రూపాయలు.' : 'Total '+money(total)+'.';
+  const method = payment ? (telugu ? 'చెల్లింపు పద్ధతి '+payment+'.' : 'Payment method '+payment+'.')
+    : (telugu ? 'చెల్లింపు పద్ధతిని ఎంచుకోండి.' : 'Choose a payment method.');
+  return {text:[...lines.map(line=>line+'.'),price,method,name ? (telugu ? 'కస్టమర్ ' : 'Customer ')+name+'.' : ''].filter(Boolean).join(' '),language};
+}
+
+function speakBillReadBack({text,language},statusId) {
   const synth = window.speechSynthesis;
   if (!synth || !window.SpeechSynthesisUtterance) {
-    message('read-bill-status','Read-back is unavailable in this browser.');
+    message(statusId,'Read-back is unavailable in this browser.');
     return;
   }
-  const {items,total} = summarizeCart();
-  if (!items.length || $('read-bill').disabled) return;
-  const unitNames = {kg:'kilograms', L:'litres', pcs:'pieces'};
-  const lines = items.map(item=>`${qty(item.quantityBase,item.unitSnapshot)} ${unitNames[item.unitSnapshot]} of ${item.nameSnapshot}`);
-  const utterance = new window.SpeechSynthesisUtterance(`${lines.join('. ')}. Total, ${(total/100).toFixed(2)} rupees.`);
-  utterance.lang = 'en-IN';
-  utterance.onend = () => message('read-bill-status','');
+  const utterance = new window.SpeechSynthesisUtterance(text);
+  utterance.lang = language;
+  utterance.onend = () => message(statusId,'');
   utterance.onerror = event => {
-    if (event.error !== 'interrupted' && event.error !== 'canceled') message('read-bill-status','Could not read the bill aloud.');
+    if (event.error !== 'interrupted' && event.error !== 'canceled') message(statusId,'Could not read the bill aloud.');
   };
   synth.cancel();
-  message('read-bill-status','Reading the bill aloud…');
+  message(statusId,'Reading the bill aloud…');
   synth.speak(utterance);
+}
+
+function readBillAloud() {
+  if ($('read-bill').disabled) return;
+  const summary = summarizeCart();
+  speakBillReadBack(billReadBack(summary,checkoutDetails(summary.total)),'read-bill-status');
 }
 
 function finishBillingDictation(session, status, transcript) {
   if (billingSpeech !== session) return;
   billingSpeech = null;
-  const input = $('order-input');
+  const {edit,input,mic,apply,statusId} = session;
   input.readOnly = false;
   input.value = transcript || session.original;
-  $('parse-order').disabled = false;
-  $('billing-mic').disabled = false;
-  $('billing-mic').setAttribute('aria-pressed','false');
-  $('billing-mic-label').textContent = 'Start listening';
+  apply.disabled = false;
+  mic.disabled = false;
+  mic.setAttribute('aria-pressed','false');
+  $(mic.id+'-label').textContent = 'Start listening';
   $('billing-voice-language').disabled = false;
-  message('billing-voice-status',status);
-  if (transcript) buildBill(true);
+  message(statusId,status);
+  if (transcript && !edit) buildBill();
   else renderCart();
 }
 
@@ -338,26 +477,31 @@ function cancelBillingDictation() {
   session.recognition.abort();
 }
 
-function toggleBillingDictation() {
+function toggleBillingDictation(edit = false) {
   if (billingSpeech) {
-    $('billing-mic').disabled = true;
-    message('billing-voice-status','Finishing the transcript…');
+    if (billingSpeech.edit!==edit) return;
+    billingSpeech.mic.disabled = true;
+    message(billingSpeech.statusId,'Finishing the transcript…');
     billingSpeech.recognition.stop();
     return;
   }
-  const Recognition = window.SpeechRecognition ?? window.webkitSpeechRecognition;
+  const input = $(edit?'voice-edit-input':'order-input');
+  const mic = $(edit?'voice-edit-mic':'billing-mic');
+  const apply = $(edit?'apply-voice-edit':'parse-order');
+  const statusId = edit?'voice-edit-status':'billing-voice-status';
+  const Recognition = window.kiranaRecognition?.() ?? window.SpeechRecognition ?? window.webkitSpeechRecognition;
   if (!Recognition) {
-    message('billing-voice-status','Microphone dictation is unavailable here. Type the order or use Wispr Flow.');
-    $('order-input').focus();
+    message(statusId,'Microphone dictation is unavailable here. Type in the text box or use Wispr Flow.');
+    input.focus();
     return;
   }
-  const input = $('order-input');
-  if ((cart.length || input.value.trim()) && !confirm('Replace the current items with the dictated order?')) return;
+  window.speechSynthesis?.cancel();
   const recognition = new Recognition();
-  const session = {recognition,original:input.value,final:''};
+  const session = {recognition,edit,input,mic,apply,statusId,original:input.value,final:''};
   recognition.lang = $('billing-voice-language').value;
   recognition.continuous = false;
   recognition.interimResults = true;
+  recognition.onprocessing = ()=>message(statusId,'OpenAI is transcribing the recording…');
   recognition.onresult = event => {
     if (billingSpeech !== session) return;
     const results = Array.from(event.results);
@@ -365,22 +509,30 @@ function toggleBillingDictation() {
     input.value = results.map(result=>result[0].transcript.trim()).join(' ');
   };
   recognition.onend = () => {
-    finishBillingDictation(session,session.final?'Dictation added to the draft.':'No order captured. Try again or use Wispr Flow.',session.final);
+    const status = session.final ? (edit?'Review the correction, then select Apply edit.':'')
+      : 'No speech captured. Try again or use Wispr Flow.';
+    finishBillingDictation(session,status,session.final);
   };
   recognition.onerror = event => {
-    const explanation = event.error === 'not-allowed' || event.error === 'service-not-allowed'
-      ? 'Microphone access is unavailable. Check browser permissions or use Wispr Flow.'
-      : 'Dictation was interrupted. Try again or use Wispr Flow.';
+    const explanations = {
+      'not-allowed':'Microphone access is unavailable. Check browser permissions or use Wispr Flow.',
+      'service-not-allowed':'Microphone access is unavailable. Check browser permissions or use Wispr Flow.',
+      'openai-unavailable':'OpenAI transcription was unavailable. Tap the mic for browser dictation or type the order.',
+      'order-too-long':'Try a shorter recording or type the order.',
+      'no-speech':'No speech captured. Try again or use Wispr Flow.',
+    };
+    const explanation = explanations[event.error] ?? 'Dictation was interrupted. Try again or use Wispr Flow.';
     finishBillingDictation(session,explanation);
   };
   billingSpeech = session;
   input.value = '';
   input.readOnly = true;
-  $('parse-order').disabled = true;
-  $('billing-mic').setAttribute('aria-pressed','true');
-  $('billing-mic-label').textContent = 'Stop listening';
+  apply.disabled = true;
+  mic.setAttribute('aria-pressed','true');
+  $(mic.id+'-label').textContent = 'Stop listening';
   $('billing-voice-language').disabled = true;
-  message('billing-voice-status','Listening… Stop when the order is complete.');
+  message(statusId,recognition.provider==='openai' ? 'Listening… this recording will be sent to OpenAI for transcription.'
+    : edit ? 'Listening for a correction…' : 'Listening… Stop when the order is complete.');
   renderCart();
   try {
     recognition.start();
@@ -482,6 +634,8 @@ function openReceiptById(id) {
 }
 
 function bindBilling() {
+  syncBillingTranscriptLanguage();
+  $('billing-voice-language').addEventListener('change',switchBillingTranscriptLanguage);
   $('export-drafts').addEventListener('click',transferBillingDrafts);
   $('import-drafts').addEventListener('change',importBillingDrafts);
   bindCounterExtras();
@@ -491,7 +645,9 @@ function bindBilling() {
   $('udhaar-due-day').addEventListener('change', renderCart);
   $('reverse-form').addEventListener('submit', saveReversal);
   $('gst-invoice-mode').addEventListener('change',renderCart);
-  $('confirm-sale').addEventListener('click', confirmSale);
+  $('confirm-sale').addEventListener('click',reviewSale);
+  $('record-reviewed-sale').addEventListener('click',confirmSale);
+  $('sale-review-dialog').addEventListener('close',()=>window.speechSynthesis?.cancel());
   $('barcode-dialog').addEventListener('close', stopBarcodeCamera);
   $('start-barcode-camera').addEventListener('click', startBarcodeCamera);
   $('barcode-form').addEventListener('submit', event => {
@@ -513,9 +669,37 @@ function bindBilling() {
       $('order-input').focus();
     });
   }
-  $('order-input').addEventListener('input',renderCart);
+  $('order-input').addEventListener('input',()=>{
+    pendingAddition = null;
+    message('billing-voice-status','');
+    renderCart();
+  });
   $('parse-order').addEventListener('click',()=>buildBill());
-  $('billing-mic').addEventListener('click',toggleBillingDictation);
+  $('billing-mic').addEventListener('click',()=>toggleBillingDictation());
+  $('open-voice-edit').addEventListener('click',()=>{
+    $('voice-edit-input').value = '';
+    message('voice-edit-status','');
+    message('voice-edit-error','');
+    $('voice-edit-dialog').showModal();
+  });
+  $('voice-edit-mic').addEventListener('click',()=>toggleBillingDictation(true));
+  $('voice-edit-dialog').addEventListener('close',()=>{
+    if (billingSpeech?.edit) cancelBillingDictation();
+  });
+  $('voice-edit-form').addEventListener('submit',event=>{
+    event.preventDefault();
+    if (billingSpeech || saving) return;
+    try {
+      const products = cart.filter(row=>!row.custom).map(draftProduct).filter(Boolean);
+      const edit = parseDraftEdit($('voice-edit-input').value,products);
+      applyBillingDraftEdit(edit);
+      $('voice-edit-dialog').close();
+      renderCart();
+      toast('Draft updated. Review the bill before confirming.');
+    } catch (error) {
+      message('voice-edit-error',error.message);
+    }
+  });
   $('focus-order').addEventListener('click',()=>{
     cancelBillingDictation();
     $('order-input').focus();
@@ -552,6 +736,8 @@ function bindBilling() {
     const button = event.target.closest('button');
     if (!button) return;
     try {
+      if (button.id==='keep-current-bill') return keepCurrentBill();
+      if (button.dataset.additionSku) return chooseAdditionProduct(button.dataset.additionSku);
       if (button.id === 'discard-issues' && confirm('Discard the unresolved phrases?')) {
         parseIssues = [];
         parsedText = '';

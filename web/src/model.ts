@@ -5,24 +5,28 @@ export type Product = {sku:string;name:string;category:string;aliases:string[];u
 export type Customer = {id:string;name:string;phone?:string;address?:string;creditLimitPaise?:number;openingPaise:number;openingPayments:Payment[]};
 type Payment = {amountPaise:number};
 export type Line = {sku:string;quantityBase:number;price?:number;name?:string};
+export type DraftEdit = {sku:string} & ({type:'remove'} | {type:'quantity';quantityBase:number} | {type:'price';price:number});
+export type BillingFollowUp = DraftEdit | {type:'add';lines:Line[]};
 export type SaleItem = {sku:string;nameSnapshot:string;quantityBase:number;unitSnapshot:Unit;amountPaise:number};
 export type Sale = {id:string;billNo?:number;createdAtISO:string;customerId?:string;customerName?:string;customerPhone?:string;paymentMode?:Mode;items:SaleItem[];
-  totalPaise:number;udhaarPayments?:Payment[];reversal?:{kind:string};returns?:{items:{sku:string;amountPaise:number;quantityBase:number}[]}[]};
-export type Store = {settings:{storeName:string;upiId?:string};products:Product[];customers?:Customer[];sales:Sale[]};
+  totalPaise:number;dueDay?:string;udhaarPayments?:Payment[];reversal?:{kind:string};returns?:{items:{sku:string;amountPaise:number;quantityBase:number}[]}[]};
+export type StockMovement = {sku:string;type:string;saleId?:string;deltaBase:number;unitSnapshot?:Unit};
+export type Store = {settings:{storeName:string;upiId?:string};products:Product[];customers?:Customer[];sales:Sale[];movements:StockMovement[]};
 export type Snapshot = {revision:number;state:Store;demo:boolean};
 export type Expense = {id:string;description:string;category?:string;mode:Mode;amountPaise:number};
 export type Report = {day:string;bills:number;total:number;split:Record<Mode|'unrecorded',number>;outstanding:number;spent:number;gross?:number;net?:number;
   top:{name:string;quantity:number;unit:Unit;revenue:number}[];expenses:Expense[]};
 export type Statement = {balance:number;entries:{date:string;description:string;amount:number}[]};
-export type Repair = {message:string;quantity?:number;unit?:string;name?:string;choices:Product[]};
+export type Repair = {message:string;quantity?:number;unit?:string;name?:string;options?:Line[];choices:Product[]};
+export type AdditionClarification = {type:'clarifyAddition';lines:Line[];repairs:Repair[]};
 type Choice<T> = {items:T[];exact:boolean;query:string};
 export type Intent =
   | {type:'confirm'|'cancel'|'qr'|'low'}
   | {type:'summary';period:'today'|'yesterday'}
   | {type:'reverse';kind:'void'|'partial';undo?:boolean;number?:number;last?:boolean;customer?:Choice<Customer>;order?:string;lines?:Line[];issues?:string[]}
   | ({type:'price'|'stock';} & Choice<Product>)
-  | ({type:'remove'} & Choice<Product>)
-  | ({type:'change';quantity:string} & Choice<Product>)
+  | {type:'draftEdit';edit:BillingFollowUp}
+  | AdditionClarification
   | ({type:'balance'} & Choice<Customer>)
   | ({type:'reminder'} & Choice<Customer>)
   | ({type:'payment';amount:number|null;mode:Mode} & Choice<Customer>)
@@ -41,7 +45,7 @@ export type Command =
   | {type:'reverse';saleId:string;kind:'void'|'partial';lines:Line[];reason:string;undo?:boolean}
   | {type:'settings';storeName:string;upiId?:string}
   | {type:'customer';name:string;phone?:string;address?:string;opening:number;limit?:number}
-  | {type:'product';sku:string;name:string;category:string;aliases:string[];unit:Unit;buy:number;sell:number;low:number};
+  | {type:'product';sku:string;originalSku?:string|null;stockBase?:number;name:string;category:string;aliases:string[];unit:Unit;buy:number;sell:number;low:number};
 
 export async function api<T>(path:string,body?:unknown):Promise<T> {
   const response = await fetch(path,body === undefined ? {} : {

@@ -7,6 +7,8 @@ services:
       DEMO_MODE: "true"
       OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
       KIRANA_MODEL: "${KIRANA_MODEL:-}"
+      KIRANA_STT: "${KIRANA_STT:-}"
+      KIRANA_STT_MODEL: "${KIRANA_STT_MODEL:-}"
       APP_ORIGIN: "${APP_ORIGIN:-}"
     volumes:
       - demo-store:/data

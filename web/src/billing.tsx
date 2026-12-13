@@ -1,8 +1,9 @@
-import {useEffect,useMemo,useState,type ReactNode} from 'react';
+import {useEffect,useMemo,useRef,useState,type ReactNode} from 'react';
 import Fuse from 'fuse.js';
 import {Icon} from './icons';
-import {amountOf,balanceOf,modeNames,money,paise,quantity,scale,showQty,type Customer,type Line,type Mode,type Product,type Repair,type Store} from './model';
+import {api,amountOf,balanceOf,modeNames,money,paise,quantity,scale,showQty,type BillingFollowUp,type Customer,type DraftEdit,type Line,type Mode,type Product,type Repair,type Store} from './model';
 import {Card,Modal} from './panels';
+import {useVoice} from './voice';
 
 export type Draft = {lines:Line[];mode:Mode;customerId:string;discount:number;roundOff:number;allowShort:boolean};
 export const emptyDraft:Draft = {lines:[],mode:'cash',customerId:'',discount:0,roundOff:0,allowShort:false};
@@ -15,12 +16,68 @@ export function addLine(lines:Line[],line:Line) {
   return [...lines,line];
 }
 
-export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,canReview,openQr,toast}:{draft:Draft;store:Store;onChange:(value:Draft)=>void;
-  onReview:()=>void;issues:Repair[];repair:(issue:Repair,product?:Product)=>void;onRead:()=>void;canReview:boolean;openQr:()=>void;toast?:ReactNode}) {
+export function editDraft(draft:Draft,edit:BillingFollowUp):Draft {
+  let lines:Line[];
+  if(edit.type==='add'){
+    lines=edit.lines.reduce(addLine,draft.lines);
+    if(lines.length>100 || lines.some(line=>line.quantityBase>10000000)){
+      throw Error('This addition exceeds the supported bill size or item quantity.');
+    }
+  } else if(edit.type==='remove'){
+    lines=draft.lines.filter(line=>line.sku!==edit.sku);
+  } else {
+    lines=draft.lines.map(line=>line.sku!==edit.sku ? line
+      : edit.type==='quantity' ? {...line,quantityBase:edit.quantityBase} : {...line,price:edit.price});
+  }
+  return {...draft,lines,allowShort:false};
+}
+
+export function VoiceBillEdit({language,skus,onClose,onApply}:{language:string;skus:string[];onClose:()=>void;onApply:(edit:DraftEdit)=>void}) {
+  const [text,setText] = useState('');
+  const [error,setError] = useState('');
+  const [applying,setApplying] = useState(false);
+  const request = useRef<symbol>();
+  useEffect(()=>()=>{request.current=undefined;},[]);
+  const voice = useVoice(language,setText,setText);
+
+  return <Modal title="Edit bill by voice" onClose={onClose}>
+    {language==='te-IN' ? <p lang="te">“బియ్యం అర కిలోకి మార్చండి” లేదా “పార్లే జీ తీసేయండి” అని చెప్పండి.</p>
+      : <p>Try “Change rice to 2 kg”, “Set rice price to 60 rupees”, or “Remove rice”.</p>}
+    <form onSubmit={async event=>{
+      event.preventDefault();
+      if(request.current || voice.listening || !text.trim()) return;
+      const attempt = Symbol();
+      request.current=attempt;
+      setError('');setApplying(true);
+      try {
+        const edit = await api<DraftEdit>('/api/intent/draft-edit',{text,skus});
+        if(request.current!==attempt) return;
+        onApply(edit);
+        onClose();
+      } catch(reason) {
+        if(request.current===attempt) setError(reason instanceof Error ? reason.message : 'Could not apply the correction.');
+      } finally {
+        if(request.current===attempt){request.current=undefined;setApplying(false);}
+      }
+    }}>
+      <label>Correction<textarea value={text} maxLength={500} readOnly={voice.listening || applying}
+        onChange={event=>setText(event.target.value)} placeholder="Speak or type a correction" required/></label>
+      {voice.feedback && <p role="status">{voice.feedback}</p>}
+      {error && <p role="alert" className="notice error">{error}</p>}
+      <div className="actions">
+        <button type="button" disabled={applying} aria-pressed={voice.listening}
+          onClick={voice.listening ? voice.stop : voice.start}><Icon name="mic"/>{voice.listening?'Stop listening':'Start listening'}</button>
+        <button className="primary" disabled={applying || voice.listening || !text.trim()}>{applying?'Applying…':'Apply edit'}</button>
+      </div>
+    </form>
+  </Modal>;
+}
+
+export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,onVoiceEdit,voiceEditDisabled,canReview,openQr,paid,onPaidChange,toast}:{draft:Draft;store:Store;onChange:(value:Draft)=>void;
+  onReview:()=>void;issues:Repair[];repair:(issue:Repair,product?:Product)=>void;onRead:()=>void;onVoiceEdit:()=>void;voiceEditDisabled:boolean;
+  canReview:boolean;openQr:()=>void;paid:string;onPaidChange:(value:string)=>void;toast?:ReactNode}) {
   const [search,setSearch] = useState('');
-  const [paid,setPaid] = useState('');
   const [custom,setCustom] = useState(false);
-  useEffect(()=>{if (!draft.lines.length) setPaid('');},[draft.lines.length]);
   const products = useMemo(()=>store.products.filter(product=>product.active),[store.products]);
   const fuse = useMemo(()=>new Fuse(products,{keys:['name','sku','aliases','barcode'],threshold:.32}),[products]);
   const matches = search.trim() ? fuse.search(search,{limit:6}).map(result=>result.item) : [];
@@ -35,7 +92,10 @@ export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,ca
     update({lines:addLine(draft.lines,{sku:product.sku,quantityBase:scale(product.unit)})});
     setSearch('');
   };
-  return <Card title="Current bill" actions={<span className="pill">{draft.lines.length} {draft.lines.length===1?'line':'lines'}</span>}>
+  return <Card title="Current bill" actions={<div className="actions">
+    <button type="button" disabled={voiceEditDisabled} onClick={onVoiceEdit}><Icon name="mic" size={16}/>Voice edit</button>
+    <span className="pill">{draft.lines.length} {draft.lines.length===1?'line':'lines'}</span>
+  </div>}>
     {toast}
     <div className="field-grid">
       <label>Find product<input placeholder="Name, alias, SKU or barcode" value={search} onChange={event=>setSearch(event.target.value)}
@@ -80,7 +140,7 @@ export function BillDraft({draft,store,onChange,onReview,issues,repair,onRead,ca
       <div className="field-grid"><label>Discount (₹)<input type="number" min="0" step=".01" value={draft.discount/100} onChange={event=>update({discount:paise(event.target.value)})}/></label>
         <label>Round-off (₹)<input type="number" step=".01" value={draft.roundOff/100} onChange={event=>update({roundOff:paise(event.target.value)})}/></label></div>
       <div className="actions payment" aria-label="Payment method">{(['cash','upi','udhaar'] as const).map(mode=><button key={mode} aria-pressed={draft.mode===mode} onClick={()=>update({mode})}>{modeNames[mode]}</button>)}</div>
-      {draft.mode==='cash' && <div className="cash-change"><label>Cash received (₹)<input type="number" min="0" step=".01" value={paid} onChange={event=>setPaid(event.target.value)}/></label>
+      {draft.mode==='cash' && <div className="cash-change"><label>Cash received (₹)<input type="number" min="0" step=".01" value={paid} onChange={event=>onPaidChange(event.target.value)}/></label>
         {paid!=='' && <span>{cashShort?'Cash is short':'Change '+money(paise(paid)-total)}</span>}</div>}
       {draft.mode==='upi' && <button onClick={openQr}><Icon name="qr"/> Show exact-amount QR</button>}
       {draft.mode==='udhaar' && !customer && <p className="notice warning">Choose a saved customer for Udhaar.</p>}

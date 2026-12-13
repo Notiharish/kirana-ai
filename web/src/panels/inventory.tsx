@@ -4,7 +4,9 @@ import {Icon} from '../icons';
 import {money,paise,quantity,scale,showQty,type Command,type Product,type Store,type Unit} from '../model';
 import {Card,Modal,type Stage} from './common';
 
-export function Inventory({store,owner,stage}:{store:Store;owner:boolean;stage:Stage}) {
+type SaveProduct = (command:Extract<Command,{type:'product'}>,onError:(message:string)=>void)=>Promise<boolean>;
+
+export function Inventory({store,owner,stage,saveProduct}:{store:Store;owner:boolean;stage:Stage;saveProduct:SaveProduct}) {
   const [search,setSearch] = useState('');
   const [low,setLow] = useState(false);
   const [editing,setEditing] = useState<Product|null|undefined>();
@@ -19,9 +21,7 @@ export function Inventory({store,owner,stage}:{store:Store;owner:boolean;stage:S
         <td><span className={product.stockBase<=product.lowStockBase?'pill danger':'pill'}>{showQty(product.stockBase,product.unit)}</span></td><td>{money(product.sellPaise)} / {product.unit}</td>
         {owner && <td><div className="actions"><button onClick={()=>setRestock(product)}>Restock</button><button onClick={()=>setEditing(product)}>Edit</button></div></td>}</tr>)}
     </tbody></table>{!rows.length && <p className="empty">No matching products.</p>}</div>
-    {editing!==undefined && <EditProduct product={editing} onClose={()=>setEditing(undefined)} onSave={input=>{
-      setEditing(undefined);stage(input,'Save '+input.name+' in the product catalogue?');
-    }}/>}
+    {editing!==undefined && <EditProduct product={editing} onClose={()=>setEditing(undefined)} onSave={saveProduct}/>}
     {restock && <Modal title={'Restock '+restock.name} onClose={()=>setRestock(undefined)}>
       <form onSubmit={event=>{
         event.preventDefault();
@@ -40,25 +40,40 @@ export function Inventory({store,owner,stage}:{store:Store;owner:boolean;stage:S
   </Card>;
 }
 
-export function EditProduct({product,name,onClose,onSave}:{product?:Product|null;name?:string;onClose:()=>void;onSave:(command:Extract<Command,{type:'product'}>)=>void}) {
+export function EditProduct({product,name,onClose,onSave}:{product?:Product|null;name?:string;onClose:()=>void;onSave:SaveProduct}) {
   const [unit,setUnit] = useState<Unit>(product?.unit??'pcs');
+  const [error,setError] = useState('');
+  const [saving,setSaving] = useState(false);
+  const unitChanged = !!product && product.unit!==unit;
   return <Modal title={product?'Edit product':'Add product'} onClose={onClose}>
-    <form onSubmit={event=>{
+    <form onSubmit={async event=>{
       event.preventDefault();
+      if(saving) return;
       const fields = new FormData(event.currentTarget);
-      onSave({type:'product',sku:product?.sku??String(fields.get('sku')).trim(),name:String(fields.get('name')),category:String(fields.get('category')),
-        unit,aliases:String(fields.get('aliases')).split(',').map(value=>value.trim()).filter(Boolean),
-        buy:paise(fields.get('buy')),sell:paise(fields.get('sell')),low:Math.round(Number(fields.get('low'))*scale(unit))});
+      setError('');
+      setSaving(true);
+      try {
+        const saved = await onSave({type:'product',sku:String(fields.get('sku')).trim(),originalSku:product?.sku??null,
+          name:String(fields.get('name')),category:String(fields.get('category')),unit,
+          stockBase:unitChanged ? Math.round(Number(fields.get('stock'))*scale(unit)) : undefined,
+          aliases:String(fields.get('aliases')).split(',').map(value=>value.trim()).filter(Boolean),
+          buy:paise(fields.get('buy')),sell:paise(fields.get('sell')),low:Math.round(Number(fields.get('low'))*scale(unit))},setError);
+        if(saved) onClose();
+      } finally {
+        setSaving(false);
+      }
     }}>
-      <div className="field-grid"><label>SKU<input name="sku" defaultValue={product?.sku} disabled={!!product} maxLength={40} required/></label>
+      {error && <p role="alert" className="notice error">{error}</p>}
+      <div className="field-grid"><label>SKU<input name="sku" defaultValue={product?.sku} maxLength={40} required/></label>
         <label>Name<input name="name" defaultValue={product?.name??name} required maxLength={100}/></label>
         <label>Category<input name="category" defaultValue={product?.category??'Groceries'} required maxLength={50}/></label>
-        <label>Unit<select value={unit} disabled={!!product} onChange={event=>setUnit(event.target.value as Unit)}><option>pcs</option><option>kg</option><option>L</option></select></label>
-        <label>Cost price (₹)<input name="buy" type="number" defaultValue={(product?.buyPaise??0)/100} min="0" step=".01" required/></label>
-        <label>Selling price (₹)<input name="sell" type="number" defaultValue={product && product.sellPaise/100 || undefined} min=".01" step=".01" required/></label>
-        <label>Low stock threshold<input name="low" type="number" min="0" step={1/scale(unit)} defaultValue={quantity(product?.lowStockBase??0,unit)} required/></label>
+        <label>Unit<select value={unit} onChange={event=>setUnit(event.target.value as Unit)}><option>pcs</option><option>kg</option><option>L</option></select></label>
+        <label>Cost price (₹ per {unit})<input name="buy" type="number" defaultValue={(product?.buyPaise??0)/100} min="0" step=".01" required/></label>
+        <label>Selling price (₹ per {unit})<input name="sell" type="number" defaultValue={product && product.sellPaise/100 || undefined} min=".01" step=".01" required/></label>
+        <label>Low stock threshold ({unit})<input key={unit} name="low" type="number" min="0" step={1/scale(unit)} defaultValue={unitChanged ? undefined : quantity(product?.lowStockBase??0,unit)} required/></label>
+        {unitChanged && <label>Current stock ({unit})<input key={unit} name="stock" type="number" min="0" step={1/scale(unit)} required/></label>}
         <label>Aliases, comma separated<input name="aliases" defaultValue={product?.aliases.join(', ')}/></label></div>
-      <button className="primary">Review product</button>
+      <button className="primary" disabled={saving}>{saving?'Saving…':'Save product'}</button>
     </form>
   </Modal>;
 }

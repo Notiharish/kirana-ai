@@ -20,16 +20,39 @@ function checkoutDetails(total = 0) {
   return {paymentMode,customer,creditDue,error,legacyName,legacyPhone};
 }
 
-async function confirmSale() {
-  if (saving || billingSpeech) return;
+let reviewedSaleKey = null;
+function saleReviewKey(summary,checkout) {
+  return JSON.stringify([draftId,revision,summary,checkout]);
+}
+
+function reviewSale() {
+  if ($('confirm-sale').disabled || saving || billingSpeech) return;
   const summary = summarizeCart();
-  if (!cart.length || summary.errors.length || parseIssues.length || !storageOK ||
-      ($('order-input').value.trim() && $('order-input').value.trim() !== parsedText.trim())) return;
-  const {paymentMode,customer,creditDue,error,legacyName,legacyPhone} = checkoutDetails(summary.total);
-  if (error) {
+  const checkout = checkoutDetails(summary.total);
+  const readBack = billReadBack(summary,checkout);
+  reviewedSaleKey = saleReviewKey(summary,checkout);
+  const text = $('sale-review-text');
+  text.textContent = readBack.text;
+  text.lang = readBack.language;
+  $('sale-review-dialog').showModal();
+  speakBillReadBack(readBack,'sale-review-audio');
+}
+
+async function confirmSale() {
+  const dialog = $('sale-review-dialog');
+  if (saving || billingSpeech || !dialog.open || reviewedSaleKey===null) return;
+  const reviewed = reviewedSaleKey;
+  reviewedSaleKey = null;
+  dialog.close();
+  window.speechSynthesis?.cancel();
+  const summary = summarizeCart();
+  const checkout = checkoutDetails(summary.total);
+  if (reviewed!==saleReviewKey(summary,checkout) || $('confirm-sale').disabled || pendingAddition) {
     renderCart();
+    toast('Review the current bill before confirming.',true);
     return;
   }
+  const {paymentMode,customer,creditDue,legacyName,legacyPhone} = checkout;
   const id = draftId;
   if (state.sales.some(sale=>sale.id===id)) {
     toast('This sale was already recorded.',true);
@@ -65,7 +88,7 @@ async function confirmSale() {
     await commit(next);
     clearDraft(true);
     renderAll();
-    showReceipt(sale);
+    showReceipt(sale,true);
     toast('Sale recorded. Stock and reports updated.');
   } catch (error) {
     toast(error.message,true);
@@ -270,7 +293,27 @@ function receiptHTML(s){return `<div class="receipt"><div class="receipt-head">$
   ${renderGstInvoice(s)}
   ${receiptAdjustments(s).map(line=>`<p>${esc(line)}</p>`).join('')}
   <div class="receipt-total"><span>${s.returns?.length?'Original total':'Total'}</span><span>${esc(money(s.totalPaise))}</span></div><div class="receipt-foot"><div class="receipt-profile-text">${esc(receiptFooter())}</div>${s.gstInvoice?'Original invoice amounts':'Prototype receipt · Not a GST tax invoice'}</div></div>`;}
-function showReceipt(s){receiptSale=s;$('receipt-content').innerHTML=receiptHTML(s);$('receipt-print').innerHTML=receiptHTML(s);const amount = saleRevenue(s);
+function renderReceiptStoreUpdates(sale) {
+  const movements = state.movements.filter(move=>move.type==='sale' && move.saleId===sale.id);
+  const stock = movements.map(move=>{
+    const item = sale.items.find(line=>line.sku===move.sku);
+    const p = product(move.sku);
+    const unit = move.unitSnapshot ?? item?.unitSnapshot ?? 'pcs';
+    return `<li>${esc(item?.nameSnapshot ?? move.sku)} · −${esc(showQty(-move.deltaBase,unit))}
+      ${p?.unit===unit ? ` · ${esc(showQty(p.stockBase,unit))} in stock` : ''}</li>`;
+  }).join('');
+  const balance = storeRole==='owner' && sale.customerId ? customerBalance(sale.customerId) : null;
+  const credit = sale.paymentMode==='udhaar' ? `<h3>Udhaar entry recorded</h3>
+    <p>${esc(money(sale.totalPaise))} added to ${esc(sale.customerName ?? 'the customer')}’s account.</p>
+    ${balance!==null ? `<p>Current balance <strong>${esc(money(balance))}</strong></p>` : ''}
+    ${sale.dueDay ? `<p>Due ${esc(sale.dueDay)}</p>` : ''}` : '';
+  return (stock ? `<h3>Stock deducted</h3><ul>${stock}</ul>` : '') + credit;
+}
+
+function showReceipt(s,showUpdates=false){receiptSale=s;$('receipt-content').innerHTML=receiptHTML(s);$('receipt-print').innerHTML=receiptHTML(s);const amount = saleRevenue(s);
+  const updates = $('receipt-store-updates');
+  updates.innerHTML = showUpdates ? renderReceiptStoreUpdates(s) : '';
+  updates.hidden = !updates.innerHTML;
   const qr = $('receipt-upi');
   qr.hidden = s.paymentMode!=='upi' || !upiPaymentUri(state.settings,amount);
   qr.onclick = ()=>openBillUpi(amount);

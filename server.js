@@ -17,6 +17,9 @@ const {startBackups} = require('./backup-service.js');
 const {isStaffSale} = require('./staff-sale.js');
 
 const {mountTransformation} = require('./transformation/routes');
+const {mountVoice} = require('./transformation/voice');
+const envFile = path.join(__dirname,'.env');
+if (existsSync(envFile)) process.loadEnvFile(envFile);
 const demo = process.env.DEMO_MODE === 'true';
 const dataDirectory = process.env.KIRANA_DATA_DIR || (demo ? path.join(__dirname,'.demo') : __dirname);
 mkdirSync(dataDirectory,{recursive:true});
@@ -58,6 +61,7 @@ const assets = new Map([
   ['/install-app.js', ['pwa/install.js', 'text/javascript']],
   ['/offline.html', ['pwa/offline.html', 'text/html']],
   ['/service-worker.js', ['pwa/service-worker.js', 'text/javascript']],
+  ['/voice-capture.js', [existsSync(path.join(__dirname,'web/dist/voice-capture.js')) ? 'web/dist/voice-capture.js' : 'web/public/voice-capture.js', 'text/javascript']],
   ['/icon-192.png', ['pwa/icon-192.png', 'image/png']],
   ['/icon-512.png', ['pwa/icon-512.png', 'image/png']],
   ['/help', ['README.md', 'text/plain']],
@@ -276,6 +280,7 @@ function preservesStoreHistory(old, next) {
 
 mountTransformation(app,{db,readState,insertState,updateState,auth,json,demo,requireStoreSession,requireOwner,
   cookieName,cookieOptions,sessionMs:SESSION_MS});
+mountVoice(app,{requireStoreSession,json});
 app.use('/assets',express.static(path.join(counterDist,'assets'),{immutable:true,maxAge:'1y'}));
 
 app.get('/api/payment/qr',requireStoreSession,async(request,response)=>{

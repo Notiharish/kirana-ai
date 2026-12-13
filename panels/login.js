@@ -102,16 +102,22 @@ async function start() {
   });
 
   try {
-    const session = await apiRequest('/api/auth/session');
+    let session = await apiRequest('/api/auth/session');
+    if (session.demo && !session.authenticated) {
+      await apiRequest('/api/demo/session', {method:'POST'});
+      session = await apiRequest('/api/auth/session');
+    }
     if (session.authenticated) {
       storeRole = session.role ?? 'owner';
       automaticBackupDay = session.lastBackup ?? '';
-      await load();
+      await load({demo:session.demo});
       restoreBillingDrafts();
       bind();
-      renderAll();
       $('workspace').hidden = false;
-      presentRole();
+      const page = location.hash.slice(1);
+      if (storeRole === 'staff') presentRole();
+      else if (qa('.nav button').some(button=>button.dataset.page===page)) nav(page);
+      else renderAll();
       startIdleLock();
       return;
     }

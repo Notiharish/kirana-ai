@@ -27,18 +27,25 @@
         <div class="billing-dictation">
           <label class="field"><span>Dictation language</span>
             <select id="billing-voice-language">
-              <option value="en-IN">English</option><option value="hi-IN">Hindi</option><option value="te-IN">Telugu</option><option value="kn-IN">Kannada</option>
+              <option value="te-IN" selected>తెలుగు</option><option value="en-IN">English</option><option value="hi-IN">Hindi</option><option value="kn-IN">Kannada</option>
             </select>
           </label>
           <button class="btn" id="billing-mic" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg><span id="billing-mic-label">Start listening</span></button>
         </div>
         <p id="billing-voice-status" class="muted billing-voice-status" role="status" hidden></p>
-        <label class="field"><span>Order transcript</span><textarea id="order-input" placeholder="Type or dictate products and quantities" spellcheck="false"></textarea></label>
+        <label class="field"><span>Order transcript</span><textarea id="order-input" lang="te-IN" placeholder="రెండు కిలోల బియ్యం, ఒక లీటరు పొద్దుతిరుగుడు నూనె" spellcheck="false"></textarea></label>
         <div class="actions billing-order-actions">
           <button class="btn primary" id="parse-order" type="button">Build bill <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
           <button class="link-btn" id="focus-order" type="button">Use Wispr Flow</button>
         </div>
-        <details class="billing-examples"><summary>Try an example</summary><div class="examples"><button class="example" data-example="Two kg rice, one litre sunflower oil and three Parle-G packets">English · 3 items</button><button class="example" data-example="दो किलो चावल और एक लीटर सूरजमुखी का तेल" lang="hi">हिन्दी</button><button class="example" data-example="రెండు కిలోల బియ్యం, ఒక లీటరు పొద్దుతిరుగుడు నూనె మరియు మూడు పార్లే జీ ప్యాకెట్లు" lang="te">తెలుగు</button><button class="example" data-example="ಎರಡು ಕೆಜಿ ಅಕ್ಕಿ">Kannada</button><button class="example" data-example="Do kilo chawal aur ek litre sunflower oil">Hinglish</button><button class="example" data-example="500 grams sugar">500 g sugar</button></div></details>
+        <details class="billing-examples"><summary>Try an example</summary><div class="examples">
+          <button class="example" type="button" lang="te-IN" data-example="రెండు కిలోల బియ్యం, ఒక లీటరు పొద్దుతిరుగుడు నూనె">రెండు కిలోల బియ్యం, ఒక లీటరు పొద్దుతిరుగుడు నూనె</button>
+          <button class="example" type="button" lang="te-IN" data-example="మూడొందల గ్రాములు బియ్యం">మూడొందల గ్రాములు బియ్యం</button>
+          <button class="example" type="button" lang="en-IN" data-example="2 kg rice, 1 litre sunflower oil and 3 Parle-G packets" hidden>2 kg rice, 1 litre sunflower oil and 3 Parle-G packets</button>
+          <button class="example" type="button" lang="en-IN" data-example="500 grams sugar" hidden>500 grams sugar</button>
+          <button class="example" type="button" lang="hi-IN" data-example="दो किलो चावल और एक लीटर सूरजमुखी का तेल" hidden>दो किलो चावल और एक लीटर सूरजमुखी का तेल</button>
+          <button class="example" type="button" lang="kn-IN" data-example="ಎರಡು ಕೆಜಿ ಅಕ್ಕಿ" hidden>ಎರಡು ಕೆಜಿ ಅಕ್ಕಿ</button>
+        </div></details>
         <div id="parse-feedback" class="billing-parse" hidden></div>
       </div>
       <div class="card">
@@ -54,7 +61,10 @@
       </div>
     </div>
     <div class="card billing-preview">
-      <div class="card-head"><div><h2>Bill preview</h2><p id="cart-caption">No items yet</p></div><button class="btn compact" id="read-bill" type="button" disabled>Read bill aloud</button></div>
+      <div class="card-head"><div><h2>Bill preview</h2><p id="cart-caption">No items yet</p></div><div class="actions">
+        <button class="btn compact" id="open-voice-edit" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Voice edit</button>
+        <button class="btn compact" id="read-bill" type="button" disabled>Read bill aloud</button>
+      </div></div>
       <p id="read-bill-status" class="muted" role="status" hidden></p>
       <div id="cart-items"></div>
       <button class="link-btn" type="button" id="open-custom-item">+ Add one-off item</button>
@@ -83,4 +93,4 @@
     <input type="hidden" id="customer-phone">
     <label class="field"><span>Udhaar due date</span><input id="udhaar-due-day" type="date"><small>Defaults to 7 days after the sale.</small></label>
   </div>
-</div><div id="cart-error" class="notice error" hidden style="margin-bottom:10px"></div><button class="btn primary full" id="confirm-sale" disabled>Confirm sale &amp; generate receipt</button><p class="footer-note" id="bill-confirm-preview"></p></div></div></section>
+</div><div id="cart-error" class="notice error" hidden style="margin-bottom:10px"></div><button class="btn primary full" id="confirm-sale" disabled>Review and confirm</button><p class="footer-note" id="bill-confirm-preview"></p></div></div></section>

@@ -8,7 +8,7 @@ let draftCreatedAt = Date.now();
 let draftsReady = false;
 
 function hasDraftContent(fields) {
-  return cart.length > 0 || Object.values(fields).some(value=>value.trim());
+  return cart.length > 0 || otherLanguageTranscripts.size>0 || Object.values(fields).some(value=>value.trim());
 }
 
 function saveDraftRecord(draft) {
@@ -43,19 +43,26 @@ function saveCurrentDraft() {
   if (!draftsReady || billingSpeech) return;
   const fields = Object.fromEntries(draftFields.map(id=>[id,$(id).value]));
   if (hasDraftContent(fields)) {
-    saveDraftRecord({id:draftId,createdAt:draftCreatedAt,fields,cart:clone(cart),parsedText,issues:clone(parseIssues)});
+    saveDraftRecord({id:draftId,createdAt:draftCreatedAt,fields,cart:clone(cart),parsedText,issues:clone(parseIssues),
+      transcriptLanguage,otherTranscripts:Object.fromEntries(otherLanguageTranscripts)});
   } else if (savedDrafts.has(draftId)) forgetDraft(draftId);
   try { sessionStorage.setItem(activeDraftStorageKey,draftId); } catch {}
   renderDraftTabs();
 }
 
 function hydrateDraft(draft) {
+  pendingAddition = null;
   draftId = draft?.id ?? uid();
   draftCreatedAt = draft?.createdAt ?? Date.now();
   cart = draft ? clone(draft.cart) : [];
   parseIssues = draft ? clone(draft.issues) : [];
   parsedText = draft?.parsedText ?? '';
   for (const id of draftFields) $(id).value = draft?.fields[id] ?? '';
+  const selector = $('billing-voice-language');
+  if (Array.from(selector.options).some(option=>option.value===draft?.transcriptLanguage)) selector.value = draft.transcriptLanguage;
+  syncBillingTranscriptLanguage();
+  otherLanguageTranscripts.clear();
+  for (const [language,buffer] of Object.entries(draft?.otherTranscripts ?? {})) otherLanguageTranscripts.set(language,buffer);
   billingProfitVisible = false;
   window.speechSynthesis?.cancel();
   manualPickedSku = '';
@@ -74,7 +81,10 @@ function validBillingDraft(draft) {
       (!row.custom || str(row.name,100) && int(row.pricePaise,1,MAX_P) && int(row.costPaise,0,MAX_P))) &&
     Array.isArray(draft.issues) && draft.issues.every(issue=>issue && typeof issue.message==='string' &&
       (issue.suggestions===undefined || Array.isArray(issue.suggestions) && issue.suggestions.every(sku=>typeof sku==='string'))) &&
-    typeof draft.parsedText==='string';
+    typeof draft.parsedText==='string' &&
+    (draft.otherTranscripts===undefined || draft.otherTranscripts && typeof draft.otherTranscripts==='object' &&
+      !Array.isArray(draft.otherTranscripts) && Object.values(draft.otherTranscripts).every(buffer=>
+        buffer && typeof buffer.text==='string' && typeof buffer.parsedText==='string'));
 }
 
 function transferBillingDrafts() {

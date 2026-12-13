@@ -32,9 +32,9 @@ async function databaseRequest(options) {
   }
 }
 
-async function load() {
+async function load({demo = false} = {}) {
   try {
-    let result = await databaseRequest();
+    let result = demo ? await apiRequest('/api/counter') : await databaseRequest();
     if (result.state === null) {
       let initial = seed();
       let legacy;
@@ -206,6 +206,14 @@ function bind() {
   bindSecurity();
 
   const actions = new Map([
+    ['toggle-sidebar', () => {
+      const collapsed = $('workspace').classList.toggle('sidebar-collapsed');
+      const toggle = $('toggle-sidebar');
+      const label = collapsed ? 'Expand sidebar' : 'Collapse sidebar';
+      toggle.setAttribute('aria-expanded', String(!collapsed));
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
+    }],
     ['start-bill', startNewBill],
     ['scan-barcode', openBarcode],
     ['customers', () => openCustomers(currentPage === 'billing' ? 'billing' : 'manage')],

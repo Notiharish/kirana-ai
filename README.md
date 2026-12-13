@@ -37,9 +37,11 @@ Open [the local counter](http://127.0.0.1:4173). Use `npm start` without demo mo
 | Review and share | Ask for today or yesterday's summary, check dues, or preview a WhatsApp reminder | IST reporting, Speech Synthesis, and links to WhatsApp | The summary shows totals and owner-controlled profit. A reminder opens only when you tap the WhatsApp link. |
 | Test and recover | Test the mic, reset the isolated demo, or use the original backup tools for live data | Browser AudioContext, demo seed and legacy backup service | The mic check shows a live level. Demo reset recreates sample data. Backup exports support the live store restore workflow. |
 
-Try **2 kilo chawal, 1 litre tel, 3 Parle-G, cash** for a ₹265 draft in the demo. Then run **Make the oil 2 litre** and **Haan**. Try **Ramesh ka kitna baaki?** for a balance, or **Aaj ka hisaab batao** for a daily summary.
+Try **2 kilo chawal, 1 litre sunflower oil, 3 Parle-G, cash** for a ₹265 draft in the demo. Saying **1 litre tel** or **ఒక లీటరు నూనె** asks you to choose when the catalogue has multiple oils. Then run **Make the oil 2 litre** and **Haan**. Try **Ramesh ka kitna baaki?** for a balance, or **Aaj ka hisaab batao** for a daily summary.
 
 The rule parser works on the local server when the internet is unavailable. Browser speech recognition may still need an internet connection. The optional server model uses the environment variables in [`.env.example`](.env.example). When configured, unsupported order text can be sent to the model for normalization. The output still passes through local catalogue rules and requires review. See [tracker.md](tracker.md) for implementation details and test results.
+
+To use OpenAI for dictation and Voice Edit, copy `.env.example` to `.env` if you do not already have one, set `KIRANA_STT=openai`, and fill in `OPENAI_API_KEY`. Restart the server. The server sends short microphone recordings to OpenAI using the selected dictation language. Kirana AI does not store the audio. The default transcription model is `gpt-transcribe`, and `KIRANA_STT_MODEL` can override it. Billing read-back uses browser speech synthesis. Without this configuration, the mic uses browser speech recognition. If OpenAI transcription fails, the next mic attempt uses browser dictation for the rest of that page session. Typed commands are available in either mode.
 
 ```sh
 npm run typecheck

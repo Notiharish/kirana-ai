@@ -21,13 +21,14 @@ function suggest(items, query, names) {
 }
 const customerNames = customer => [customer.name,customer.phone,...customer.aliases ?? []];
 const productNames = product => [product.sku,...rules.productAliases(product)];
-const cashModes = {cash:'cash',upi:'upi',udhaar:'udhaar',उधार:'udhaar',నగదు:'cash',ನಗದು:'cash',ఉధార్:'udhaar'};
-const paySuffix = /(?:[,\s]+)(cash|upi|udhaar|उधार|నగదు|ನಗದು|ఉధార్)$/iu;
+const cashModes = {cash:'cash',upi:'upi',udhaar:'udhaar',उधार:'udhaar',నగదు:'cash',నగదుగా:'cash',క్యాష్:'cash',ನಗದು:'cash',
+  యూపీఐ:'upi',యూపీఐలో:'upi','యు పి ఐ':'upi',ఉధార్:'udhaar',ఉధారం:'udhaar',ఉధారంగా:'udhaar',బాకీ:'udhaar'};
+const paySuffix = new RegExp('(?:[,\\s]+)('+Object.keys(cashModes).join('|')+')$','iu');
 const moneyWords = /(?:₹|rs\.?|rupees?|rupaye|रुपये|रुपए|రూపాయలు|ರೂಪಾಯಿ)/giu;
 
 function billChoices(parsed, products) {
   return (parsed.repairs ?? []).map(repair => ({message:repair.message, name:repair.name, quantity:repair.amount ?? repair.quantity,
-    unit:repair.unit, choices:(repair.suggestions ?? []).map(choice => products.find(product=>product.sku === (choice.sku ?? choice))).filter(Boolean)}));
+    unit:repair.unit,code:repair.code,options:repair.options,choices:(repair.suggestions ?? []).map(choice => products.find(product=>product.sku === (choice.sku ?? choice))).filter(Boolean)}));
 }
 
 function parseIntent(original, store) {
@@ -120,7 +121,7 @@ function parseIntent(original, store) {
     }
   }
   if (mode && !order.trim()) return {type:'mode',mode};
-  if (cashModes[text.toLowerCase()]) return {type:'mode',mode:cashModes[text.toLowerCase()]};
+  if (Object.hasOwn(cashModes,text.toLowerCase())) return {type:'mode',mode:cashModes[text.toLowerCase()]};
   const parsed = rules.parseOrder(order,products,{budgetIncrement:50});
   return {type:'order',lines:parsed.lines,issues:parsed.issues,repairs:billChoices(parsed,products),mode,customer:named};
 }
@@ -158,4 +159,4 @@ function summary(store, period) {
     outstanding,expenses,spent,gross:total-cost,net:total-cost-spent};
 }
 
-module.exports = {parseIntent,summary};
+module.exports = {parseIntent,summary,billChoices};

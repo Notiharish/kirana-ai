@@ -297,7 +297,7 @@ function toggleHomeListening() {
     homeRecognition.stop();
     return;
   }
-  const Recognition = window.SpeechRecognition ?? window.webkitSpeechRecognition;
+  const Recognition = window.kiranaRecognition?.() ?? window.SpeechRecognition ?? window.webkitSpeechRecognition;
   if (!Recognition) {
     finishHomeListening('Microphone dictation is unavailable in this browser. Open New bill to type or use Wispr Flow.');
     return;
@@ -306,6 +306,7 @@ function toggleHomeListening() {
   recognition.lang = $('voice-language').value;
   recognition.continuous = false;
   recognition.interimResults = false;
+  recognition.onprocessing = ()=>$('voice-status').textContent = 'OpenAI is transcribing the recording…';
   recognition.onresult = event => {
     if (homeRecognition !== recognition) return;
     const text = Array.from(event.results).filter(result=>result.isFinal).map(result=>result[0].transcript).join(' ').trim();
@@ -313,6 +314,8 @@ function toggleHomeListening() {
     finishHomeListening('Choose a language and use the mic to start a bill.');
     if ((cart.length || $('order-input').value.trim()) && !confirm('Replace the current draft with the dictated order?')) return;
     clearDraft(true);
+    $('billing-voice-language').value = recognition.lang;
+    syncBillingTranscriptLanguage();
     $('order-input').value = text;
     nav('billing');
     buildBill();
@@ -320,7 +323,8 @@ function toggleHomeListening() {
   };
   recognition.onerror = event => {
     if (homeRecognition !== recognition) return;
-    const status = event.error === 'not-allowed' || event.error === 'service-not-allowed'
+    const status = event.error === 'openai-unavailable' ? 'OpenAI transcription was unavailable. Tap the mic for browser dictation or open New bill to type.'
+      : event.error === 'not-allowed' || event.error === 'service-not-allowed'
       ? 'Microphone access is unavailable. Check browser permissions or open New bill to type or use Wispr Flow.'
       : 'Could not hear the order. Try again or open New bill to type or use Wispr Flow.';
     finishHomeListening(status);
@@ -332,7 +336,8 @@ function toggleHomeListening() {
   $('home-mic').setAttribute('aria-pressed','true');
   $('home-mic-label').textContent = 'Stop listening';
   $('voice-language').disabled = true;
-  $('voice-status').textContent = 'Listening… Say the product names and quantities.';
+  $('voice-status').textContent = recognition.provider==='openai' ? 'Listening… this recording will be sent to OpenAI for transcription.'
+    : 'Listening… Say the product names and quantities.';
   try {
     recognition.start();
   } catch {

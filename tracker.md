@@ -29,6 +29,7 @@
 - [x] Voice parser regression suite with all 707 supplied cases.
 - [x] Isolated HTTP checks for authentication, demo seeding, idempotent writes, stale revisions, UPI QR, profit visibility and demo reset.
 - [x] Headless Chrome checks for the sample bill, spoken-command edit and confirmation using transcripts, receipt, phone-width layout, profit visibility, and a simulated microphone.
+- [x] A fresh Chrome profile opened `/legacy#settings` in demo mode and loaded Settings and its SQLite data through the demo session.
 - [x] Verified from a temporary copy of the live database that signed-in data and revisions match across the counter and legacy screens. Tested that demo endpoints are unavailable in live mode.
 - [x] Docker Compose configuration validation.
 - [x] Built the final Compose image and verified the app on port 3000 with empty model settings and no `.env` file. The API and Chrome checks also passed against the container.

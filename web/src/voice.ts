@@ -1,18 +1,24 @@
 import {useEffect,useRef,useState} from 'react';
 
 type RecognitionEvent = {results:ArrayLike<{isFinal:boolean;0:{transcript:string}}>};
-type Recognition = {lang:string;interimResults:boolean;continuous:boolean;onresult:(event:RecognitionEvent)=>void;
+type Recognition = {lang:string;interimResults:boolean;continuous:boolean;provider?:'openai';onprocessing?:()=>void;onresult:(event:RecognitionEvent)=>void;
   onerror:(event:{error:string})=>void;onend:()=>void;start:()=>void;stop:()=>void;abort:()=>void};
+type RecognitionConstructor = new()=>Recognition;
+type VoiceWindow = Window & {
+  kiranaRecognition?:()=>RecognitionConstructor|undefined;
+  SpeechRecognition?:RecognitionConstructor;
+  webkitSpeechRecognition?:RecognitionConstructor;
+};
 
 export function useVoice(language:string,onText:(text:string)=>void,onDone:(text:string)=>void) {
-  const Recognition = (window as unknown as {SpeechRecognition?:new()=>Recognition;webkitSpeechRecognition?:new()=>Recognition}).SpeechRecognition
-    ?? (window as unknown as {webkitSpeechRecognition?:new()=>Recognition}).webkitSpeechRecognition;
   const active = useRef<Recognition>();
   const [listening,setListening] = useState(false);
   const [feedback,setFeedback] = useState('');
   useEffect(()=>()=>active.current?.abort(),[]);
   function start() {
     if (active.current) return;
+    const browser = window as VoiceWindow;
+    const Recognition = browser.kiranaRecognition?.() ?? browser.SpeechRecognition ?? browser.webkitSpeechRecognition;
     if (!Recognition) return setFeedback('Speech recognition is unavailable here. Type an order below.');
     window.speechSynthesis?.cancel();
     const microphone = new Recognition();
@@ -21,25 +27,28 @@ export function useVoice(language:string,onText:(text:string)=>void,onDone:(text
     microphone.lang = language;
     microphone.interimResults = true;
     microphone.continuous = false;
+    microphone.onprocessing = ()=>setFeedback('OpenAI is transcribing the recording…');
     microphone.onresult = event => {
       transcript = Array.from(event.results).map(result=>result[0].transcript).join(' ').trim();
       onText(transcript);
     };
     microphone.onerror = event => {
       failed = true;
-      setFeedback('Microphone: '+event.error+'. You can type below.');
+      setFeedback(event.error==='openai-unavailable' ? 'OpenAI transcription was unavailable. Tap the mic again for browser dictation, or type below.'
+        : event.error==='order-too-long' ? 'Try a shorter recording or type below.'
+        : event.error==='no-speech' ? 'No speech detected. Try again or type below.' : 'Microphone: '+event.error+'. You can type below.');
     };
     microphone.onend = () => {
       active.current = undefined;
       setListening(false);
-      if (!failed && transcript) onDone(transcript);
+      if (!failed && transcript) {setFeedback('');onDone(transcript);}
       else if (!failed) setFeedback('No speech detected. Try again or type below.');
     };
     try {
       microphone.start();
       active.current = microphone;
       setListening(true);
-      setFeedback('');
+      setFeedback(microphone.provider==='openai' ? 'Listening… this recording will be sent to OpenAI for transcription.' : '');
     } catch {
       setFeedback('Microphone could not start. You can type below.');
     }
